@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit 400 — Your Footsteps Are His Oxygen</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="canonical" href="https://aimaginationx.com/orbit400/" />
+  <meta name="description" content="Orbit 400 is an offline-first sci-fi walking-survival thriller for Android Phones & Wear OS. Walk to keep Leo alive 400 km above Earth." />
+  <meta property="og:url" content="https://aimaginationx.com/orbit400/" />
+  <meta property="og:title" content="Orbit 400 — Your Footsteps Are His Oxygen" />
+  <meta property="og:description" content="Walk to keep a stranded orbital astronaut alive on Android Phone & Wear OS. 100% offline. Zero ads. Act 1 free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://aimaginationx.com/orbit400/feature_graphic.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Orbit 400 — Your Footsteps Are His Oxygen" />
+  <meta name="twitter:description" content="Walk to keep Leo alive 400 km above Earth on Android & Wear OS. 100% offline · Zero ads · Act 1 free." />
+  <meta name="twitter:image" content="https://aimaginationx.com/orbit400/feature_graphic.png" />
+  <style>
+    :root {
+      --bg: #000000;
+      --panel: #05090B;
+      --cyan: #00E5FF;
+      --cyan-soft: rgba(0, 229, 255, 0.10);
+      --amber: #FFB000;
+      --amber-soft: rgba(255, 176, 0, 0.10);
+      --crimson: #FF1744;
+      --dim: #1F2D33;
+      --muted: #78909C;
+      --text: #E6F4F7;
+      --mono: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--mono);
+      line-height: 1.6;
+      background-image:
+        radial-gradient(rgba(0, 229, 255, 0.08) 1px, transparent 1px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0px, rgba(255,255,255,0.018) 1px, transparent 1px, transparent 4px);
+      background-size: 26px 26px, 100% 4px;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px 80px;
+    }
+    /* Top Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--dim);
+      margin-bottom: 48px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      font-size: 13px;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: pulse 2.2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+    .nav-right a {
+      color: var(--muted);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .nav-right a:hover { color: var(--cyan); }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--cyan);
+    }
+    .lang-toggle button {
+      background: transparent;
+      color: var(--cyan);
+      border: none;
+      padding: 5px 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      cursor: pointer;
+      letter-spacing: 0.1em;
+    }
+    .lang-toggle button.active {
+      background: var(--cyan);
+      color: #000;
+      font-weight: 700;
+    }
+
+    /* Tactical Bracket Frame */
+    .fui-box {
+      position: relative;
+      background: linear-gradient(180deg, rgba(0, 229, 255, 0.05) 0%, var(--panel) 32%);
+      border: 1px solid var(--dim);
+      border-left: 3px solid var(--cyan);
+      padding: 26px;
+    }
+    .fui-box.amber {
+      background: linear-gradient(180deg, rgba(255, 176, 0, 0.06) 0%, var(--panel) 32%);
+      border-left-color: var(--amber);
+    }
+    .fui-box::before, .fui-box::after {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-color: var(--cyan);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .fui-box.amber::before, .fui-box.amber::after { border-color: var(--amber); }
+    .fui-box::before { top: -1px; right: -1px; border-width: 2px 2px 0 0; }
+    .fui-box::after { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 56px;
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+    .eyebrow {
+      color: var(--amber);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 4.4vw, 44px);
+      line-height: 1.15;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+      color: #FFFFFF;
+    }
+    h1 span { color: var(--cyan); text-shadow: 0 0 18px rgba(0, 229, 255, 0.35); }
+    .lead {
+      color: #B7CFD6;
+      font-size: 15px;
+      margin: 0 0 26px;
+      max-width: 56ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 22px;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--cyan);
+      color: #000000;
+      border: 1px solid var(--cyan);
+      box-shadow: 0 0 22px rgba(0, 229, 255, 0.25);
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 28px rgba(0, 229, 255, 0.45); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--amber);
+      border: 1px solid var(--amber);
+    }
+    .btn-secondary:hover { background: var(--amber-soft); }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .trust-strip span::before { content: "▸ "; color: var(--cyan); }
+
+    /* Live Terminal Mock */
+    .terminal-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.12em;
+      border-bottom: 1px solid var(--dim);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .line-station {
+      color: var(--amber);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+    }
+    .line-kael {
+      color: var(--cyan);
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+    .telemetry-bar {
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      gap: 3px;
+      margin: 18px 0 10px;
+    }
+    .cell {
+      height: 10px;
+      background: #102026;
+      border: 1px solid #1C313A;
+    }
+    .cell.on {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      box-shadow: 0 0 8px rgba(0, 229, 255, 0.5);
+    }
+    .cell.amber {
+      background: var(--amber);
+      border-color: var(--amber);
+      box-shadow: 0 0 8px rgba(255, 176, 0, 0.5);
+    }
+    .choice-preview {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .choice-pill {
+      text-align: center;
+      padding: 9px 8px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+    .choice-pill.b {
+      border-color: var(--amber);
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    /* Sections */
+    section { margin-bottom: 56px; }
+    .sec-head {
+      margin-bottom: 22px;
+    }
+    .sec-head h2 {
+      font-size: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #FFFFFF;
+      margin: 4px 0 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    @media (max-width: 780px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+    .card-title {
+      color: var(--cyan);
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+    }
+    .fui-box.amber .card-title { color: var(--amber); }
+    .card-body { color: #B4CCD2; font-size: 13px; margin: 0; }
+
+    /* Fact Sheet Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--dim);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      width: 32%;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+    }
+    td a { color: var(--cyan); text-decoration: none; border-bottom: 1px dotted var(--cyan); }
+
+    .hidden { display: none !important; }
+    footer {
+      border-top: 1px solid var(--dim);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <span class="pulse-dot"></span>
+        <span>ORBIT 400 // MK-IV</span>
+      </div>
+      <div class="nav-right">
+        <a href="#features" data-en="Features" data-es="Características">Features</a>
+        <a href="#pricing" data-en="Ethical Model" data-es="Modelo Ético">Ethical Model</a>
+        <a href="#press" data-en="Press Kit" data-es="Press Kit">Press Kit</a>
+        <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+          <button id="btn-es" onclick="setLang('es')">ES</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div>
+        <div class="eyebrow" data-en="SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS" data-es="SAT-04 // 400 KM DE ALTITUD · ANDROID Y WEAR OS">
+          SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS
+        </div>
+        <h1 data-en="YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span>" data-es="TUS PASOS SON <span>SU OXÍGENO.</span>">
+          YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span>
+        </h1>
+        <p class="lead" data-en="An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt 10-second haptic signals, and keep Leo alive across a 40-day narrative season." data-es="Un thriller narrativo de supervivencia al caminar, 100% offline, creado de forma nativa para teléfonos Android y relojes Wear OS. Camina para dar energía a una radio orbital, descifra señales hápticas de 10 segundos y mantén vivo a Leo durante una temporada de 40 días.">
+          An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt 10-second haptic signals, and keep Leo alive across a 40-day narrative season.
+        </p>
+
+        <div class="cta-row">
+          <!-- Replace href with your Google Play / Closed Beta Opt-In URL -->
+          <a class="btn btn-primary" href="mailto:aimagination.media@gmail.com?subject=Orbit%20400%20Closed%20Beta%20Access" data-en="Join Closed Beta (Android / Wear OS)" data-es="Unirse a la Beta Cerrada (Android / Wear OS)">
+            Join Closed Beta (Android / Wear OS)
+          </a>
+          <a class="btn btn-secondary" href="#press" data-en="Press &amp; Creator Kit" data-es="Press Kit y Creadores">
+            Press &amp; Creator Kit
+          </a>
+        </div>
+
+        <div class="trust-strip">
+          <span data-en="100% Offline" data-es="100% Offline">100% Offline</span>
+          <span data-en="Zero Ads" data-es="Sin Anuncios">Zero Ads</span>
+          <span data-en="Act 1 Free (~2 Weeks)" data-es="Acto 1 Gratis (~2 Semanas)">Act 1 Free (~2 Weeks)</span>
+          <span data-en="Phone + Watch Sync" data-es="Móvil + Wear OS">Phone + Watch Sync</span>
+        </div>
+      </div>
+
+      <!-- Diegetic Terminal Card -->
+      <div class="fui-box" aria-label="Intercepted Transmission Preview">
+        <div class="terminal-header">
+          <span>SIG-T2 // 1420.4 MHz</span>
+          <span style="color: var(--amber);">O2: 18%</span>
+        </div>
+        <p class="line-station" data-en="[STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED." data-es="[ESTACIÓN] RESERVA DE SOPORTE VITAL CRÍTICA. POTENCIA AGOTADA.">
+          [STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED.
+        </p>
+        <p class="line-kael" data-en="&ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;" data-es="&ldquo;Si alguien está leyendo esta banda... no cortes la portadora. Cada pulso que envías me compra una hora más.&rdquo;">
+          &ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;
+        </p>
+        <div class="telemetry-bar" aria-hidden="true">
+          <div class="cell on"></div><div class="cell on"></div><div class="cell on"></div><div class="cell on"></div>
+          <div class="cell on"></div><div class="cell on"></div><div class="cell on"></div><div class="cell on"></div>
+          <div class="cell on"></div><div class="cell on"></div><div class="cell amber"></div><div class="cell"></div>
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--muted);">
+          <span>ASCENSION DRIVE</span>
+          <span style="color:var(--cyan);">75,000 / 250,000 kH</span>
+        </div>
+        <div class="choice-preview">
+          <div class="choice-pill" data-en="OPEN THE MANIFEST" data-es="ABRIR EL MANIFIESTO">OPEN THE MANIFEST</div>
+          <div class="choice-pill b" data-en="STAY DARK" data-es="MANTENER SILENCIO">STAY DARK</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="sec-head">
+        <div class="eyebrow">01 // HARDWARE AS FICTION</div>
+        <h2 data-en="Built for Real Walking, Not Endless Grinding" data-es="Diseñado para Caminar, No para Perder el Tiempo">Built for Real Walking, Not Endless Grinding</h2>
+      </div>
+      <div class="grid-3">
+        <div class="fui-box">
+          <h3 class="card-title" data-en="Phone Standalone + Wear OS" data-es="Móvil Solo o con Wear OS">Phone Standalone + Wear OS</h3>
+          <p class="card-body" data-en="Play the entire 40-day thriller standalone on any Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile." data-es="Juega la temporada completa solo en tu teléfono Android con Widget OLED, o sincroniza tu Wear OS con háptica de bisel, Complicación y Tile nativo.">
+            Play the entire 40-day thriller standalone on any Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile.
+          </p>
+        </div>
+        <div class="fui-box">
+          <h3 class="card-title" data-en="Leo Talks Back" data-es="Leo Responde y Recuerda">Leo Talks Back</h3>
+          <p class="card-body" data-en="A complete 3-act sci-fi script in English &amp; Spanish with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale." data-es="Guion completo de 3 actos en español e inglés con 14 decisiones binarias que Leo recuerda días después, hasta un final que tú decides.">
+            A complete 3-act sci-fi script in English &amp; Spanish with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale.
+          </p>
+        </div>
+        <div class="fui-box">
+          <h3 class="card-title" data-en="5 Tactile Instruments" data-es="5 Instrumentos Táctiles">5 Tactile Instruments</h3>
+          <p class="card-body" data-en="Crack signals in 5–12 seconds with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, and Burst Shield—pure #000000 OLED craft built for real-world battery budgets." data-es="Descifra señales en 5–12 segundos con Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge y Burst Shield en estética OLED #000000.">
+            Crack signals in 5–12 seconds with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, and Burst Shield—pure #000000 OLED craft built for real-world battery budgets.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ETHICAL MONETIZATION -->
+    <section id="pricing">
+      <div class="sec-head">
+        <div class="eyebrow">02 // ETHICAL INDIE PROMISE</div>
+        <h2 data-en="Zero Ads. Zero Subscriptions. Zero Step-Selling." data-es="Sin Anuncios. Sin Suscripciones. Sin Trampas.">Zero Ads. Zero Subscriptions. Zero Step-Selling.</h2>
+      </div>
+      <div class="grid-2">
+        <div class="fui-box">
+          <h3 class="card-title" data-en="Act 1: BEACON (0 – 75,000 Steps) — FREE" data-es="Acto 1: BEACON (0 – 75.000 Pasos) — GRATIS">Act 1: BEACON (0 – 75,000 Steps) — FREE</h3>
+          <p class="card-body" data-en="Play ~10–14 days completely free with zero ads and zero energy timers. Even if you pause at 75k steps, your footsteps never stop counting and zero progress is ever lost." data-es="Juega unas 2 semanas totalmente gratis, sin anuncios ni temporizadores. Incluso si pausas en 75.000 pasos, tus pasos siguen contando y nunca pierdes progreso.">
+            Play ~10–14 days completely free with zero ads and zero energy timers. Even if you pause at 75k steps, your footsteps never stop counting and zero progress is ever lost.
+          </p>
+        </div>
+        <div class="fui-box amber">
+          <h3 class="card-title" data-en="Full Season 1 (€5.99) · Supporter (€9.99)" data-es="Temporada 1 (5,99 €) · Supporter (9,99 €)">Full Season 1 (€5.99) · Supporter (€9.99)</h3>
+          <p class="card-body" data-en="One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes." data-es="Un pago único desbloquea Actos 2 y 3, finales alternativos, Epílogo y Archivo en móvil y reloj. La edición Supporter añade temas CRT Verde Fósforo y Ámbar.">
+            One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESS KIT -->
+    <section id="press">
+      <div class="sec-head">
+        <div class="eyebrow">03 // PRESS &amp; CREATOR FACT SHEET</div>
+        <h2 data-en="Press Kit &amp; Media Contact" data-es="Press Kit y Contacto de Prensa">Press Kit &amp; Media Contact</h2>
+      </div>
+      <div class="fui-box">
+        <table>
+          <tr>
+            <th data-en="Title" data-es="Título">Title</th>
+            <td><strong>Orbit 400</strong> (Play Store: <em>Orbit 400: Walk to Survive</em>)</td>
+          </tr>
+          <tr>
+            <th data-en="Developer" data-es="Desarrollador">Developer</th>
+            <td data-en="Independent Solo Developer" data-es="Desarrollador Indie en Solitario">Independent Solo Developer</td>
+          </tr>
+          <tr>
+            <th data-en="Platforms" data-es="Plataformas">Platforms</th>
+            <td>Android Phone (Standalone) + Wear OS (Native App, Watch Face Complication, Wear Tile)</td>
+          </tr>
+          <tr>
+            <th data-en="Languages" data-es="Idiomas">Languages</th>
+            <td>English (EN) &amp; Spanish (ES) — full narrative &amp; UI parity</td>
+          </tr>
+          <tr>
+            <th data-en="Pricing" data-es="Precio">Pricing</th>
+            <td>Act 1 Free · Season 1 Full Unlock €5.99 / $5.99 · Supporter Pack €9.99 / $9.99 (100% Offline, Zero Ads)</td>
+          </tr>
+          <tr>
+            <th data-en="Privacy" data-es="Privacidad">Privacy</th>
+            <td>Zero data collected, zero tracking SDKs, zero accounts (<a href="privacy.html">Privacy Policy</a>)</td>
+          </tr>
+          <tr>
+            <th data-en="Press / Review Codes" data-es="Prensa / Códigos">Press / Review Codes</th>
+            <td><a href="mailto:aimagination.media@gmail.com?subject=Press%20Inquiry%20-%20Orbit%20400">aimagination.media@gmail.com</a></td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 ORBIT 400 · <a href="https://aimaginationx.com" target="_blank" rel="noopener">AIMAGINATION</a></span>
+      <span><a href="privacy.html" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a> · <a href="terms.html" data-en="Terms of Service" data-es="Términos del Servicio">Terms of Service</a></span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-' + lang + ']').forEach(function (el) {
+        el.innerHTML = el.getAttribute('data-' + lang);
+      });
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
+      setLang('es');
+    }
+  </script>
+</body>
+</html>

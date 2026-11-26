@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Orbit 400</title>
+  <link rel="canonical" href="https://aimaginationx.com/orbit400/privacy.html" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <meta name="description" content="Privacy Policy for Orbit 400 (Android & Wear OS). 100% offline-first. Zero personal data collected or shared." />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #070b0d;
+      --cyan: #00E5FF;
+      --amber: #FFB000;
+      --dim: #1F2D33;
+      --muted: #78909C;
+      --text: #E2F1F5;
+      --mono: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--mono);
+      line-height: 1.65;
+      font-size: 14px;
+      background-image: radial-gradient(rgba(0, 229, 255, 0.08) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--dim);
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      color: var(--amber);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--cyan);
+    }
+    .lang-toggle button {
+      background: transparent;
+      color: var(--cyan);
+      border: none;
+      padding: 6px 12px;
+      font-family: var(--mono);
+      font-size: 12px;
+      cursor: pointer;
+      letter-spacing: 0.1em;
+    }
+    .lang-toggle button.active {
+      background: var(--cyan);
+      color: #000000;
+      font-weight: 700;
+    }
+    h1 {
+      color: var(--cyan);
+      font-size: 24px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 8px 0 4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--dim);
+      border-left: 3px solid var(--cyan);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+    .card.amber { border-left-color: var(--amber); }
+    h2 {
+      color: var(--cyan);
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    .card.amber h2 { color: var(--amber); }
+    p, li { color: var(--text); margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0; }
+    a { color: var(--cyan); text-decoration: none; border-bottom: 1px dotted var(--cyan); }
+    a:hover { opacity: 0.85; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--dim);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">SAT-04 // LEGAL &amp; DATA SAFETY MANIFEST</div>
+        <h1>Orbit 400 — Privacy Policy</h1>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-es" onclick="setLang('es')">ES</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <section id="content-en">
+      <p class="meta">Effective Date: 2026-11-25 · Package: com.aimagination.orbit400 · Platforms: Android &amp; Wear OS</p>
+
+      <div class="card amber">
+        <h2>TL;DR — Zero Data Collected</h2>
+        <p><strong>Orbit 400</strong> is designed to be <strong>100% offline-first</strong>. We do not operate user accounts, tracking servers, advertising networks, or third-party analytics SDKs. Your steps, game progress, and story choices stay exclusively on your own devices.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. Data We Collect &amp; Share</h2>
+        <ul>
+          <li><strong>Personal Data Collected:</strong> None.</li>
+          <li><strong>Data Shared with Third Parties:</strong> None.</li>
+          <li><strong>Advertising &amp; Analytics SDKs:</strong> None.</li>
+          <li><strong>Location / GPS / Heart Rate:</strong> Not requested and never accessed.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Permissions Used (Strictly On-Device)</h2>
+        <ul>
+          <li><strong>Physical Activity (<code>ACTIVITY_RECOGNITION</code>):</strong> Used solely on-device to read your hardware step counter so your footsteps generate in-game Kinetic Hydrogen (kH). Raw step data never leaves your phone or watch.</li>
+          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Optional):</strong> Used locally to alert you of incoming story transmissions or timed in-game events.</li>
+          <li><strong>Wearable Data Layer (Watch ↔ Phone Sync):</strong> If you install the app on both a paired Android phone and Wear OS smartwatch, your local game save state syncs directly between your paired devices via Google Play Services Wearable Data Layer.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Local Storage &amp; Shareable Telemetry Cards</h2>
+        <p>All game progress is stored locally in your device's private app storage. If you choose to export a Shareable Telemetry Card, the image is rendered 100% locally on your device and handed to Android's native Share Sheet only when you tap export.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Optional In-App Purchases (Google Play Billing)</h2>
+        <p>Act 1 is completely free. If you choose to purchase the optional one-time <em>Season 1 Full Unlock</em> or <em>Supporter Edition</em>, payment processing and purchase verification are handled directly by <strong>Google Play Billing</strong> in accordance with Google's Privacy Policy. We never see or store your payment card or billing details.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>Orbit 400 is intended for audiences aged 13 and older and does not knowingly collect personal information from anyone, including children.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Contact &amp; Updates</h2>
+        <p>If this policy ever changes (for example, if an optional cloud feature is introduced in a future season), we will update this page before releasing the change. Questions or support requests:</p>
+        <p><strong>Support Email:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- ESPAÑOL -->
+    <section id="content-es" class="hidden">
+      <p class="meta">Fecha de entrada en vigor: 25/11/2026 · Paquete: com.aimagination.orbit400 · Plataformas: Android y Wear OS</p>
+
+      <div class="card amber">
+        <h2>Resumen — Cero Datos Recopilados</h2>
+        <p><strong>Orbit 400</strong> está diseñado para funcionar <strong>100% offline</strong>. No tenemos cuentas de usuario, servidores de seguimiento, redes de anuncios ni SDKs de analítica de terceros. Tus pasos, tu progreso y tus decisiones permanecen exclusivamente en tus propios dispositivos.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. Datos que Recopilamos y Compartimos</h2>
+        <ul>
+          <li><strong>Datos personales recopilados:</strong> Ninguno.</li>
+          <li><strong>Datos compartidos con terceros:</strong> Ninguno.</li>
+          <li><strong>Anuncios y analíticas de terceros:</strong> Ninguno.</li>
+          <li><strong>Ubicación / GPS / Ritmo cardíaco:</strong> No se solicitan ni se accede a ellos.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Permisos Utilizados (Solo en tu Dispositivo)</h2>
+        <ul>
+          <li><strong>Actividad física (<code>ACTIVITY_RECOGNITION</code>):</strong> Se usa únicamente en local para leer el podómetro del dispositivo y convertir tus pasos en Hidrógeno Cinético (kH) dentro del juego. Los datos de pasos nunca salen de tu teléfono o reloj.</li>
+          <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>, Opcional):</strong> Se usan localmente para avisarte de transmisiones entrantes o eventos del juego.</li>
+          <li><strong>Sincronización Wear OS ↔ Teléfono:</strong> Si instalas el juego en tu teléfono Android y en tu reloj Wear OS vinculado, la partida guardada se sincroniza directamente entre ambos dispositivos mediante Google Play Services Wearable Data Layer.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Almacenamiento Local y Tarjetas de Telemetría</h2>
+        <p>Todo tu progreso se guarda localmente en el almacenamiento privado de la app. Cuando eliges exportar una Tarjeta de Telemetría, la imagen se genera 100% en tu dispositivo y solo se comparte a través del menú nativo de Android si tú pulsas compartir.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Compras Opcionales (Google Play Billing)</h2>
+        <p>El Acto 1 es totalmente gratuito. Si decides comprar el desbloqueo único de la <em>Temporada 1</em> o la <em>Edición Supporter</em>, el pago y la verificación de licencia son gestionados directamente por <strong>Google Play Billing</strong> según la Política de Privacidad de Google. Nunca accedemos ni almacenamos tus datos bancarios.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Privacidad de Menores</h2>
+        <p>Orbit 400 está dirigido a mayores de 13 años y no recopila información personal de ningún usuario.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Contacto y Actualizaciones</h2>
+        <p>Si esta política cambiara en el futuro, actualizaremos esta página antes de publicar cualquier cambio. Consultas o soporte:</p>
+        <p><strong>Correo de soporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <span><a href="index.html">&larr; Back to Orbit 400</a> · <a href="terms.html">Terms of Service</a></span>
+      <span>100% OFFLINE · ZERO ADS · ZERO TRACKING</span>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
+      setLang('es');
+    }
+  </script>
+</body>
+</html>
