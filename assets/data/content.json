@@ -11779,19 +11779,6 @@
           "video_type": "quiz_short_en"
         },
         {
-          "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #11",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_en"
-        },
-        {
           "title": "Food Origin Quiz — Can YOU Spot Where These 50 Dishes Are From? 🍜 | Short #12",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -11811,19 +11798,6 @@
           "duration": "00:00",
           "published_at": "TBA",
           "state": "PRODUCED",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_en"
-        },
-        {
-          "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #10",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -11959,6 +11933,32 @@
           "sub_serie": "na",
           "playlist_id": null,
           "video_type": "quiz_4k_en"
+        },
+        {
+          "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #11",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 17:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 17:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_en"
+        },
+        {
+          "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 14:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_en"
         },
         {
           "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #09",
@@ -29919,32 +29919,6 @@
           "video_type": "quiz_short_es"
         },
         {
-          "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #11",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_es"
-        },
-        {
-          "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #10",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_es"
-        },
-        {
           "title": "Adivina el país de estos platos — Solo el 1% acierta las 50 🍜 | Short #08",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -30060,6 +30034,32 @@
           "sub_serie": "na",
           "playlist_id": null,
           "video_type": "quiz_4k_es"
+        },
+        {
+          "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #11",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 22:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 22:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_es"
+        },
+        {
+          "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 19:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_es"
         },
         {
           "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #09",
@@ -47938,19 +47938,6 @@
           "video_type": "quiz_short_de"
         },
         {
-          "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #11",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_de"
-        },
-        {
           "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #13",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -47977,19 +47964,6 @@
           "video_type": "quiz_short_de"
         },
         {
-          "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #10",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_de"
-        },
-        {
           "title": "Monumente der Welt: Schaffst du die Höher-Niedriger-Serie bis zum Schluss? 🏛️ | Short #04",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -48001,6 +47975,32 @@
           "sub_serie": "na",
           "playlist_id": null,
           "video_type": "versus_short_de"
+        },
+        {
+          "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #11",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 18:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 18:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_de"
+        },
+        {
+          "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 15:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_de"
         },
         {
           "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #09",
@@ -62191,38 +62191,12 @@
           "video_type": "quiz_short_fr"
         },
         {
-          "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #11",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_fr"
-        },
-        {
           "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #11",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "TBA",
           "state": "CONTENT_READY",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_fr"
-        },
-        {
-          "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #10",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -62328,6 +62302,32 @@
           "published_at": "TBA",
           "state": "CONTENT_READY",
           "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_fr"
+        },
+        {
+          "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #11",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 18:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 18:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_fr"
+        },
+        {
+          "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 15:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 15:00:00",
           "serie": "na",
           "sub_serie": "na",
           "playlist_id": null,
@@ -76534,19 +76534,6 @@
           "video_type": "quiz_short_it"
         },
         {
-          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #11",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_it"
-        },
-        {
           "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #12",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76573,7 +76560,7 @@
           "video_type": "quiz_short_it"
         },
         {
-          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #10",
+          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #12",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76586,13 +76573,26 @@
           "video_type": "quiz_short_it"
         },
         {
-          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #12",
+          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #11",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
-          "published_at": "TBA",
+          "published_at": "2026-12-04 17:00:00",
           "state": "content_ready",
-          "release_date": null,
+          "release_date": "2026-12-04 17:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-04 14:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-04 14:00:00",
           "serie": "na",
           "sub_serie": "na",
           "playlist_id": null,
