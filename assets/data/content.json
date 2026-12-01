@@ -8087,19 +8087,6 @@
           "video_type": "quiz_short_en"
         },
         {
-          "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #04",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_en"
-        },
-        {
           "title": "Daily Life Trivia Quiz — True Household Physicist? All 40 Questions 🍞 | Short #11",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -8184,19 +8171,6 @@
           "duration": "00:00",
           "published_at": "TBA",
           "state": "CONTENT_READY",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_en"
-        },
-        {
-          "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #03",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -11883,6 +11857,32 @@
           "video_type": "quiz_4k_en"
         },
         {
+          "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 17:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 17:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_en"
+        },
+        {
+          "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 14:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_en"
+        },
+        {
           "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #02",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -11953,7 +11953,7 @@
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-04 14:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "UPLOADED",
           "release_date": "2026-12-04 14:00:00",
           "serie": "na",
           "sub_serie": "na",
@@ -26838,19 +26838,6 @@
           "video_type": "quiz_short_es"
         },
         {
-          "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #03",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_es"
-        },
-        {
           "title": "Quiz de cultura general — 40 de la vida diaria: ¿te crees experto? 🍳 | Short #05",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -26917,19 +26904,6 @@
         },
         {
           "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #10",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_es"
-        },
-        {
-          "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #04",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -30075,6 +30049,32 @@
           "video_type": "quiz_4k_es"
         },
         {
+          "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 22:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 22:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_es"
+        },
+        {
+          "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 19:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_es"
+        },
+        {
           "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #02",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -30145,7 +30145,7 @@
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-04 19:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "UPLOADED",
           "release_date": "2026-12-04 19:00:00",
           "serie": "na",
           "sub_serie": "na",
@@ -44935,19 +44935,6 @@
           "video_type": "quiz_short_de"
         },
         {
-          "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #04",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_de"
-        },
-        {
           "title": "Allgemeinwissen Quiz: 40 Alltagsmythen, an die du IMMER NOCH glaubst 🏠 | Short #13",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -45209,19 +45196,6 @@
         },
         {
           "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_de"
-        },
-        {
-          "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #03",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -48107,6 +48081,32 @@
           "video_type": "versus_short_de"
         },
         {
+          "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 18:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 18:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_de"
+        },
+        {
+          "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 15:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_de"
+        },
+        {
           "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #02",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -48177,7 +48177,7 @@
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-04 15:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "UPLOADED",
           "release_date": "2026-12-04 15:00:00",
           "serie": "na",
           "sub_serie": "na",
@@ -58954,19 +58954,6 @@
           "video_type": "quiz_short_fr"
         },
         {
-          "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #04",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_fr"
-        },
-        {
           "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #08",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -59311,19 +59298,6 @@
           "duration": "00:00",
           "published_at": "TBA",
           "state": "CONTENT_READY",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_fr"
-        },
-        {
-          "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #03",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -62529,6 +62503,32 @@
           "video_type": "quiz_short_fr"
         },
         {
+          "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 18:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 18:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_fr"
+        },
+        {
+          "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 15:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_fr"
+        },
+        {
           "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #02",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -62599,7 +62599,7 @@
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-04 15:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "UPLOADED",
           "release_date": "2026-12-04 15:00:00",
           "serie": "na",
           "sub_serie": "na",
@@ -72959,19 +72959,6 @@
           "video_type": "quiz_short_it"
         },
         {
-          "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #04",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_it"
-        },
-        {
           "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -73298,19 +73285,6 @@
         },
         {
           "title": "Cultura Generale: QUASI NESSUNO azzecca queste 35 bufale in salotto 🧠 | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-          "duration": "00:00",
-          "published_at": "TBA",
-          "state": "content_ready",
-          "release_date": null,
-          "serie": "na",
-          "sub_serie": "na",
-          "playlist_id": null,
-          "video_type": "quiz_short_it"
-        },
-        {
-          "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #03",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76885,6 +76859,32 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 17:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 17:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 14:00:00",
+          "state": "content_ready",
+          "release_date": "2026-12-07 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #02",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76955,7 +76955,7 @@
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-04 14:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "UPLOADED",
           "release_date": "2026-12-04 14:00:00",
           "serie": "na",
           "sub_serie": "na",
