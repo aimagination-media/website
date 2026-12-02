@@ -11987,6 +11987,19 @@
           "video_type": "quiz_short_en"
         },
         {
+          "title": "Wii Sports vs Call of Duty: Which Game Sold More Copies? 42 Rounds 🎮",
+          "video_id": "xcyxeL0cyc8",
+          "thumbnail": "https://img.youtube.com/vi/xcyxeL0cyc8/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-02 19:30:00",
+          "state": "published",
+          "release_date": "2026-12-02 19:30:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLf840Gpd3h6o",
+          "video_type": "versus_4k_en"
+        },
+        {
           "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #07",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -16682,6 +16695,25 @@
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PLcF41jszq7pI",
+              "video_type": "versus_4k_en"
+            }
+          ]
+        },
+        "PLf840Gpd3h6o": {
+          "id": "PLf840Gpd3h6o",
+          "title": "OMNIA VS: Pop Culture",
+          "videos": [
+            {
+              "title": "Wii Sports vs Call of Duty: Which Game Sold More Copies? 42 Rounds 🎮",
+              "video_id": "xcyxeL0cyc8",
+              "thumbnail": "https://img.youtube.com/vi/xcyxeL0cyc8/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-02 19:30:00",
+              "state": "published",
+              "release_date": "2026-12-02 19:30:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLf840Gpd3h6o",
               "video_type": "versus_4k_en"
             }
           ]
@@ -30244,12 +30276,25 @@
           "video_type": "quiz_short_es"
         },
         {
+          "title": "¿Qué videojuego vendió más copias? Wii Sports vs Call of Duty, 42 rondas 🎮",
+          "video_id": "AjprveYBRDQ",
+          "thumbnail": "https://img.youtube.com/vi/AjprveYBRDQ/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-02 19:40:00",
+          "state": "published",
+          "release_date": "2026-12-02 19:40:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLH9FZXkaO3Eg",
+          "video_type": "versus_4k_es"
+        },
+        {
           "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #06",
           "video_id": "DU-pVMQ4nTU",
           "thumbnail": "https://img.youtube.com/vi/DU-pVMQ4nTU/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-02 19:00:00",
-          "state": "SCHEDULED",
+          "state": "published",
           "release_date": "2026-12-02 19:00:00",
           "serie": "na",
           "sub_serie": "na",
@@ -35067,6 +35112,25 @@
             }
           ]
         },
+        "PLH9FZXkaO3Eg": {
+          "id": "PLH9FZXkaO3Eg",
+          "title": "OMNIA VS: Cultura Pop",
+          "videos": [
+            {
+              "title": "¿Qué videojuego vendió más copias? Wii Sports vs Call of Duty, 42 rondas 🎮",
+              "video_id": "AjprveYBRDQ",
+              "thumbnail": "https://img.youtube.com/vi/AjprveYBRDQ/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-02 19:40:00",
+              "state": "published",
+              "release_date": "2026-12-02 19:40:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLH9FZXkaO3Eg",
+              "video_type": "versus_4k_es"
+            }
+          ]
+        },
         "PLf84Hmir1qGA": {
           "id": "PLf84Hmir1qGA",
           "title": "Biología y el Mundo Natural",
@@ -37902,7 +37966,7 @@
               "thumbnail": "https://img.youtube.com/vi/DU-pVMQ4nTU/hqdefault.jpg",
               "duration": "00:00",
               "published_at": "2026-12-02 19:00:00",
-              "state": "SCHEDULED",
+              "state": "published",
               "release_date": "2026-12-02 19:00:00",
               "serie": "na",
               "sub_serie": "na",
@@ -48302,6 +48366,19 @@
           "video_type": "quiz_short_de"
         },
         {
+          "title": "Call of Duty vs Wii Sports: Welches Videospiel hat mehr Exemplare verkauft? 🎮",
+          "video_id": "zNkhk7BMD98",
+          "thumbnail": "https://img.youtube.com/vi/zNkhk7BMD98/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-02 19:30:00",
+          "state": "published",
+          "release_date": "2026-12-02 19:30:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLYaZCT7UxBMw",
+          "video_type": "versus_4k_de"
+        },
+        {
           "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #07",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -53082,6 +53159,25 @@
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PLe3Yt_uPw8dc",
+              "video_type": "versus_4k_de"
+            }
+          ]
+        },
+        "PLYaZCT7UxBMw": {
+          "id": "PLYaZCT7UxBMw",
+          "title": "OMNIA VS: Popkultur",
+          "videos": [
+            {
+              "title": "Call of Duty vs Wii Sports: Welches Videospiel hat mehr Exemplare verkauft? 🎮",
+              "video_id": "zNkhk7BMD98",
+              "thumbnail": "https://img.youtube.com/vi/zNkhk7BMD98/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-02 19:30:00",
+              "state": "published",
+              "release_date": "2026-12-02 19:30:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLYaZCT7UxBMw",
               "video_type": "versus_4k_de"
             }
           ]
@@ -62776,6 +62872,19 @@
           "video_type": "quiz_short_fr"
         },
         {
+          "title": "Quel jeu vidéo a vendu le plus ? Wii Sports vs Call of Duty, 42 duels 🎮",
+          "video_id": "Z0tX1FHrE9g",
+          "thumbnail": "https://img.youtube.com/vi/Z0tX1FHrE9g/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-02 19:30:00",
+          "state": "published",
+          "release_date": "2026-12-02 19:30:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLb5xyF9KSjew",
+          "video_type": "versus_4k_fr"
+        },
+        {
           "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #07",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -67322,6 +67431,25 @@
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PLddJLQLt5hQQ",
+              "video_type": "versus_4k_fr"
+            }
+          ]
+        },
+        "PLb5xyF9KSjew": {
+          "id": "PLb5xyF9KSjew",
+          "title": "OMNIA VS: Culture Pop",
+          "videos": [
+            {
+              "title": "Quel jeu vidéo a vendu le plus ? Wii Sports vs Call of Duty, 42 duels 🎮",
+              "video_id": "Z0tX1FHrE9g",
+              "thumbnail": "https://img.youtube.com/vi/Z0tX1FHrE9g/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-02 19:30:00",
+              "state": "published",
+              "release_date": "2026-12-02 19:30:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLb5xyF9KSjew",
               "video_type": "versus_4k_fr"
             }
           ]
@@ -77184,6 +77312,19 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Call of Duty vs Wii Sports: quale videogioco ha venduto di più? 42 duelli 🎮",
+          "video_id": "eUk-YNDSH9o",
+          "thumbnail": "https://img.youtube.com/vi/eUk-YNDSH9o/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-02 19:30:00",
+          "state": "published",
+          "release_date": "2026-12-02 19:30:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLLf7y3GIoH6A",
+          "video_type": "versus_4k_it"
+        },
+        {
           "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #07",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -80760,6 +80901,25 @@
         }
       ],
       "playlists": {
+        "PLLf7y3GIoH6A": {
+          "id": "PLLf7y3GIoH6A",
+          "title": "OMNIA VS: Cultura Pop",
+          "videos": [
+            {
+              "title": "Call of Duty vs Wii Sports: quale videogioco ha venduto di più? 42 duelli 🎮",
+              "video_id": "eUk-YNDSH9o",
+              "thumbnail": "https://img.youtube.com/vi/eUk-YNDSH9o/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-02 19:30:00",
+              "state": "published",
+              "release_date": "2026-12-02 19:30:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLLf7y3GIoH6A",
+              "video_type": "versus_4k_it"
+            }
+          ]
+        },
         "PLWYvHc36zC4o": {
           "id": "PLWYvHc36zC4o",
           "title": "OMNIA VS: Mondo Costruito",
