@@ -25780,6 +25780,79 @@
         }
       }
     },
+    "world_in_numbers": {
+      "title": "World_in_numbers",
+      "description": "",
+      "color": "#71717a",
+      "videos": [
+        {
+          "title": "Ingresos globales de las aerolíneas, divididos entre cada pasajero",
+          "video_id": "ti0ucckqVR8",
+          "thumbnail": "https://img.youtube.com/vi/ti0ucckqVR8/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-09 19:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-09 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_es"
+        },
+        {
+          "title": "La bóveda de oro de Alemania, dividida por persona",
+          "video_id": "kaHIeKGuLqc",
+          "thumbnail": "https://img.youtube.com/vi/kaHIeKGuLqc/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-08 19:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-08 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_es"
+        },
+        {
+          "title": "El beneficio de Ferrari, dividido por auto",
+          "video_id": "9901oFrT4GY",
+          "thumbnail": "https://img.youtube.com/vi/9901oFrT4GY/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 19:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-07 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_es"
+        },
+        {
+          "title": "El valor de Nvidia, dividido por empleado",
+          "video_id": "sz2WuspRadw",
+          "thumbnail": "https://img.youtube.com/vi/sz2WuspRadw/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-06 19:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-06 19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_es"
+        },
+        {
+          "title": "Todo el presupuesto de la UE, dividido entre cada ciudadano de la UE",
+          "video_id": "EHpMcttKir0",
+          "thumbnail": "https://img.youtube.com/vi/EHpMcttKir0/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-05 08:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-05 08:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_es"
+        }
+      ],
+      "playlists": {}
+    },
     "quiz": {
       "title": "Quiz",
       "description": "",
@@ -44858,6 +44931,66 @@
         }
       }
     },
+    "world_in_numbers": {
+      "title": "World_in_numbers",
+      "description": "",
+      "color": "#71717a",
+      "videos": [
+        {
+          "title": "Deutschlands Goldtresor, geteilt pro Person",
+          "video_id": "dqe6qJRsSDI",
+          "thumbnail": "https://img.youtube.com/vi/dqe6qJRsSDI/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-08 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-08 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_de"
+        },
+        {
+          "title": "Ferraris Gewinn, geteilt pro Auto",
+          "video_id": "TwiMjOgSPzw",
+          "thumbnail": "https://img.youtube.com/vi/TwiMjOgSPzw/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-07 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_de"
+        },
+        {
+          "title": "Nvidias Wert, geteilt je Beschäftigten",
+          "video_id": "xLPc8TX54gg",
+          "thumbnail": "https://img.youtube.com/vi/xLPc8TX54gg/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-06 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-06 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_de"
+        },
+        {
+          "title": "Der gesamte EU-Haushalt, geteilt durch jeden EU-Bürger",
+          "video_id": "cTsKRIj259I",
+          "thumbnail": "https://img.youtube.com/vi/cTsKRIj259I/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-05 08:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-05 08:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_de"
+        }
+      ],
+      "playlists": {}
+    },
     "quiz": {
       "title": "Quiz",
       "description": "",
@@ -58920,6 +59053,92 @@
       "description": "Voyage dans l'imagination sans limites de l'art IA",
       "color": "#ec4899",
       "videos": [],
+      "playlists": {}
+    },
+    "world_in_numbers": {
+      "title": "World_in_numbers",
+      "description": "",
+      "color": "#71717a",
+      "videos": [
+        {
+          "title": "Le total des exportations de la Chine éclipse celui de l'Allemagne — jusqu'à la division par habitant",
+          "video_id": "uDZDxgE1G0w",
+          "thumbnail": "https://img.youtube.com/vi/uDZDxgE1G0w/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-12 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-12 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        },
+        {
+          "title": "Recettes mondiales des compagnies aériennes, divisées par chaque passager",
+          "video_id": "4cwcuw31DgI",
+          "thumbnail": "https://img.youtube.com/vi/4cwcuw31DgI/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-09 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-09 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        },
+        {
+          "title": "La chambre forte d'or de l'Allemagne, divisée par personne",
+          "video_id": "uflhf_1ZHKY",
+          "thumbnail": "https://img.youtube.com/vi/uflhf_1ZHKY/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-08 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-08 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        },
+        {
+          "title": "Le bénéfice de Ferrari, divisé par voiture",
+          "video_id": "YcBxLg8SfAM",
+          "thumbnail": "https://img.youtube.com/vi/YcBxLg8SfAM/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-07 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        },
+        {
+          "title": "La valeur de Nvidia, divisée par employé",
+          "video_id": "z4QAnUJJdD8",
+          "thumbnail": "https://img.youtube.com/vi/z4QAnUJJdD8/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-06 15:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-06 15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        },
+        {
+          "title": "Le budget entier de l'UE, divisé par chaque citoyen de l'UE",
+          "video_id": "HprTfd10NMQ",
+          "thumbnail": "https://img.youtube.com/vi/HprTfd10NMQ/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-05 08:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-05 08:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_fr"
+        }
+      ],
       "playlists": {}
     },
     "quiz": {
@@ -73321,6 +73540,79 @@
       "description": "Viaggia nell'immaginazione senza limiti dell'arte IA",
       "color": "#ec4899",
       "videos": [],
+      "playlists": {}
+    },
+    "world_in_numbers": {
+      "title": "World_in_numbers",
+      "description": "",
+      "color": "#71717a",
+      "videos": [
+        {
+          "title": "Ricavi globali delle compagnie aeree, divisi per ogni passeggero",
+          "video_id": "vb5VjjCFTKc",
+          "thumbnail": "https://img.youtube.com/vi/vb5VjjCFTKc/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-09 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-09 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_it"
+        },
+        {
+          "title": "Il caveau d'oro della Germania, diviso per persona",
+          "video_id": "MhyHC6pNNBI",
+          "thumbnail": "https://img.youtube.com/vi/MhyHC6pNNBI/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-08 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-08 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_it"
+        },
+        {
+          "title": "L'utile di Ferrari, diviso per auto",
+          "video_id": "i9LTzoVt1Ho",
+          "thumbnail": "https://img.youtube.com/vi/i9LTzoVt1Ho/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-07 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_it"
+        },
+        {
+          "title": "Il valore di Nvidia, diviso per dipendente",
+          "video_id": "Krp2bmsVFW4",
+          "thumbnail": "https://img.youtube.com/vi/Krp2bmsVFW4/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-06 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-06 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_it"
+        },
+        {
+          "title": "L'intero bilancio dell'UE, diviso per ogni cittadino dell'UE",
+          "video_id": "v9ZaajrjMcc",
+          "thumbnail": "https://img.youtube.com/vi/v9ZaajrjMcc/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-05 08:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-05 08:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "numbers_short_it"
+        }
+      ],
       "playlists": {}
     },
     "quiz": {
