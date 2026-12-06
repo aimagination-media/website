@@ -6458,7 +6458,7 @@
           "release_date": "2026-12-15 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLO76rw3rLeL4",
           "video_type": "numbers_short_en"
         },
         {
@@ -6471,7 +6471,7 @@
           "release_date": "2026-12-14 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLO76rw3rLeL4",
           "video_type": "numbers_short_en"
         },
         {
@@ -6484,7 +6484,7 @@
           "release_date": "2026-12-13 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLO76rw3rLeL4",
           "video_type": "numbers_short_en"
         },
         {
@@ -6497,7 +6497,85 @@
           "release_date": "2026-12-12 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLO76rw3rLeL4",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "Saudi Aramco's Profit, Divided by Every Saudi",
+          "video_id": "CutDX1j85Jo",
+          "thumbnail": "https://img.youtube.com/vi/CutDX1j85Jo/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-11 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "US Healthcare Spending, Divided by Every American",
+          "video_id": "xfL3laJbczQ",
+          "thumbnail": "https://img.youtube.com/vi/xfL3laJbczQ/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-10 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-10 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "Global Airline Revenue, Divided by Every Passenger",
+          "video_id": "dGHCipLlKx4",
+          "thumbnail": "https://img.youtube.com/vi/dGHCipLlKx4/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-09 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-09 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "Germany's Gold Vault, Divided Per Person",
+          "video_id": "HwHC-RpBt74",
+          "thumbnail": "https://img.youtube.com/vi/HwHC-RpBt74/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-08 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-08 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "Ferrari's Profit, Divided Per Car",
+          "video_id": "6hsv4MHji2k",
+          "thumbnail": "https://img.youtube.com/vi/6hsv4MHji2k/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-07 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-07 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
+          "video_type": "numbers_short_en"
+        },
+        {
+          "title": "Nvidia's Value, Divided Per Employee",
+          "video_id": "AFC10LmU68Q",
+          "thumbnail": "https://img.youtube.com/vi/AFC10LmU68Q/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-06 14:00:00",
+          "state": "UPLOADED",
+          "release_date": "2026-12-06 14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLXiKd84OJdBk",
           "video_type": "numbers_short_en"
         },
         {
@@ -6510,11 +6588,167 @@
           "release_date": "2026-12-05 16:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLXiKd84OJdBk",
           "video_type": "numbers_short_en"
         }
       ],
-      "playlists": {}
+      "playlists": {
+        "PLXiKd84OJdBk": {
+          "id": "PLXiKd84OJdBk",
+          "title": "Divided",
+          "videos": [
+            {
+              "title": "The Entire EU Budget, Divided by Every EU Citizen",
+              "video_id": "VXrY_GC9GS4",
+              "thumbnail": "https://img.youtube.com/vi/VXrY_GC9GS4/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-05 16:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-05 16:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Nvidia's Value, Divided Per Employee",
+              "video_id": "AFC10LmU68Q",
+              "thumbnail": "https://img.youtube.com/vi/AFC10LmU68Q/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-06 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-06 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Ferrari's Profit, Divided Per Car",
+              "video_id": "6hsv4MHji2k",
+              "thumbnail": "https://img.youtube.com/vi/6hsv4MHji2k/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-07 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-07 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Germany's Gold Vault, Divided Per Person",
+              "video_id": "HwHC-RpBt74",
+              "thumbnail": "https://img.youtube.com/vi/HwHC-RpBt74/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-08 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-08 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Global Airline Revenue, Divided by Every Passenger",
+              "video_id": "dGHCipLlKx4",
+              "thumbnail": "https://img.youtube.com/vi/dGHCipLlKx4/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-09 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-09 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "US Healthcare Spending, Divided by Every American",
+              "video_id": "xfL3laJbczQ",
+              "thumbnail": "https://img.youtube.com/vi/xfL3laJbczQ/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-10 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-10 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Saudi Aramco's Profit, Divided by Every Saudi",
+              "video_id": "CutDX1j85Jo",
+              "thumbnail": "https://img.youtube.com/vi/CutDX1j85Jo/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-11 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXiKd84OJdBk",
+              "video_type": "numbers_short_en"
+            }
+          ]
+        },
+        "PLO76rw3rLeL4": {
+          "id": "PLO76rw3rLeL4",
+          "title": "The Redraw",
+          "videos": [
+            {
+              "title": "China's Export Total Dwarfs Germany's — Until Divided by People",
+              "video_id": "i7meNaeIeK8",
+              "thumbnail": "https://img.youtube.com/vi/i7meNaeIeK8/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-12 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-12 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLO76rw3rLeL4",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "US Home Prices Tripled Since 1995 — Half Was Inflation",
+              "video_id": "PXIENTnmpWU",
+              "thumbnail": "https://img.youtube.com/vi/PXIENTnmpWU/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-13 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-13 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLO76rw3rLeL4",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "France vs. Germany Tax Burden Shrinks on a Zero-Based Axis",
+              "video_id": "_wZgtDETqqA",
+              "thumbnail": "https://img.youtube.com/vi/_wZgtDETqqA/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-14 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-14 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLO76rw3rLeL4",
+              "video_type": "numbers_short_en"
+            },
+            {
+              "title": "Italian Wages Grew 53% Since 2000 — In Real Euros, They Shrank",
+              "video_id": "2ykZNTIC_PM",
+              "thumbnail": "https://img.youtube.com/vi/2ykZNTIC_PM/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-15 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-15 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLO76rw3rLeL4",
+              "video_type": "numbers_short_en"
+            }
+          ]
+        }
+      }
     },
     "quiz": {
       "title": "Quiz",
@@ -25830,11 +26064,11 @@
           "thumbnail": "https://img.youtube.com/vi/2rGhCSbpd9M/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-12 19:00:00",
-          "state": "PRODUCED",
+          "state": "UPLOADED",
           "release_date": "2026-12-12 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLXxoecGWR2RE",
           "video_type": "numbers_short_es"
         },
         {
@@ -25847,7 +26081,7 @@
           "release_date": "2026-12-11 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25860,7 +26094,7 @@
           "release_date": "2026-12-10 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25873,7 +26107,7 @@
           "release_date": "2026-12-09 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25886,7 +26120,7 @@
           "release_date": "2026-12-08 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25899,7 +26133,7 @@
           "release_date": "2026-12-07 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25912,7 +26146,7 @@
           "release_date": "2026-12-06 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         },
         {
@@ -25925,11 +26159,128 @@
           "release_date": "2026-12-05 08:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLFGzkrWU0YwY",
           "video_type": "numbers_short_es"
         }
       ],
-      "playlists": {}
+      "playlists": {
+        "PLFGzkrWU0YwY": {
+          "id": "PLFGzkrWU0YwY",
+          "title": "Dividido entre todos",
+          "videos": [
+            {
+              "title": "Todo el presupuesto de la UE, dividido entre cada ciudadano de la UE",
+              "video_id": "EHpMcttKir0",
+              "thumbnail": "https://img.youtube.com/vi/EHpMcttKir0/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-05 08:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-05 08:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "El valor de Nvidia, dividido por empleado",
+              "video_id": "sz2WuspRadw",
+              "thumbnail": "https://img.youtube.com/vi/sz2WuspRadw/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-06 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-06 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "El beneficio de Ferrari, dividido por auto",
+              "video_id": "9901oFrT4GY",
+              "thumbnail": "https://img.youtube.com/vi/9901oFrT4GY/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-07 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-07 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "La bóveda de oro de Alemania, dividida por persona",
+              "video_id": "kaHIeKGuLqc",
+              "thumbnail": "https://img.youtube.com/vi/kaHIeKGuLqc/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-08 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-08 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "Ingresos globales de las aerolíneas, divididos entre cada pasajero",
+              "video_id": "ti0ucckqVR8",
+              "thumbnail": "https://img.youtube.com/vi/ti0ucckqVR8/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-09 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-09 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "Gasto en salud de Estados Unidos, dividido entre cada estadounidense",
+              "video_id": "KjdwlJoIzmM",
+              "thumbnail": "https://img.youtube.com/vi/KjdwlJoIzmM/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-10 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-10 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            },
+            {
+              "title": "El beneficio de Saudi Aramco, dividido entre cada saudí",
+              "video_id": "0uSzz1aAx7c",
+              "thumbnail": "https://img.youtube.com/vi/0uSzz1aAx7c/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-11 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLFGzkrWU0YwY",
+              "video_type": "numbers_short_es"
+            }
+          ]
+        },
+        "PLXxoecGWR2RE": {
+          "id": "PLXxoecGWR2RE",
+          "title": "Redibujado",
+          "videos": [
+            {
+              "title": "El total de exportaciones de China empequeñece el de Alemania — hasta dividirlo por personas",
+              "video_id": "2rGhCSbpd9M",
+              "thumbnail": "https://img.youtube.com/vi/2rGhCSbpd9M/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-12 19:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-12 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLXxoecGWR2RE",
+              "video_type": "numbers_short_es"
+            }
+          ]
+        }
+      }
     },
     "quiz": {
       "title": "Quiz",
@@ -45024,7 +45375,7 @@
           "release_date": "2026-12-12 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLbozSavDCOpQ",
           "video_type": "numbers_short_de"
         },
         {
@@ -45037,7 +45388,7 @@
           "release_date": "2026-12-11 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45050,7 +45401,7 @@
           "release_date": "2026-12-10 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45063,7 +45414,7 @@
           "release_date": "2026-12-09 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45076,7 +45427,7 @@
           "release_date": "2026-12-08 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45089,7 +45440,7 @@
           "release_date": "2026-12-07 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45102,7 +45453,7 @@
           "release_date": "2026-12-06 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         },
         {
@@ -45115,11 +45466,128 @@
           "release_date": "2026-12-05 08:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcXNl-_Nyl88",
           "video_type": "numbers_short_de"
         }
       ],
-      "playlists": {}
+      "playlists": {
+        "PLcXNl-_Nyl88": {
+          "id": "PLcXNl-_Nyl88",
+          "title": "Pro Kopf geteilt",
+          "videos": [
+            {
+              "title": "Der gesamte EU-Haushalt, geteilt durch jeden EU-Bürger",
+              "video_id": "cTsKRIj259I",
+              "thumbnail": "https://img.youtube.com/vi/cTsKRIj259I/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-05 08:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-05 08:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "Nvidias Wert, geteilt je Beschäftigten",
+              "video_id": "xLPc8TX54gg",
+              "thumbnail": "https://img.youtube.com/vi/xLPc8TX54gg/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-06 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-06 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "Ferraris Gewinn, geteilt pro Auto",
+              "video_id": "TwiMjOgSPzw",
+              "thumbnail": "https://img.youtube.com/vi/TwiMjOgSPzw/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-07 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-07 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "Deutschlands Goldtresor, geteilt pro Person",
+              "video_id": "dqe6qJRsSDI",
+              "thumbnail": "https://img.youtube.com/vi/dqe6qJRsSDI/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-08 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-08 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "Weltweiter Umsatz der Fluggesellschaften, geteilt auf jeden Passagier",
+              "video_id": "2CZam6bNpng",
+              "thumbnail": "https://img.youtube.com/vi/2CZam6bNpng/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-09 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-09 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "US-Gesundheitsausgaben, geteilt durch jeden Amerikaner",
+              "video_id": "A6-Z0DpPi-c",
+              "thumbnail": "https://img.youtube.com/vi/A6-Z0DpPi-c/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-10 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-10 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            },
+            {
+              "title": "Saudi Aramcos Gewinn, geteilt auf jeden Saudi",
+              "video_id": "CulmKWffVWA",
+              "thumbnail": "https://img.youtube.com/vi/CulmKWffVWA/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-11 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcXNl-_Nyl88",
+              "video_type": "numbers_short_de"
+            }
+          ]
+        },
+        "PLbozSavDCOpQ": {
+          "id": "PLbozSavDCOpQ",
+          "title": "Neu gezeichnet",
+          "videos": [
+            {
+              "title": "Chinas Exportsumme überragt Deutschlands — bis sie durch die Menschen geteilt wird",
+              "video_id": "whzA3vwEtUI",
+              "thumbnail": "https://img.youtube.com/vi/whzA3vwEtUI/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-12 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-12 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLbozSavDCOpQ",
+              "video_type": "numbers_short_de"
+            }
+          ]
+        }
+      }
     },
     "quiz": {
       "title": "Quiz",
@@ -59200,7 +59668,7 @@
           "release_date": "2026-12-12 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLcxoEFenvano",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59213,7 +59681,7 @@
           "release_date": "2026-12-11 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59226,7 +59694,7 @@
           "release_date": "2026-12-10 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59239,7 +59707,7 @@
           "release_date": "2026-12-09 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59252,7 +59720,7 @@
           "release_date": "2026-12-08 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59265,7 +59733,7 @@
           "release_date": "2026-12-07 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59278,7 +59746,7 @@
           "release_date": "2026-12-06 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         },
         {
@@ -59291,11 +59759,128 @@
           "release_date": "2026-12-05 08:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLCKgp-kVhvCM",
           "video_type": "numbers_short_fr"
         }
       ],
-      "playlists": {}
+      "playlists": {
+        "PLCKgp-kVhvCM": {
+          "id": "PLCKgp-kVhvCM",
+          "title": "Divisé par tous",
+          "videos": [
+            {
+              "title": "Le budget entier de l'UE, divisé par chaque citoyen de l'UE",
+              "video_id": "HprTfd10NMQ",
+              "thumbnail": "https://img.youtube.com/vi/HprTfd10NMQ/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-05 08:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-05 08:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "La valeur de Nvidia, divisée par employé",
+              "video_id": "z4QAnUJJdD8",
+              "thumbnail": "https://img.youtube.com/vi/z4QAnUJJdD8/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-06 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-06 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "Le bénéfice de Ferrari, divisé par voiture",
+              "video_id": "YcBxLg8SfAM",
+              "thumbnail": "https://img.youtube.com/vi/YcBxLg8SfAM/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-07 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-07 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "La chambre forte d'or de l'Allemagne, divisée par personne",
+              "video_id": "uflhf_1ZHKY",
+              "thumbnail": "https://img.youtube.com/vi/uflhf_1ZHKY/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-08 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-08 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "Recettes mondiales des compagnies aériennes, divisées par chaque passager",
+              "video_id": "4cwcuw31DgI",
+              "thumbnail": "https://img.youtube.com/vi/4cwcuw31DgI/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-09 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-09 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "Dépenses de santé des États-Unis, divisées par chaque Américain",
+              "video_id": "elmkOkrVg-A",
+              "thumbnail": "https://img.youtube.com/vi/elmkOkrVg-A/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-10 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-10 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            },
+            {
+              "title": "Le bénéfice de Saudi Aramco, divisé par chaque Saoudien",
+              "video_id": "-cjLOyqQw1M",
+              "thumbnail": "https://img.youtube.com/vi/-cjLOyqQw1M/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-11 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLCKgp-kVhvCM",
+              "video_type": "numbers_short_fr"
+            }
+          ]
+        },
+        "PLcxoEFenvano": {
+          "id": "PLcxoEFenvano",
+          "title": "Redessiné",
+          "videos": [
+            {
+              "title": "Le total des exportations de la Chine éclipse celui de l'Allemagne — jusqu'à la division par habitant",
+              "video_id": "uDZDxgE1G0w",
+              "thumbnail": "https://img.youtube.com/vi/uDZDxgE1G0w/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-12 15:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-12 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLcxoEFenvano",
+              "video_type": "numbers_short_fr"
+            }
+          ]
+        }
+      }
     },
     "quiz": {
       "title": "Quiz",
@@ -73713,7 +74298,7 @@
           "release_date": "2026-12-12 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLc965ixc7fnI",
           "video_type": "numbers_short_it"
         },
         {
@@ -73726,7 +74311,7 @@
           "release_date": "2026-12-11 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73739,7 +74324,7 @@
           "release_date": "2026-12-10 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73752,7 +74337,7 @@
           "release_date": "2026-12-09 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73765,7 +74350,7 @@
           "release_date": "2026-12-08 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73778,7 +74363,7 @@
           "release_date": "2026-12-07 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73791,7 +74376,7 @@
           "release_date": "2026-12-06 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         },
         {
@@ -73804,11 +74389,128 @@
           "release_date": "2026-12-05 08:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLdNvvci3mHBY",
           "video_type": "numbers_short_it"
         }
       ],
-      "playlists": {}
+      "playlists": {
+        "PLdNvvci3mHBY": {
+          "id": "PLdNvvci3mHBY",
+          "title": "Diviso per tutti",
+          "videos": [
+            {
+              "title": "L'intero bilancio dell'UE, diviso per ogni cittadino dell'UE",
+              "video_id": "v9ZaajrjMcc",
+              "thumbnail": "https://img.youtube.com/vi/v9ZaajrjMcc/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-05 08:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-05 08:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "Il valore di Nvidia, diviso per dipendente",
+              "video_id": "Krp2bmsVFW4",
+              "thumbnail": "https://img.youtube.com/vi/Krp2bmsVFW4/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-06 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-06 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "L'utile di Ferrari, diviso per auto",
+              "video_id": "i9LTzoVt1Ho",
+              "thumbnail": "https://img.youtube.com/vi/i9LTzoVt1Ho/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-07 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-07 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "Il caveau d'oro della Germania, diviso per persona",
+              "video_id": "MhyHC6pNNBI",
+              "thumbnail": "https://img.youtube.com/vi/MhyHC6pNNBI/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-08 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-08 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "Ricavi globali delle compagnie aeree, divisi per ogni passeggero",
+              "video_id": "vb5VjjCFTKc",
+              "thumbnail": "https://img.youtube.com/vi/vb5VjjCFTKc/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-09 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-09 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "Spesa sanitaria degli Stati Uniti, divisa per ogni americano",
+              "video_id": "siIjopm4S-4",
+              "thumbnail": "https://img.youtube.com/vi/siIjopm4S-4/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-10 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-10 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            },
+            {
+              "title": "L'utile di Saudi Aramco, diviso per ogni saudita",
+              "video_id": "HpulFR-S9g8",
+              "thumbnail": "https://img.youtube.com/vi/HpulFR-S9g8/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-11 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdNvvci3mHBY",
+              "video_type": "numbers_short_it"
+            }
+          ]
+        },
+        "PLc965ixc7fnI": {
+          "id": "PLc965ixc7fnI",
+          "title": "Ridisegnato",
+          "videos": [
+            {
+              "title": "L'export totale della Cina sovrasta quello della Germania — finché non si divide per le persone",
+              "video_id": "oukHHkn0EMs",
+              "thumbnail": "https://img.youtube.com/vi/oukHHkn0EMs/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-12 14:00:00",
+              "state": "UPLOADED",
+              "release_date": "2026-12-12 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLc965ixc7fnI",
+              "video_type": "numbers_short_it"
+            }
+          ]
+        }
+      }
     },
     "quiz": {
       "title": "Quiz",
