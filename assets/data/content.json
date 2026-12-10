@@ -6501,6 +6501,19 @@
           "video_type": "numbers_short_en"
         },
         {
+          "title": "Every Norwegian Is a Millionaire, on Paper",
+          "video_id": "Pb46yohUPvQ",
+          "thumbnail": "https://img.youtube.com/vi/Pb46yohUPvQ/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11T14:00:00",
+          "state": "SCHEDULED",
+          "release_date": "2026-12-11T14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLdIOUkCMNFU8",
+          "video_type": "numbers_4k_en"
+        },
+        {
           "title": "Saudi Aramco's Profit, Divided by Every Saudi",
           "video_id": "CutDX1j85Jo",
           "thumbnail": "https://img.youtube.com/vi/CutDX1j85Jo/hqdefault.jpg",
@@ -6687,6 +6700,25 @@
               "sub_serie": "na",
               "playlist_id": "PLXiKd84OJdBk",
               "video_type": "numbers_short_en"
+            }
+          ]
+        },
+        "PLdIOUkCMNFU8": {
+          "id": "PLdIOUkCMNFU8",
+          "title": "How X Makes Money",
+          "videos": [
+            {
+              "title": "Every Norwegian Is a Millionaire, on Paper",
+              "video_id": "Pb46yohUPvQ",
+              "thumbnail": "https://img.youtube.com/vi/Pb46yohUPvQ/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11T14:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11T14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLdIOUkCMNFU8",
+              "video_type": "numbers_4k_en"
             }
           ]
         },
@@ -12555,28 +12587,28 @@
         },
         {
           "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "xyXXsCgZSiQ",
+          "thumbnail": "https://img.youtube.com/vi/xyXXsCgZSiQ/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 17:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 17:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
           "video_type": "quiz_short_en"
         },
         {
           "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #05",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "HXNk76nkNG0",
+          "thumbnail": "https://img.youtube.com/vi/HXNk76nkNG0/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 14:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
           "video_type": "quiz_short_en"
         },
         {
@@ -19206,6 +19238,32 @@
               "published_at": "2026-12-10 17:00:00",
               "state": "published",
               "release_date": "2026-12-10 17:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+              "video_type": "quiz_short_en"
+            },
+            {
+              "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #05",
+              "video_id": "HXNk76nkNG0",
+              "thumbnail": "https://img.youtube.com/vi/HXNk76nkNG0/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 14:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+              "video_type": "quiz_short_en"
+            },
+            {
+              "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #06",
+              "video_id": "xyXXsCgZSiQ",
+              "thumbnail": "https://img.youtube.com/vi/xyXXsCgZSiQ/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 17:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 17:00:00",
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
@@ -26072,6 +26130,19 @@
           "video_type": "numbers_short_es"
         },
         {
+          "title": "Cada noruego es millonario, sobre el papel",
+          "video_id": "qTlt3_Zu-HE",
+          "thumbnail": "https://img.youtube.com/vi/qTlt3_Zu-HE/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11T19:00:00",
+          "state": "SCHEDULED",
+          "release_date": "2026-12-11T19:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLInuApFq9FRw",
+          "video_type": "numbers_4k_es"
+        },
+        {
           "title": "El beneficio de Saudi Aramco, dividido entre cada saudí",
           "video_id": "0uSzz1aAx7c",
           "thumbnail": "https://img.youtube.com/vi/0uSzz1aAx7c/hqdefault.jpg",
@@ -26258,6 +26329,25 @@
               "sub_serie": "na",
               "playlist_id": "PLFGzkrWU0YwY",
               "video_type": "numbers_short_es"
+            }
+          ]
+        },
+        "PLInuApFq9FRw": {
+          "id": "PLInuApFq9FRw",
+          "title": "De qué vive X",
+          "videos": [
+            {
+              "title": "Cada noruego es millonario, sobre el papel",
+              "video_id": "qTlt3_Zu-HE",
+              "thumbnail": "https://img.youtube.com/vi/qTlt3_Zu-HE/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11T19:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11T19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLInuApFq9FRw",
+              "video_type": "numbers_4k_es"
             }
           ]
         },
@@ -31541,28 +31631,28 @@
         },
         {
           "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "YBQg5GsbAdw",
+          "thumbnail": "https://img.youtube.com/vi/YBQg5GsbAdw/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 22:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 22:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
           "video_type": "quiz_short_es"
         },
         {
           "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "nBVr9Le3rsw",
+          "thumbnail": "https://img.youtube.com/vi/nBVr9Le3rsw/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 19:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 19:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
           "video_type": "quiz_short_es"
         },
         {
@@ -38362,6 +38452,32 @@
               "published_at": "2026-12-10 22:00:00",
               "state": "published",
               "release_date": "2026-12-10 22:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+              "video_type": "quiz_short_es"
+            },
+            {
+              "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
+              "video_id": "nBVr9Le3rsw",
+              "thumbnail": "https://img.youtube.com/vi/nBVr9Le3rsw/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 19:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 19:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+              "video_type": "quiz_short_es"
+            },
+            {
+              "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
+              "video_id": "YBQg5GsbAdw",
+              "thumbnail": "https://img.youtube.com/vi/YBQg5GsbAdw/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 22:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 22:00:00",
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
@@ -45379,6 +45495,19 @@
           "video_type": "numbers_short_de"
         },
         {
+          "title": "Jeder Norweger ist Millionär – auf dem Papier",
+          "video_id": "RZAgfi9WyjU",
+          "thumbnail": "https://img.youtube.com/vi/RZAgfi9WyjU/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11T15:00:00",
+          "state": "SCHEDULED",
+          "release_date": "2026-12-11T15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLLQrrcGc1BKY",
+          "video_type": "numbers_4k_de"
+        },
+        {
           "title": "Saudi Aramcos Gewinn, geteilt auf jeden Saudi",
           "video_id": "CulmKWffVWA",
           "thumbnail": "https://img.youtube.com/vi/CulmKWffVWA/hqdefault.jpg",
@@ -45565,6 +45694,25 @@
               "sub_serie": "na",
               "playlist_id": "PLcXNl-_Nyl88",
               "video_type": "numbers_short_de"
+            }
+          ]
+        },
+        "PLLQrrcGc1BKY": {
+          "id": "PLLQrrcGc1BKY",
+          "title": "Wovon lebt X?",
+          "videos": [
+            {
+              "title": "Jeder Norweger ist Millionär – auf dem Papier",
+              "video_id": "RZAgfi9WyjU",
+              "thumbnail": "https://img.youtube.com/vi/RZAgfi9WyjU/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11T15:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11T15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLLQrrcGc1BKY",
+              "video_type": "numbers_4k_de"
             }
           ]
         },
@@ -50354,28 +50502,28 @@
         },
         {
           "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "BoFJOL2ej40",
+          "thumbnail": "https://img.youtube.com/vi/BoFJOL2ej40/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 18:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 18:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
           "video_type": "quiz_short_de"
         },
         {
           "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #05",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "rQjZoYjN0y4",
+          "thumbnail": "https://img.youtube.com/vi/rQjZoYjN0y4/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 15:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
           "video_type": "quiz_short_de"
         },
         {
@@ -57064,6 +57212,32 @@
               "video_type": "quiz_short_de"
             },
             {
+              "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #05",
+              "video_id": "rQjZoYjN0y4",
+              "thumbnail": "https://img.youtube.com/vi/rQjZoYjN0y4/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 15:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+              "video_type": "quiz_short_de"
+            },
+            {
+              "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #06",
+              "video_id": "BoFJOL2ej40",
+              "thumbnail": "https://img.youtube.com/vi/BoFJOL2ej40/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 18:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 18:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+              "video_type": "quiz_short_de"
+            },
+            {
               "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #07",
               "video_id": "SqKRjCLwZgg",
               "thumbnail": "https://img.youtube.com/vi/SqKRjCLwZgg/hqdefault.jpg",
@@ -59672,6 +59846,19 @@
           "video_type": "numbers_short_fr"
         },
         {
+          "title": "Chaque Norvégien est millionnaire, sur le papier",
+          "video_id": "ji6f1P53ZnM",
+          "thumbnail": "https://img.youtube.com/vi/ji6f1P53ZnM/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11T15:00:00",
+          "state": "SCHEDULED",
+          "release_date": "2026-12-11T15:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLBICBlOhF-bQ",
+          "video_type": "numbers_4k_fr"
+        },
+        {
           "title": "Le bénéfice de Saudi Aramco, divisé par chaque Saoudien",
           "video_id": "-cjLOyqQw1M",
           "thumbnail": "https://img.youtube.com/vi/-cjLOyqQw1M/hqdefault.jpg",
@@ -59858,6 +60045,25 @@
               "sub_serie": "na",
               "playlist_id": "PLCKgp-kVhvCM",
               "video_type": "numbers_short_fr"
+            }
+          ]
+        },
+        "PLBICBlOhF-bQ": {
+          "id": "PLBICBlOhF-bQ",
+          "title": "De quoi vit X ?",
+          "videos": [
+            {
+              "title": "Chaque Norvégien est millionnaire, sur le papier",
+              "video_id": "ji6f1P53ZnM",
+              "thumbnail": "https://img.youtube.com/vi/ji6f1P53ZnM/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11T15:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11T15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLBICBlOhF-bQ",
+              "video_type": "numbers_4k_fr"
             }
           ]
         },
@@ -65570,28 +65776,28 @@
         },
         {
           "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "-EkFnrrPr1o",
+          "thumbnail": "https://img.youtube.com/vi/-EkFnrrPr1o/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 18:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 18:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLVE4mdl-HN5E",
           "video_type": "quiz_short_fr"
         },
         {
           "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #05",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "izY57oMsnbs",
+          "thumbnail": "https://img.youtube.com/vi/izY57oMsnbs/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 15:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 15:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PLVE4mdl-HN5E",
           "video_type": "quiz_short_fr"
         },
         {
@@ -72051,6 +72257,32 @@
               "video_type": "quiz_short_fr"
             },
             {
+              "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #05",
+              "video_id": "izY57oMsnbs",
+              "thumbnail": "https://img.youtube.com/vi/izY57oMsnbs/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 15:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 15:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLVE4mdl-HN5E",
+              "video_type": "quiz_short_fr"
+            },
+            {
+              "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #06",
+              "video_id": "-EkFnrrPr1o",
+              "thumbnail": "https://img.youtube.com/vi/-EkFnrrPr1o/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 18:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 18:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLVE4mdl-HN5E",
+              "video_type": "quiz_short_fr"
+            },
+            {
               "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #07",
               "video_id": "X4URHGbEg5M",
               "thumbnail": "https://img.youtube.com/vi/X4URHGbEg5M/hqdefault.jpg",
@@ -74302,6 +74534,19 @@
           "video_type": "numbers_short_it"
         },
         {
+          "title": "Ogni norvegese è milionario, sulla carta",
+          "video_id": "yLKobTyFVqI",
+          "thumbnail": "https://img.youtube.com/vi/yLKobTyFVqI/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "2026-12-11T14:00:00",
+          "state": "SCHEDULED",
+          "release_date": "2026-12-11T14:00:00",
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": "PLNaIe78G7ab4",
+          "video_type": "numbers_4k_it"
+        },
+        {
           "title": "L'utile di Saudi Aramco, diviso per ogni saudita",
           "video_id": "HpulFR-S9g8",
           "thumbnail": "https://img.youtube.com/vi/HpulFR-S9g8/hqdefault.jpg",
@@ -74488,6 +74733,25 @@
               "sub_serie": "na",
               "playlist_id": "PLdNvvci3mHBY",
               "video_type": "numbers_short_it"
+            }
+          ]
+        },
+        "PLNaIe78G7ab4": {
+          "id": "PLNaIe78G7ab4",
+          "title": "Di cosa vive X?",
+          "videos": [
+            {
+              "title": "Ogni norvegese è milionario, sulla carta",
+              "video_id": "yLKobTyFVqI",
+              "thumbnail": "https://img.youtube.com/vi/yLKobTyFVqI/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11T14:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11T14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PLNaIe78G7ab4",
+              "video_type": "numbers_4k_it"
             }
           ]
         },
@@ -76182,6 +76446,19 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #18",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #26",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76196,6 +76473,19 @@
         },
         {
           "title": "Cultura Generale: QUASI NESSUNO azzecca queste 35 bufale in salotto 🧠 | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #23",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76227,6 +76517,19 @@
           "duration": "00:00",
           "published_at": "TBA",
           "state": "BAD_VIDEO_DROP",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #20",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -76287,6 +76590,32 @@
         },
         {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #33",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #27",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #16",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76455,6 +76784,32 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #19",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #26",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Quiz Vita Quotidiana — 40 Domande: RIESCI a Spiegare il Pane Imburrato? 🍞 | Short #10",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76468,12 +76823,64 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #07",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #09",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #08",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Quiz cultura generale: 40 fatti quotidiani che MESCOLI senza accorgertene 🤯 | Short #10",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "TBA",
           "state": "PRODUCED",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #06",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -76533,6 +76940,19 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #11",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #05",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76559,7 +76979,46 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #30",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #04",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #16",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #17",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76578,6 +77037,19 @@
           "duration": "00:00",
           "published_at": "TBA",
           "state": "CONTENT_READY",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #02",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -76637,7 +77109,33 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #22",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #32",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #33",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76663,6 +77161,19 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #13",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz: 40 miti da sfatare che a casa credevi veri 🏠 | Short #10",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76677,6 +77188,19 @@
         },
         {
           "title": "Cultura Generale: QUASI NESSUNO azzecca queste 35 bufale in salotto 🧠 | Short #01",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #32",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76716,6 +77240,19 @@
         },
         {
           "title": "Cultura Generale: QUASI NESSUNO azzecca queste 35 bufale in salotto 🧠 | Short #02",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #01",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -76780,6 +77317,19 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #14",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Quiz Vita Quotidiana — 40 Domande: RIESCI a Spiegare il Pane Imburrato? 🍞 | Short #08",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -76806,12 +77356,64 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #29",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #03",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Quiz Vita Quotidiana — 40 Domande: RIESCI a Spiegare il Pane Imburrato? 🍞 | Short #11",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "TBA",
           "state": "CONTENT_READY",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #05",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #25",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
           "release_date": null,
           "serie": "na",
           "sub_serie": "na",
@@ -77027,7 +77629,33 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #21",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #25",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #15",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -77118,6 +77746,45 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #12",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #10",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #31",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #19",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -77183,7 +77850,33 @@
           "video_type": "quiz_short_it"
         },
         {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #24",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
           "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #12",
+          "video_id": null,
+          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "duration": "00:00",
+          "published_at": "TBA",
+          "state": "content_ready",
+          "release_date": null,
+          "serie": "na",
+          "sub_serie": "na",
+          "playlist_id": null,
+          "video_type": "quiz_short_it"
+        },
+        {
+          "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #28",
           "video_id": null,
           "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
           "duration": "00:00",
@@ -80720,28 +81413,28 @@
         },
         {
           "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "mTGFlK-b25c",
+          "thumbnail": "https://img.youtube.com/vi/mTGFlK-b25c/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 17:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 17:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
           "video_type": "quiz_short_it"
         },
         {
           "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #05",
-          "video_id": null,
-          "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+          "video_id": "caLaUPzBEj0",
+          "thumbnail": "https://img.youtube.com/vi/caLaUPzBEj0/hqdefault.jpg",
           "duration": "00:00",
           "published_at": "2026-12-11 14:00:00",
-          "state": "READY_FOR_UPLOAD",
+          "state": "SCHEDULED",
           "release_date": "2026-12-11 14:00:00",
           "serie": "na",
           "sub_serie": "na",
-          "playlist_id": null,
+          "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
           "video_type": "quiz_short_it"
         },
         {
@@ -86169,6 +86862,32 @@
               "published_at": "2026-12-10 17:00:00",
               "state": "published",
               "release_date": "2026-12-10 17:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+              "video_type": "quiz_short_it"
+            },
+            {
+              "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #05",
+              "video_id": "caLaUPzBEj0",
+              "thumbnail": "https://img.youtube.com/vi/caLaUPzBEj0/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 14:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 14:00:00",
+              "serie": "na",
+              "sub_serie": "na",
+              "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+              "video_type": "quiz_short_it"
+            },
+            {
+              "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
+              "video_id": "mTGFlK-b25c",
+              "thumbnail": "https://img.youtube.com/vi/mTGFlK-b25c/hqdefault.jpg",
+              "duration": "00:00",
+              "published_at": "2026-12-11 17:00:00",
+              "state": "SCHEDULED",
+              "release_date": "2026-12-11 17:00:00",
               "serie": "na",
               "sub_serie": "na",
               "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
