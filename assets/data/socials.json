@@ -139,7 +139,8 @@
                 },
                 "url": "https://www.youtube.com/@PerCapitaEN",
                 "id": "per_capita_en",
-                "accent": "#2EC4B6"
+                "accent": "#2EC4B6",
+                "logo": "assets/img/per-capita/en.png"
             },
             {
                 "platform": "youtube",
@@ -158,7 +159,8 @@
                 },
                 "url": "https://www.youtube.com/@PerCapitaES",
                 "id": "per_capita_es",
-                "accent": "#2EC4B6"
+                "accent": "#2EC4B6",
+                "logo": "assets/img/per-capita/es.png"
             },
             {
                 "platform": "youtube",
@@ -177,7 +179,8 @@
                 },
                 "url": "https://www.youtube.com/@PerCapitaDE",
                 "id": "per_capita_de",
-                "accent": "#2EC4B6"
+                "accent": "#2EC4B6",
+                "logo": "assets/img/per-capita/de.png"
             },
             {
                 "platform": "youtube",
@@ -196,7 +199,8 @@
                 },
                 "url": "https://www.youtube.com/@PerCapitaFR",
                 "id": "per_capita_fr",
-                "accent": "#2EC4B6"
+                "accent": "#2EC4B6",
+                "logo": "assets/img/per-capita/fr.png"
             },
             {
                 "platform": "youtube",
@@ -215,7 +219,8 @@
                 },
                 "url": "https://www.youtube.com/@PerCapitaIT",
                 "id": "per_capita_it",
-                "accent": "#2EC4B6"
+                "accent": "#2EC4B6",
+                "logo": "assets/img/per-capita/it.png"
             },
             {
                 "platform": "youtube",
@@ -240,60 +245,6 @@
                 "url": "https://www.youtube.com/channel/UCzx4ArnQeTqLHNOYJv7h_cQ",
                 "id": "ai_vivid_dreams",
                 "accent": "#ec4899"
-            },
-            {
-                "platform": "youtube",
-                "channel_dev_id": "Stories",
-                "handle": "Imagination Station",
-                "multi_lang_channel": "true",
-                "language": "English",
-                "lang_code": "en",
-                "description": {
-                    "en": "For readers that crave a story of the imagination of AI, narrated and visually synced for you to read along.",
-                    "es": "Para quienes buscan historias narradas por IA, con texto sincronizado para leer en voz alta.",
-                    "de": "Für Leser, die KI-Geschichten mit synchronem Text zum Mitlesen suchen.",
-                    "fr": "Pour les lecteurs qui veulent des histoires IA narrées, avec texte synchronisé.",
-                    "it": "Per chi ama storie narrate dall'IA, con testo sincronizzato da seguire."
-                },
-                "url": "https://www.youtube.com/channel/UCUwGW5fJRTTauKtzIPonPzA",
-                "id": "imagination_station_en",
-                "accent": "#f59e0b"
-            },
-            {
-                "platform": "youtube",
-                "channel_dev_id": "Stories",
-                "handle": "Libros Vivos",
-                "multi_lang_channel": "true",
-                "language": "Spanish",
-                "lang_code": "es",
-                "description": {
-                    "en": "Spanish AI-narrated stories with read-along visuals.",
-                    "es": "Para lectores que anhelan una historia de la imaginación de la IA, narrada y sincronizada visualmente para que sigas la lectura.",
-                    "de": "Spanische KI-Geschichten mit synchronem Lesetext.",
-                    "fr": "Histoires narrées par l'IA en espagnol, avec texte synchronisé.",
-                    "it": "Storie narrate dall'IA in spagnolo, con testo sincronizzato."
-                },
-                "url": "https://www.youtube.com/channel/UCdPgBzyq5Z7o0owzw3rsdsg",
-                "id": "imagination_station_es",
-                "accent": "#f59e0b"
-            },
-            {
-                "platform": "youtube",
-                "channel_dev_id": "Stories",
-                "handle": "Bücher Leben",
-                "multi_lang_channel": "true",
-                "language": "German",
-                "lang_code": "de",
-                "description": {
-                    "en": "German AI-narrated stories with read-along visuals.",
-                    "es": "Historias alemanas narradas por IA con texto sincronizado.",
-                    "de": "Für Leser, die sich nach einer Geschichte aus der Vorstellungskraft der KI sehnen – erzählt und visuell synchronisiert zum Mitlesen.",
-                    "fr": "Histoires allemandes narrées par l'IA, avec texte synchronisé.",
-                    "it": "Storie tedesche narrate dall'IA, con testo sincronizzato."
-                },
-                "url": "https://www.youtube.com/channel/UCvDczi3G2Sa04mZfIb9Enqw",
-                "id": "imagination_station_de",
-                "accent": "#f59e0b"
             }
         ]
     },

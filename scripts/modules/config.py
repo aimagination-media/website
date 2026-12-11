@@ -72,3 +72,5 @@ VIDEO_CARD_FIELDS = (
     'playlist_id',
     'video_type',
 )
+# Channels kept out of the public hub (legacy). Owner 2026-12-11: Imagination Station.
+HIDDEN_CHANNELS = {'book', 'stories'}

@@ -8,6 +8,7 @@ from .config import (
     CHANNEL_INFO,
     CHANNEL_NAME_MAPPING,
     VIDEO_CARD_FIELDS,
+    HIDDEN_CHANNELS,
 )
 from .utils import load_cache, save_cache
 from .youtube import fetch_playlist_title
@@ -122,6 +123,8 @@ def scan_vault():
                 # Determine Channel Display Name
                 # Priority: frontmatter channel_public_name > CHANNEL_NAME_MAPPING > CHANNEL_INFO > fallback
                 channel_key = meta['channel'].lower()
+                if channel_key in HIDDEN_CHANNELS:
+                    continue
                 channel_display_name = (
                     meta.get('channel_public_name') or 
                     CHANNEL_NAME_MAPPING.get(channel_key, {}).get(lang) or
