@@ -4198,11 +4198,11 @@
         "video_id": "YBQg5GsbAdw",
         "thumbnail": "https://img.youtube.com/vi/YBQg5GsbAdw/hqdefault.jpg",
         "published_at": "2026-12-11 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
@@ -9803,6 +9803,17 @@
             "video_id": "nBVr9Le3rsw",
             "thumbnail": "https://img.youtube.com/vi/nBVr9Le3rsw/hqdefault.jpg",
             "published_at": "2026-12-11 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "off"
+          },
+          {
+            "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
+            "video_id": "YBQg5GsbAdw",
+            "thumbnail": "https://img.youtube.com/vi/YBQg5GsbAdw/hqdefault.jpg",
+            "published_at": "2026-12-11 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
