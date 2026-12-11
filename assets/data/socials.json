@@ -221,30 +221,6 @@
                 "id": "per_capita_it",
                 "accent": "#2EC4B6",
                 "logo": "assets/img/per-capita/it.png"
-            },
-            {
-                "platform": "youtube",
-                "channel_dev_id": "ai_gallery",
-                "multi_lang_channel": "false",
-                "language": "English",
-                "lang_code": "en",
-                "handle": {
-                    "en": "AI Vivid Dreams",
-                    "es": "Visiones de IA",
-                    "de": "KI-Visionen",
-                    "fr": "Visions IA",
-                    "it": "Visioni IA"
-                },
-                "description": {
-                    "en": "Immerse yourself in a world of imagination, art, and sound — all created with cutting-edge AI.",
-                    "es": "Sumérgete en un mundo de imaginación, arte y sonido, todo creado con IA de última generación.",
-                    "de": "Tauche ein in eine Welt der Fantasie, Kunst und Klänge – alles erschaffen mit modernster KI.",
-                    "fr": "Plongez dans un monde d'imagination, d'art et de son — le tout créé avec une IA de pointe.",
-                    "it": "Immergiti in un mondo di immaginazione, arte e suono — tutto creato con IA all'avanguardia."
-                },
-                "url": "https://www.youtube.com/channel/UCzx4ArnQeTqLHNOYJv7h_cQ",
-                "id": "ai_vivid_dreams",
-                "accent": "#ec4899"
             }
         ]
     },

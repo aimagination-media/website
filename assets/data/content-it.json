@@ -5224,7 +5224,7 @@
         "video_id": "mTGFlK-b25c",
         "thumbnail": "https://img.youtube.com/vi/mTGFlK-b25c/hqdefault.jpg",
         "published_at": "2026-12-11 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it"
@@ -9332,6 +9332,16 @@
             "video_id": "caLaUPzBEj0",
             "thumbnail": "https://img.youtube.com/vi/caLaUPzBEj0/hqdefault.jpg",
             "published_at": "2026-12-11 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it"
+          },
+          {
+            "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
+            "video_id": "mTGFlK-b25c",
+            "thumbnail": "https://img.youtube.com/vi/mTGFlK-b25c/hqdefault.jpg",
+            "published_at": "2026-12-11 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
