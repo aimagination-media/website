@@ -38,11 +38,11 @@
         "video_id": "qTlt3_Zu-HE",
         "thumbnail": "https://img.youtube.com/vi/qTlt3_Zu-HE/hqdefault.jpg",
         "published_at": "2026-12-11T19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLInuApFq9FRw",
         "video_type": "numbers_4k_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "El beneficio de Saudi Aramco, dividido entre cada saudí",
@@ -53,7 +53,7 @@
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Gasto en salud de Estados Unidos, dividido entre cada estadounidense",
@@ -122,7 +122,25 @@
         "embed": "ok"
       }
     ],
-    "playlists": {}
+    "playlists": {
+      "PLInuApFq9FRw": {
+        "id": "PLInuApFq9FRw",
+        "title": "De qué vive X",
+        "videos": [
+          {
+            "title": "Cada noruego es millonario, sobre el papel",
+            "video_id": "qTlt3_Zu-HE",
+            "thumbnail": "https://img.youtube.com/vi/qTlt3_Zu-HE/hqdefault.jpg",
+            "published_at": "2026-12-11T19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLInuApFq9FRw",
+            "video_type": "numbers_4k_es",
+            "embed": "off"
+          }
+        ]
+      }
+    }
   },
   "quiz": {
     "title": "Quiz",
@@ -4191,11 +4209,11 @@
         "video_id": "nBVr9Le3rsw",
         "thumbnail": "https://img.youtube.com/vi/nBVr9Le3rsw/hqdefault.jpg",
         "published_at": "2026-12-11 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #04",
@@ -9774,6 +9792,17 @@
             "video_id": "fsu_y7LqDfc",
             "thumbnail": "https://img.youtube.com/vi/fsu_y7LqDfc/hqdefault.jpg",
             "published_at": "2026-12-10 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "off"
+          },
+          {
+            "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
+            "video_id": "nBVr9Le3rsw",
+            "thumbnail": "https://img.youtube.com/vi/nBVr9Le3rsw/hqdefault.jpg",
+            "published_at": "2026-12-11 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
