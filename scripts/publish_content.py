@@ -16,7 +16,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCK = Path("/tmp/aimagination-website-publish.lock")
-PUBLISHED = ("assets/data/content.json", "assets/data/playlist_cache.json")
+PUBLISHED = (
+    "assets/data/content-en.json",
+    "assets/data/content-es.json",
+    "assets/data/content-de.json",
+    "assets/data/content-fr.json",
+    "assets/data/content-it.json",
+    "assets/data/playlist_cache.json",
+)
 
 
 def _run(args: list[str], check: bool = True) -> subprocess.CompletedProcess[str]:

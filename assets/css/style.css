@@ -210,14 +210,14 @@ body {
 
 /* --- Main Content --- */
 main {
-    padding-top: var(--header-height);
+    padding-top: 0;
     padding-bottom: 4rem;
 }
 
-/* Reserve space for the timeline only while it is on screen */
-@media (min-width: 1024px) {
+/* Timeline gutter only on very wide viewports */
+@media (min-width: 1600px) {
     body.has-timeline main {
-        padding-right: 60px;
+        padding-right: 88px;
     }
 }
 
@@ -526,7 +526,7 @@ lite-youtube {
     }
 
     main {
-        padding-top: 180px;
+        padding-top: 0;
         padding-right: 0;
         /* Reset desktop padding */
     }
@@ -942,8 +942,10 @@ lite-youtube {
     display: none;
 }
 
-#timeline-nav.is-visible {
-    display: flex;
+@media (min-width: 1600px) {
+    #timeline-nav.is-visible {
+        display: flex;
+    }
 }
 
 /* Connecting Line */
@@ -1076,12 +1078,16 @@ lite-youtube {
     border-radius: 50%;
 }
 
-/* Hide on mobile/tablet */
-@media (max-width: 1024px) {
+/* Hide below ultra-wide desktop */
+@media (max-width: 1599px) {
 
     #timeline-nav,
     #timeline-nav.is-visible {
-        display: none;
+        display: none !important;
+    }
+
+    body.has-timeline main {
+        padding-right: 0;
     }
 }
 

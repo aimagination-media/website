@@ -1,109 +1,137 @@
 import { state } from './state.js';
+import {
+    classifyVideoForHub,
+    isYoutubeVideoId,
+    normalizeThumbnailUrl,
+    parsePublishDate,
+} from './utils.js';
 
-export async function fetchContent() {
-    const [contentResponse, socialsResponse] = await Promise.all([
-        fetch(state.DATA_URL),
-        fetch(state.SOCIALS_URL)
-    ]);
+const ALL_LANGS = ['en', 'es', 'de', 'fr', 'it'];
 
-    if (!contentResponse.ok) throw new Error('Failed to load content data');
+function contentUrl(lang) {
+    return `assets/data/content-${lang}.json`;
+}
 
-    const data = await contentResponse.json();
-    state.socialsData = socialsResponse.ok ? await socialsResponse.json() : {};
+function ingestChannel(lang, channelKey, channel, buckets) {
+    const channelName = channel.title;
+    const channelColor = channel.color || '#71717a';
+    const now = new Date();
 
-    state.allVideos = [];
-    state.allPlaylists = [];
+    const pushVideo = (video, isScheduled, sortTs) => {
+        buckets.allVideos.push({
+            id: video.video_id,
+            title: video.title,
+            thumbnail: normalizeThumbnailUrl(video.thumbnail, video.video_id),
+            date: video.published_at,
+            channelName,
+            channelId: channelKey,
+            channelColor,
+            language: lang,
+            serie: video.serie,
+            playlistId: video.playlist_id,
+            videoType: video.video_type,
+            searchStr: `${video.title} ${channelName} ${lang} ${video.serie || ''}`,
+            isScheduled,
+            sortTs,
+        });
+    };
 
-    Object.keys(data).forEach(lang => {
-        Object.keys(data[lang]).forEach(channelKey => {
-            const channel = data[lang][channelKey];
-            const channelName = channel.title;
-            const channelColor = channel.color || '#71717a';
+    channel.videos.forEach(video => {
+        const classification = classifyVideoForHub(video, now);
+        if (!classification) return;
+        pushVideo(video, classification.isScheduled, classification.sortTs);
+    });
 
-            // Process Videos
-            const publishedVideos = [];
-            const scheduledVideos = [];
+    if (channel.playlists) {
+        Object.keys(channel.playlists).forEach(playlistId => {
+            const playlistData = channel.playlists[playlistId];
+            const playlistVideos = playlistData?.videos;
+            const publishedInPlaylist = playlistVideos
+                ? playlistVideos.filter(v => {
+                    if (String(v.state || '').toLowerCase() !== 'published') return false;
+                    const date = parsePublishDate(v.published_at);
+                    return date && date <= now;
+                })
+                : [];
 
-            channel.videos.forEach(video => {
-                if (video.state === 'published') {
-                    publishedVideos.push(video);
-                } else if (video.state === 'scheduled') {
-                    // Only include if date is valid and not TBA
-                    if (video.published_at && video.published_at !== 'TBA') {
-                        scheduledVideos.push(video);
-                    }
-                }
-            });
+            if (publishedInPlaylist.length > 0) {
+                const lead = publishedInPlaylist[0];
+                const thumb = normalizeThumbnailUrl(lead.thumbnail, lead.video_id)
+                    || (isYoutubeVideoId(lead.video_id)
+                        ? `https://i.ytimg.com/vi/${encodeURIComponent(lead.video_id)}/hqdefault.jpg`
+                        : lead.thumbnail);
 
-            // Sort scheduled videos by date ASCENDING (closest first)
-            scheduledVideos.sort((a, b) => new Date(a.published_at) - new Date(b.published_at));
-
-            // Limit scheduled videos to max 2 per type (long format/shorts) per channel
-            const scheduledLongFormat = scheduledVideos.filter(v => v.video_type.includes('4k')).slice(0, 2);
-            const scheduledShorts = scheduledVideos.filter(v => v.video_type.includes('short')).slice(0, 2);
-            const limitedScheduledVideos = [...scheduledLongFormat, ...scheduledShorts];
-
-            // Add all published and selected scheduled to state
-            [...publishedVideos, ...limitedScheduledVideos].forEach(video => {
-                state.allVideos.push({
-                    id: video.video_id,
-                    title: video.title,
-                    thumbnail: video.thumbnail,
-                    date: video.published_at,
-                    channelName: channelName,
+                buckets.allPlaylists.push({
+                    id: playlistData.id,
+                    title: playlistData.title,
+                    channelName,
                     channelId: channelKey,
-                    channelColor: channelColor,
+                    channelColor,
+                    videoCount: publishedInPlaylist.length,
+                    thumbnail: thumb,
+                    videos: publishedInPlaylist,
                     language: lang,
-                    serie: video.serie,
-                    playlistId: video.playlist_id,
-                    videoType: video.video_type,
-                    searchStr: `${video.title} ${channelName} ${lang} ${video.serie || ''}`,
-                    isScheduled: video.state === 'scheduled'
-                });
-            });
-
-            // Process Playlists
-            if (channel.playlists) {
-                Object.keys(channel.playlists).forEach(playlistId => {
-                    const playlistData = channel.playlists[playlistId];
-                    const playlistVideos = playlistData ? playlistData.videos : undefined;
-                    // Only include videos that are published AND have a real published date (not TBA)
-                    const publishedVideos = playlistVideos ? playlistVideos.filter(v =>
-                        v.state === 'published' && v.published_at && v.published_at !== 'TBA'
-                    ) : [];
-
-                    if (publishedVideos.length > 0) {
-                        const thumb = publishedVideos[0].thumbnail || `https://img.youtube.com/vi/${publishedVideos[0].video_id}/hqdefault.jpg`;
-
-                        state.allPlaylists.push({
-                            id: playlistData.id,
-                            title: playlistData.title,
-                            channelName: channelName,
-                            channelId: channelKey,
-                            channelColor: channelColor,
-                            videoCount: publishedVideos.length,
-                            thumbnail: thumb,
-                            videos: publishedVideos,
-                            language: lang,
-                            playlistId: playlistData.id
-                        });
-                    }
+                    playlistId: playlistData.id,
                 });
             }
         });
-    });
+    }
+}
 
-    // Global Sort: Scheduled (Asc) -> Published (Desc)
+function sortVideos() {
     state.allVideos.sort((a, b) => {
-        if (a.isScheduled && !b.isScheduled) return -1;
-        if (!a.isScheduled && b.isScheduled) return 1;
-
-        if (a.isScheduled && b.isScheduled) {
-            // Both scheduled: Ascending (closest first)
-            return new Date(a.date) - new Date(b.date);
-        } else {
-            // Both published: Descending (newest first)
-            return new Date(b.date) - new Date(a.date);
+        if (a.isScheduled !== b.isScheduled) {
+            return a.isScheduled ? 1 : -1;
         }
+        if (a.isScheduled && b.isScheduled) {
+            return a.sortTs - b.sortTs;
+        }
+        return b.sortTs - a.sortTs;
     });
+}
+
+async function loadLanguageData(lang) {
+    if (state.loadedLangs.has(lang)) return;
+
+    const response = await fetch(contentUrl(lang));
+    if (!response.ok) throw new Error(`Failed to load content for ${lang}`);
+
+    const data = await response.json();
+    const buckets = { allVideos: state.allVideos, allPlaylists: state.allPlaylists };
+
+    Object.keys(data).forEach(channelKey => {
+        ingestChannel(lang, channelKey, data[channelKey], buckets);
+    });
+
+    state.loadedLangs.add(lang);
+}
+
+export async function fetchContent(initialLang) {
+    state.allVideos = [];
+    state.allPlaylists = [];
+    state.loadedLangs = new Set();
+
+    const socialsResponse = await fetch(state.SOCIALS_URL);
+    state.socialsData = socialsResponse.ok ? await socialsResponse.json() : {};
+
+    const primary = initialLang === 'all' ? 'en' : initialLang;
+    await loadLanguageData(primary);
+
+    if (initialLang === 'all') {
+        await Promise.all(
+            ALL_LANGS.filter(lang => lang !== primary).map(lang => loadLanguageData(lang))
+        );
+    }
+
+    sortVideos();
+}
+
+export async function ensureLanguageLoaded(lang) {
+    if (lang === 'all') {
+        await Promise.all(ALL_LANGS.map(loadLanguageData));
+        sortVideos();
+        return;
+    }
+    await loadLanguageData(lang);
+    sortVideos();
 }

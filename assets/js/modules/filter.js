@@ -1,16 +1,23 @@
 import { state, domElements } from './state.js';
 import { translations } from './translations.js';
-import { renderGrid, renderPlaylists, updateChannelFilters, updateVideoTypeFilters, renderSocials } from './render.js';
-import { updateTimeline } from './timeline.js';
-import { getChannelDisplayName } from './utils.js';
-import { showVideoSkeleton } from './skeleton.js';
+import {
+    renderGrid,
+    renderPlaylists,
+    updateChannelFilters,
+    updateVideoTypeFilters,
+    renderConnect,
+    renderComingSoon,
+} from './render.js';
+import { renderChannelDirectory } from './channels.js';
 import {
     saveRecentSearch,
     showSearchDropdown,
     hideSearchDropdown,
     showResultCount,
-    updateClearButton
+    updateClearButton,
 } from './searchEnhance.js';
+import { getChannelDisplayName } from './utils.js';
+import { ensureLanguageLoaded } from './api.js';
 
 function videosInLanguage() {
     if (state.currentLanguage === 'all') return state.allVideos;
@@ -29,13 +36,18 @@ function applyVideoType(videos) {
     if (state.currentVideoType === 'shorts') {
         return videos.filter(v => v.videoType && v.videoType.includes('short') && !v.isScheduled);
     }
-    if (state.currentVideoType === 'upcoming') {
-        return videos.filter(v => v.isScheduled);
-    }
     return videos.filter(v => !v.isScheduled);
 }
 
-export function refreshContent() {
+export async function refreshContent() {
+    if (state.currentLanguage !== 'all') {
+        await ensureLanguageLoaded(state.currentLanguage);
+    } else {
+        await ensureLanguageLoaded('all');
+    }
+
+    renderChannelDirectory();
+
     const langVideos = videosInLanguage();
     const langPlaylists = state.currentLanguage === 'all'
         ? state.allPlaylists
@@ -46,134 +58,92 @@ export function refreshContent() {
         state.currentChannel = 'all';
     }
 
-    if (state.currentView === 'videos') {
-        // Upcoming stays cross-language; every other type follows the language picker.
-        const typePool = state.currentVideoType === 'upcoming' ? state.allVideos : langVideos;
-        const filteredVideos = applyVideoType(applyChannel(typePool));
+    updateChannelFilters(langVideos);
+    updateVideoTypeFilters();
 
-        updateChannelFilters(langVideos);
-        updateVideoTypeFilters();
+    const typePool = applyVideoType(applyChannel(langVideos));
+    const scheduledForLang = langVideos.filter(v => v.isScheduled);
 
-        const t = translations[state.currentLanguage] || translations['en'];
-        if (state.currentVideoType === 'upcoming') {
-            domElements.latestTitle.textContent = t.upcoming;
-        } else if (state.currentChannel !== 'all') {
-            const name = getChannelDisplayName(state.currentChannel, state.currentLanguage, state.socialsData);
-            domElements.latestTitle.textContent = name;
-        } else {
-            domElements.latestTitle.textContent = t.latest;
-        }
+    const t = translations[state.currentLanguage] || translations.en;
 
-        renderGrid(filteredVideos);
-
-        domElements.seriesSection.style.display = 'none';
-        domElements.latestSection.style.display = 'block';
-        domElements.filterBar.style.display = 'block';
-        if (domElements.videoTypeFilters) domElements.videoTypeFilters.parentElement.style.display = 'block';
-        domElements.socialsSection.style.display = 'none';
-
-    } else if (state.currentView === 'playlists') {
-        updateChannelFilters(langVideos);
-        renderPlaylists(applyChannel(langPlaylists));
-        updateTimeline([]);
-
-        domElements.seriesSection.style.display = 'block';
-        domElements.latestSection.style.display = 'none';
-        domElements.filterBar.style.display = 'block';
-        if (domElements.videoTypeFilters) domElements.videoTypeFilters.parentElement.style.display = 'none';
-        domElements.socialsSection.style.display = 'none';
-
+    if (state.currentChannel !== 'all') {
+        const name = getChannelDisplayName(state.currentChannel, state.currentLanguage, state.socialsData);
+        domElements.latestTitle.textContent = name;
     } else {
-        updateTimeline([]);
-        domElements.seriesSection.style.display = 'none';
-        domElements.latestSection.style.display = 'none';
-        domElements.filterBar.style.display = 'none';
-        if (domElements.videoTypeFilters) domElements.videoTypeFilters.parentElement.style.display = 'none';
-        domElements.socialsSection.style.display = 'block';
-        renderSocials();
+        domElements.latestTitle.textContent = t.latest;
+    }
+
+    renderGrid(typePool);
+    renderPlaylists(applyChannel(langPlaylists));
+    renderComingSoon(scheduledForLang);
+    renderConnect();
+
+    if (state.fuse && typeof state.fuse.setCollection === 'function') {
+        state.fuse.setCollection(state.allVideos);
     }
 }
 
 export function filterByPlaylist(playlistId, playlistTitle) {
     document.querySelectorAll('#channelFilters .chip').forEach(c => c.classList.remove('active'));
 
-    // Switch to showing the videos section
-    domElements.seriesSection.style.display = 'none';
-    domElements.latestSection.style.display = 'block';
-    if (domElements.videoTypeFilters) domElements.videoTypeFilters.parentElement.style.display = 'none';
-
-    domElements.latestSection.scrollIntoView({ behavior: 'smooth' });
-
-    // Filter from current language set
-    const langVideos = state.currentLanguage === 'all' ? state.allVideos : state.allVideos.filter(v => v.language === state.currentLanguage);
+    const langVideos = state.currentLanguage === 'all'
+        ? state.allVideos
+        : state.allVideos.filter(v => v.language === state.currentLanguage);
     const filtered = langVideos.filter(v => v.playlistId === playlistId);
 
-    const t = translations[state.currentLanguage] || translations['en'];
-    domElements.latestSection.querySelector('h2').textContent = `${t.playlist}: ${playlistTitle}`;
+    const t = translations[state.currentLanguage] || translations.en;
+    domElements.latestTitle.textContent = `${t.playlist}: ${playlistTitle}`;
+    document.getElementById('browse')?.scrollIntoView({ behavior: 'smooth' });
     renderGrid(filtered, true);
 }
 
 export function setupSearch() {
+    if (!domElements.searchInput) return;
+
     let searchTimeout;
 
     domElements.searchInput.addEventListener('input', (e) => {
         const query = e.target.value;
-
-        // Update clear button visibility
         updateClearButton(query.length > 0);
-
-        // Clear previous timeout
         clearTimeout(searchTimeout);
 
         state.currentChannel = 'all';
         document.querySelectorAll('#channelFilters .chip').forEach(c => c.classList.remove('active'));
         const allChip = document.querySelector('#channelFilters [data-channel="all"]');
         if (allChip) allChip.classList.add('active');
-        const t = translations[state.currentLanguage] || translations['en'];
+
+        const t = translations[state.currentLanguage] || translations.en;
 
         if (!query) {
-            domElements.latestSection.querySelector('h2').textContent = t.latest;
+            domElements.latestTitle.textContent = t.latest;
             hideSearchDropdown();
-            refreshContent(); // Reset to current language view
+            refreshContent();
             return;
         }
 
-        // Show dropdown when focused and has value
         showSearchDropdown(query);
 
-        // Debounce search
         searchTimeout = setTimeout(() => {
             const results = state.fuse.search(query).map(result => result.item);
-
-            // Save to recent searches
-            if (query.trim().length >= 2) {
-                saveRecentSearch(query.trim());
-            }
-
-            // Show result count
+            if (query.trim().length >= 2) saveRecentSearch(query.trim());
             showResultCount(results.length);
-
-            domElements.latestSection.querySelector('h2').textContent = t.searchResults;
+            domElements.latestTitle.textContent = t.searchResults;
+            document.getElementById('browse')?.scrollIntoView({ behavior: 'smooth' });
             renderGrid(results, true);
-        }, 300); // 300ms debounce
+        }, 300);
     });
 
-    // Show dropdown on focus (if empty, show recent searches)
     domElements.searchInput.addEventListener('focus', () => {
-        if (!domElements.searchInput.value) {
-            showSearchDropdown('');
-        }
+        if (!domElements.searchInput.value) showSearchDropdown('');
     });
 
-    // Hide dropdown when clicking outside
     document.addEventListener('click', (e) => {
         if (!domElements.searchInput.contains(e.target) && !domElements.searchDropdown.contains(e.target)) {
             hideSearchDropdown();
         }
     });
 
-    // Clear button handler
-    domElements.searchClearBtn.addEventListener('click', () => {
+    domElements.searchClearBtn?.addEventListener('click', () => {
         domElements.searchInput.value = '';
         domElements.searchInput.dispatchEvent(new Event('input', { bubbles: true }));
         domElements.searchInput.focus();
@@ -188,12 +158,30 @@ export function setupSearch() {
 }
 
 export function setupFilters() {
-    domElements.channelFilters.addEventListener('click', (e) => {
+    domElements.channelFilters?.addEventListener('click', (e) => {
         const chip = e.target.closest('.chip');
         if (!chip || !chip.dataset.channel) return;
-
         state.currentChannel = chip.dataset.channel;
         domElements.searchInput.value = '';
         refreshContent();
+    });
+
+    domElements.videoTypeFilters?.addEventListener('click', (e) => {
+        const chip = e.target.closest('.chip');
+        if (!chip || !chip.dataset.videoType) return;
+        state.currentVideoType = chip.dataset.videoType;
+        refreshContent();
+    });
+}
+
+export function setupFilterPanel() {
+    if (!domElements.filterToggle || !domElements.filterPanel) return;
+
+    domElements.filterToggle.addEventListener('click', () => {
+        const open = !state.filterPanelOpen;
+        state.filterPanelOpen = open;
+        domElements.filterPanel.hidden = !open;
+        domElements.filterPanel.classList.toggle('is-open', open);
+        domElements.filterToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
 }

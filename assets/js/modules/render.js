@@ -1,6 +1,12 @@
 import { state, domElements } from './state.js';
 import { translations, langNames } from './translations.js';
-import { getPlaylistTitle, getChannelDisplayName, getChannelUrl } from './utils.js';
+import {
+    getPlaylistTitle,
+    getChannelDisplayName,
+    getChannelUrl,
+    isYoutubeVideoId,
+    youtubeThumbnailImgHtml,
+} from './utils.js';
 import { filterByPlaylist } from './filter.js';
 import { updateTimeline, setMonthReveal, updateActiveState } from './timeline.js';
 
@@ -9,22 +15,36 @@ export function updateUIText() {
 
     if (domElements.featuredTitle) domElements.featuredTitle.textContent = t.featured;
     if (domElements.latestTitle) domElements.latestTitle.textContent = t.latest;
-    if (domElements.socialsTitle) domElements.socialsTitle.textContent = t.socials;
-    if (domElements.videosBtnText) domElements.videosBtnText.textContent = t.videosBtn;
-    if (domElements.playlistsBtnText) domElements.playlistsBtnText.textContent = t.playlistsBtn;
-    if (domElements.socialsBtnText) domElements.socialsBtnText.textContent = t.socialsBtn;
+    if (domElements.comingSoonTitle) domElements.comingSoonTitle.textContent = t.comingSoon;
+    if (domElements.channelsTitle) domElements.channelsTitle.textContent = t.channels;
+    if (domElements.connectTitle) domElements.connectTitle.textContent = t.connect;
+    if (domElements.heroMission) domElements.heroMission.textContent = t.heroMission;
     if (domElements.searchInput) domElements.searchInput.placeholder = t.searchPlaceholder;
 
     const allChip = document.querySelector('.chip[data-channel="all"]');
     if (allChip) allChip.textContent = t.all;
 
-    if (domElements.langLabel) domElements.langLabel.textContent = langNames[state.currentLanguage] || 'English';
+    const langLabel = document.querySelector('#langBtn span');
+    if (langLabel) langLabel.textContent = langNames[state.currentLanguage] || 'English';
+
+    const filterToggleLabel = document.getElementById('filterToggleLabel');
+    if (filterToggleLabel) filterToggleLabel.textContent = t.filterLabel;
+
+    const showAllBtn = document.getElementById('showAllPlaylists');
+    if (showAllBtn && !showAllBtn.hidden) {
+        showAllBtn.textContent = t.showAllPlaylists || 'Show all playlists';
+    }
 }
 
-export function renderPlaylists(playlistList) {
-    domElements.seriesGrid.innerHTML = '';
+const PLAYLIST_PREVIEW_LIMIT = 6;
+let playlistsExpanded = false;
+let lastPlaylistList = [];
 
-    playlistList.forEach(playlist => {
+export function resetPlaylistPreview() {
+    playlistsExpanded = false;
+}
+
+function appendPlaylistCard(playlist) {
         const card = document.createElement('div');
         card.className = `series-card accent-${playlist.channelId}`;
 
@@ -43,7 +63,7 @@ export function renderPlaylists(playlistList) {
 
         card.innerHTML = `
             <div class="series-thumbnail-stack">
-                <img src="${playlist.thumbnail}" alt="${playlist.title}" loading="lazy">
+                ${youtubeThumbnailImgHtml({ videoId: playlist.videos?.[0]?.video_id, thumbnail: playlist.thumbnail, alt: playlist.title })}
                 <div class="series-count-badge">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
@@ -59,8 +79,37 @@ export function renderPlaylists(playlistList) {
                 <div class="series-meta">${playlist.videoCount} Videos</div>
             </div>
         `;
-        domElements.seriesGrid.appendChild(card);
-    });
+    domElements.seriesGrid.appendChild(card);
+}
+
+export function renderPlaylists(playlistList) {
+    if (!domElements.seriesGrid) return;
+
+    lastPlaylistList = playlistList;
+    domElements.seriesGrid.innerHTML = '';
+    domElements.seriesGrid.classList.toggle('playlists-grid--strip', playlistList.length > 0);
+
+    const block = document.getElementById('playlistsBlock');
+    if (block) block.hidden = playlistList.length === 0;
+
+  const showAll = playlistsExpanded || playlistList.length <= PLAYLIST_PREVIEW_LIMIT
+        ? playlistList
+        : playlistList.slice(0, PLAYLIST_PREVIEW_LIMIT);
+
+    showAll.forEach(playlist => appendPlaylistCard(playlist));
+
+    const showAllBtn = document.getElementById('showAllPlaylists');
+    if (showAllBtn) {
+        const hasMore = playlistList.length > PLAYLIST_PREVIEW_LIMIT;
+        showAllBtn.hidden = !hasMore || playlistsExpanded;
+        const t = translations[state.currentLanguage] || translations.en;
+        showAllBtn.textContent = t.showAllPlaylists || 'Show all playlists';
+    }
+}
+
+export function expandAllPlaylists() {
+    playlistsExpanded = true;
+    renderPlaylists(lastPlaylistList);
 }
 
 const PAGE_SIZE = 24;
@@ -97,15 +146,19 @@ function buildVideoCard(video, index) {
         card.dataset.month = parts.month;
     }
 
-    const dateStr = parts ? parts.display : (video.date && video.date !== 'TBA' ? video.date : 'Coming Soon');
+    const dateStr = parts ? parts.display : '';
+    const thumbHtml = youtubeThumbnailImgHtml({ videoId: video.id, thumbnail: video.thumbnail, alt: video.title });
+    const shortAttr = video.videoType && video.videoType.includes('short') ? ' short' : '';
     const mediaContent = video.isScheduled
         ? `<div class="scheduled-thumbnail">
-             <img src="${video.thumbnail}" alt="${video.title}" loading="lazy" onerror="this.src='assets/images/placeholder.jpg'">
+             ${thumbHtml}
              <div class="scheduled-overlay">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
              </div>
            </div>`
-        : `<lite-youtube videoid="${video.id}" playlabel="Play: ${video.title}" params="controls=1&modestbranding=1&rel=0"></lite-youtube>`;
+        : (isYoutubeVideoId(video.id)
+            ? `<lite-youtube videoid="${video.id}" posterquality="hqdefault"${shortAttr} playlabel="Play: ${video.title}" params="controls=1&modestbranding=1&rel=0"></lite-youtube>`
+            : `<div class="scheduled-thumbnail">${thumbHtml}</div>`);
 
     const channelDisplayName = getChannelDisplayName(video.channelId, video.language, state.socialsData);
     const channelUrl = getChannelUrl(video.channelId, video.language, state.socialsData);
@@ -123,7 +176,7 @@ function buildVideoCard(video, index) {
                     ${channelDisplayName}
                     ${channelLinkHtml}
                 </span>
-                <span class="video-date">${dateStr}</span>
+                ${dateStr ? `<span class="video-date">${dateStr}</span>` : ''}
                 ${video.isScheduled ? '<span class="scheduled-badge">Scheduled</span>' : ''}
             </div>
             <h3 class="card-title">${video.title}</h3>
@@ -167,7 +220,7 @@ function updateSentinelText() {
 
 function sentinelNeedsMore() {
     if (!sentinel || !sentinel.isConnected) return false;
-    if (domElements.latestSection.style.display === 'none') return false;
+    if (!domElements.videoGrid) return false;
     return sentinel.getBoundingClientRect().top < window.innerHeight + 600;
 }
 
@@ -265,8 +318,60 @@ export function renderGrid(videos, isFiltered = false) {
     appendChunk();
 }
 
+function socialItemMatchesLang(item, filterLang) {
+    if (filterLang === 'all' || !item.language) return true;
+    return item.language === filterLang;
+}
+
+export function renderComingSoon(videos) {
+    const grid = domElements.comingSoonGrid;
+    const section = document.getElementById('comingSoon');
+    if (!grid || !section) return;
+
+    const scheduled = videos.filter(v => v.isScheduled);
+    grid.innerHTML = '';
+
+    if (scheduled.length === 0) {
+        section.hidden = true;
+        return;
+    }
+
+    section.hidden = false;
+    scheduled.forEach(video => {
+        const card = document.createElement('article');
+        card.className = `coming-card accent-${video.channelId}`;
+        const dateStr = video.date && video.date !== 'TBA'
+            ? new Date(video.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+            : 'TBA';
+        const channelName = getChannelDisplayName(video.channelId, video.language, state.socialsData);
+
+        card.innerHTML = `
+            <div class="coming-card__thumb">
+                ${youtubeThumbnailImgHtml({ videoId: video.id, thumbnail: video.thumbnail, alt: '', width: 320, height: 180 })}
+            </div>
+            <div class="coming-card__body">
+                <p class="coming-card__meta"><span>${channelName}</span> · <time>${dateStr}</time></p>
+                <h3 class="coming-card__title">${video.title}</h3>
+            </div>
+        `;
+        grid.appendChild(card);
+    });
+}
+
+export function renderConnect() {
+    const target = domElements.connectGrid;
+    if (!target) return;
+    target.innerHTML = '';
+    renderSocialsInto(target);
+}
+
 export function renderSocials() {
+    if (!domElements.socialsGrid) return;
     domElements.socialsGrid.innerHTML = '';
+    renderSocialsInto(domElements.socialsGrid);
+}
+
+function renderSocialsInto(container) {
     const t = translations[state.currentLanguage] || translations['en'];
 
     // Icons
@@ -388,25 +493,34 @@ export function renderSocials() {
     };
 
     // Render each section with its own independent grid
-    // Patreon Section
-    if (state.socialsData.patreon && state.socialsData.patreon.items.length > 0) {
-        domElements.socialsGrid.appendChild(createSectionWrapper(t.patreonTitle || "Support Us", 'patreon', state.socialsData.patreon.items));
+    const lang = state.currentLanguage;
+
+    const filterItems = items => items.filter(item => socialItemMatchesLang(item, lang));
+
+    if (state.socialsData.patreon?.items?.length) {
+        container.appendChild(createSectionWrapper(t.patreonTitle || 'Support Us', 'patreon', state.socialsData.patreon.items));
     }
 
-    // YouTube Section
-    if (state.socialsData.youtube && state.socialsData.youtube.items.length > 0) {
-        domElements.socialsGrid.appendChild(createSectionWrapper(t.youtubeTitle, 'youtube', state.socialsData.youtube.items));
+    if (state.socialsData.youtube?.items?.length) {
+        const items = filterItems(state.socialsData.youtube.items);
+        if (items.length) container.appendChild(createSectionWrapper(t.youtubeTitle, 'youtube', items));
     }
 
-    // TikTok Section
-    if (state.socialsData.tiktok && state.socialsData.tiktok.items.length > 0) {
-        domElements.socialsGrid.appendChild(createSectionWrapper(t.tiktokTitle, 'tiktok', state.socialsData.tiktok.items));
+    if (state.socialsData.tiktok?.items?.length) {
+        const items = filterItems(state.socialsData.tiktok.items);
+        if (items.length) container.appendChild(createSectionWrapper(t.tiktokTitle, 'tiktok', items));
     }
 
-    // Instagram Section
-    if (state.socialsData.instagram && state.socialsData.instagram.items.length > 0) {
-        domElements.socialsGrid.appendChild(createSectionWrapper(t.instagramTitle, 'instagram', state.socialsData.instagram.items));
+    if (state.socialsData.instagram?.items?.length) {
+        const items = filterItems(state.socialsData.instagram.items);
+        if (items.length) container.appendChild(createSectionWrapper(t.instagramTitle, 'instagram', items));
     }
+
+    const emailCard = document.createElement('a');
+    emailCard.href = 'mailto:aimagination.media@gmail.com';
+    emailCard.className = 'connect-email';
+    emailCard.innerHTML = `<span>${t.contactEmailLabel}</span><strong>aimagination.media@gmail.com</strong>`;
+    container.appendChild(emailCard);
 }
 
 export function updateChannelFilters(videos) {
@@ -449,13 +563,9 @@ export function updateVideoTypeFilters() {
     // Counts follow the selected channel so the chip matches the grid.
     const langVideos = (state.currentLanguage === 'all' ? state.allVideos : state.allVideos.filter(v => v.language === state.currentLanguage))
         .filter(v => state.currentChannel === 'all' || v.channelId === state.currentChannel);
-    const upcomingPool = state.allVideos.filter(v => state.currentChannel === 'all' || v.channelId === state.currentChannel);
-
-    // Calculate counts for each filter type
     const allCount = langVideos.filter(v => !v.isScheduled).length;
     const longCount = langVideos.filter(v => v.videoType && v.videoType.includes('4k') && !v.isScheduled).length;
     const shortsCount = langVideos.filter(v => v.videoType && v.videoType.includes('short') && !v.isScheduled).length;
-    const upcomingCount = upcomingPool.filter(v => v.isScheduled).length;
 
     domElements.videoTypeFilters.innerHTML = '';
 
@@ -463,7 +573,6 @@ export function updateVideoTypeFilters() {
         { value: 'all', label: `${t.allVideos} (${allCount})` },
         { value: 'long', label: `${t.videosLongFormat} (${longCount})` },
         { value: 'shorts', label: `${t.shorts} (${shortsCount})` },
-        { value: 'upcoming', label: `Upcoming (${upcomingCount})` }
     ];
 
     types.forEach(type => {

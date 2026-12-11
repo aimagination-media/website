@@ -1,7 +1,14 @@
 import os
 import json
 import datetime
-from .config import VAULT_PATH, OUTPUT_PATH, CHANNEL_INFO, CHANNEL_NAME_MAPPING
+from .config import (
+    VAULT_PATH,
+    OUTPUT_DIR,
+    LANGS,
+    CHANNEL_INFO,
+    CHANNEL_NAME_MAPPING,
+    VIDEO_CARD_FIELDS,
+)
 from .utils import load_cache, save_cache
 from .youtube import fetch_playlist_title
 from .parser import parse_frontmatter
@@ -44,29 +51,43 @@ def _publish_date_has_passed(publish_date):
     return pub_dt <= now
 
 
+def _trim_video(video):
+    return {key: video[key] for key in VIDEO_CARD_FIELDS if key in video}
+
+
+def _prune_lang_payload(lang_data):
+    """Drop empty channels and trim video objects for the public JSON."""
+    pruned = {}
+    for channel_key, channel in lang_data.items():
+        if not channel.get('videos'):
+            continue
+        trimmed_videos = [_trim_video(v) for v in channel['videos']]
+        playlists = {}
+        for playlist_id, playlist in channel.get('playlists', {}).items():
+            pub = [_trim_video(v) for v in playlist.get('videos', []) if v.get('state') == 'published']
+            if not pub:
+                continue
+            playlists[playlist_id] = {
+                'id': playlist['id'],
+                'title': playlist.get('title') or 'Untitled Playlist',
+                'videos': pub,
+            }
+        pruned[channel_key] = {
+            'title': channel['title'],
+            'description': channel.get('description', ''),
+            'color': channel.get('color', '#71717a'),
+            'videos': trimmed_videos,
+            'playlists': playlists,
+        }
+    return pruned
+
+
 def scan_vault():
-    data = {
-        'en': {},
-        'es': {},
-        'de': {},
-        'fr': {},
-        'it': {}
-    }
-    
+    data = {lang: {} for lang in LANGS}
+
     playlist_cache = load_cache()
     cache_updated = False
     _failed_playlists = set()  # run-local: don't refetch an unreachable ID per-video
-    
-    # Initialize structure
-    for lang in data:
-        for channel in CHANNEL_INFO:
-            data[lang][channel] = {
-                'title': CHANNEL_INFO[channel][lang]['title'],
-                'description': CHANNEL_INFO[channel][lang]['description'],
-                'color': CHANNEL_INFO[channel]['color'],
-                'videos': [],
-                'playlists': {}
-            }
 
     print(f"Scanning vault at: {VAULT_PATH}")
     
@@ -213,9 +234,10 @@ def scan_vault():
                     key=lambda x: x['published_at'] if x['published_at'] != 'TBA' else '9999-99-99'
                 )
 
-    # Write to JSON
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, 'w', encoding='utf-8') as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-    
-    print(f"Successfully generated {OUTPUT_PATH}")
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    for lang in LANGS:
+        payload = _prune_lang_payload(data[lang])
+        out_path = os.path.join(OUTPUT_DIR, f'content-{lang}.json')
+        with open(out_path, 'w', encoding='utf-8') as f:
+            json.dump(payload, f, indent=2, ensure_ascii=False)
+        print(f"Successfully generated {out_path} ({len(payload)} channels)")

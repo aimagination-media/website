@@ -8,13 +8,17 @@
                 "description": {
                     "en": "Support our work and get exclusive benefits! Help us continue creating content.",
                     "es": "¡Apoya nuestro trabajo y obtén beneficios exclusivos! Ayúdanos a seguir creando contenido.",
-                    "de": "Unterstütze unsere Arbeit und erhalte exklusive Vorteile! Hilf uns, weiterhin Inhalte zu erstellen."
+                    "de": "Unterstütze unsere Arbeit und erhalte exklusive Vorteile! Hilf uns, weiterhin Inhalte zu erstellen.",
+                    "fr": "Soutenez notre travail et profitez d'avantages exclusifs ! Aidez-nous à continuer à créer du contenu.",
+                    "it": "Sostieni il nostro lavoro e ottieni vantaggi esclusivi! Aiutaci a continuare a creare contenuti."
                 },
                 "url": "https://www.patreon.com/c/AImaginationMedia/membership",
                 "cta": {
                     "en": "Become a Member",
                     "es": "Hazte Miembro",
-                    "de": "Mitglied werden"
+                    "de": "Mitglied werden",
+                    "fr": "Devenir membre",
+                    "it": "Diventa membro"
                 },
                 "featured": true
             }
@@ -28,73 +32,214 @@
                 "channel_dev_id": "quiz",
                 "multi_lang_channel": "true",
                 "language": "English",
+                "lang_code": "en",
                 "handle": "Omnia Quiz",
-                "description": "Trivia in English — marathons and shorts.",
+                "description": {
+                    "en": "Trivia in English — marathons and shorts.",
+                    "es": "Trivia en inglés — maratones y shorts.",
+                    "de": "Quiz auf Englisch — Marathons und Shorts.",
+                    "fr": "Quiz en anglais — marathons et shorts.",
+                    "it": "Quiz in inglese — maratone e short."
+                },
                 "url": "https://www.youtube.com/channel/UC_Di5FThDVn72uVrJxP5oYw",
                 "id": "omnia_quiz_en",
-                "logo": "assets/img/omnia/en.png"
+                "logo": "assets/img/omnia/en.png",
+                "accent": "#a855f7"
             },
             {
                 "platform": "youtube",
                 "channel_dev_id": "quiz",
                 "multi_lang_channel": "true",
                 "language": "Spanish",
+                "lang_code": "es",
                 "handle": "Omnia Quiz Español",
-                "description": "Quiz en español — maratones y shorts.",
+                "description": {
+                    "en": "Spanish-language trivia — marathons and shorts.",
+                    "es": "Quiz en español — maratones y shorts.",
+                    "de": "Quiz auf Spanisch — Marathons und Shorts.",
+                    "fr": "Quiz en espagnol — marathons et shorts.",
+                    "it": "Quiz in spagnolo — maratone e short."
+                },
                 "url": "https://www.youtube.com/channel/UCjQgOzX0a6V7SE1tTLNhLAA",
                 "id": "omnia_quiz_es",
-                "logo": "assets/img/omnia/es.png"
+                "logo": "assets/img/omnia/es.png",
+                "accent": "#a855f7"
             },
             {
                 "platform": "youtube",
                 "channel_dev_id": "quiz",
                 "multi_lang_channel": "true",
                 "language": "German",
+                "lang_code": "de",
                 "handle": "Omnia Quiz Deutsch",
-                "description": "Quiz auf Deutsch — Marathons und Shorts.",
+                "description": {
+                    "en": "German-language trivia — marathons and shorts.",
+                    "es": "Quiz en alemán — maratones y shorts.",
+                    "de": "Quiz auf Deutsch — Marathons und Shorts.",
+                    "fr": "Quiz en allemand — marathons et shorts.",
+                    "it": "Quiz in tedesco — maratone e short."
+                },
                 "url": "https://www.youtube.com/channel/UC-FaWw19FLdEoNRzL3QvbhA",
                 "id": "omnia_quiz_de",
-                "logo": "assets/img/omnia/de.png"
+                "logo": "assets/img/omnia/de.png",
+                "accent": "#a855f7"
             },
             {
                 "platform": "youtube",
                 "channel_dev_id": "quiz",
                 "multi_lang_channel": "true",
                 "language": "French",
+                "lang_code": "fr",
                 "handle": "Omnia Quiz Français",
-                "description": "Quiz en français — marathons et shorts.",
+                "description": {
+                    "en": "French-language trivia — marathons and shorts.",
+                    "es": "Quiz en francés — maratones y shorts.",
+                    "de": "Quiz auf Französisch — Marathons und Shorts.",
+                    "fr": "Quiz en français — marathons et shorts.",
+                    "it": "Quiz in francese — maratone e short."
+                },
                 "url": "https://www.youtube.com/channel/UCyyfKChBjZ85rEArxBateCA",
                 "id": "omnia_quiz_fr",
-                "logo": "assets/img/omnia/fr.png"
+                "logo": "assets/img/omnia/fr.png",
+                "accent": "#a855f7"
             },
             {
                 "platform": "youtube",
                 "channel_dev_id": "quiz",
                 "multi_lang_channel": "true",
                 "language": "Italian",
+                "lang_code": "it",
                 "handle": "Omnia Quiz IT",
-                "description": "Quiz in italiano — maratone e short.",
+                "description": {
+                    "en": "Italian-language trivia — marathons and shorts.",
+                    "es": "Quiz en italiano — maratones y shorts.",
+                    "de": "Quiz auf Italienisch — Marathons und Shorts.",
+                    "fr": "Quiz en italien — marathons et shorts.",
+                    "it": "Quiz in italiano — maratone e short."
+                },
                 "url": "https://www.youtube.com/channel/UCYFphhw5CQ9YmtGyTUvzoJQ",
                 "id": "omnia_quiz_it",
-                "logo": "assets/img/omnia/it.png"
+                "logo": "assets/img/omnia/it.png",
+                "accent": "#a855f7"
+            },
+            {
+                "platform": "youtube",
+                "channel_dev_id": "world_in_numbers",
+                "multi_lang_channel": "true",
+                "language": "English",
+                "lang_code": "en",
+                "handle": "@PerCapitaEN",
+                "display_name": "Per Capita",
+                "description": {
+                    "en": "How Norway makes money, per person — and every other country or company we unpack the same way. Big totals divided by real people. Data-led, calm, no hype.",
+                    "es": "Cómo gana dinero Noruega, por persona — y cada país o empresa que desglosamos igual. Cifras grandes entre personas reales. Con datos, tranquilo, sin exagerar.",
+                    "de": "Wie Norwegen Geld verdient — pro Kopf — und jedes Land oder Unternehmen, das wir so aufschlüsseln. Große Summen durch echte Menschen geteilt. Datenbasiert, ruhig, ohne Hype.",
+                    "fr": "Comment la Norvège gagne de l'argent, par personne — et chaque pays ou entreprise que nous détaillons ainsi. Grands chiffres divisés par des gens réels. Factuel, posé, sans hype.",
+                    "it": "Come la Norvegia guadagna, a testa — e ogni paese o azienda che smontiamo allo stesso modo. Numeri grandi divisi per persone reali. Basato sui dati, calmo, senza hype."
+                },
+                "url": "https://www.youtube.com/@PerCapitaEN",
+                "id": "per_capita_en",
+                "accent": "#2EC4B6"
+            },
+            {
+                "platform": "youtube",
+                "channel_dev_id": "world_in_numbers",
+                "multi_lang_channel": "true",
+                "language": "Spanish",
+                "lang_code": "es",
+                "handle": "@PerCapitaES",
+                "display_name": "Per Capita",
+                "description": {
+                    "en": "How Spain earns, per person — big national and corporate numbers split across every resident. Data-led, calm, no hype.",
+                    "es": "Cómo gana dinero un país o una empresa, por persona. Los grandes totales repartidos entre habitantes o empleados. Con datos, tranquilo, sin exagerar.",
+                    "de": "Wie ein Land oder Unternehmen verdient — pro Kopf. Große Summen geteilt durch jeden Einwohner oder Mitarbeiter. Datenbasiert, ruhig, ohne Hype.",
+                    "fr": "Comment un pays ou une entreprise gagne de l'argent, par personne. Grands totaux répartis entre habitants ou salariés. Factuel, posé, sans hype.",
+                    "it": "Come un paese o un'azienda guadagna, a testa. Grandi totali divisi tra abitanti o dipendenti. Basato sui dati, calmo, senza hype."
+                },
+                "url": "https://www.youtube.com/@PerCapitaES",
+                "id": "per_capita_es",
+                "accent": "#2EC4B6"
+            },
+            {
+                "platform": "youtube",
+                "channel_dev_id": "world_in_numbers",
+                "multi_lang_channel": "true",
+                "language": "German",
+                "lang_code": "de",
+                "handle": "@PerCapitaDE",
+                "display_name": "Per Capita",
+                "description": {
+                    "en": "How Germany's economy works, per person — GDP, budgets, and corporate revenue divided by every resident. Data-led, calm, no hype.",
+                    "es": "Cómo funciona la economía alemana, por persona — PIB y presupuestos entre cada habitante. Con datos, tranquilo, sin exagerar.",
+                    "de": "Wie ein Land oder Unternehmen Geld verdient — pro Kopf. BIP, Haushalte und Umsätze geteilt durch jeden Menschen. Datenbasiert, ruhig, ohne Hype.",
+                    "fr": "Comment l'économie fonctionne, par personne — PIB et budgets divisés par habitant. Factuel, posé, sans hype.",
+                    "it": "Come funziona un'economia, a testa — PIL e bilanci divisi per abitante. Basato sui dati, calmo, senza hype."
+                },
+                "url": "https://www.youtube.com/@PerCapitaDE",
+                "id": "per_capita_de",
+                "accent": "#2EC4B6"
+            },
+            {
+                "platform": "youtube",
+                "channel_dev_id": "world_in_numbers",
+                "multi_lang_channel": "true",
+                "language": "French",
+                "lang_code": "fr",
+                "handle": "@PerCapitaFR",
+                "display_name": "Per Capita",
+                "description": {
+                    "en": "How France makes money, per person — national accounts and big business, divided fairly. Data-led, calm, no hype.",
+                    "es": "Cómo gana dinero Francia, por persona — cuentas nacionales y grandes empresas, repartidas entre personas reales. Con datos, tranquilo, sin exagerar.",
+                    "de": "Wie Frankreich verdient — pro Kopf. Staatshaushalt und Konzerne, fair auf jeden Menschen verteilt. Datenbasiert, ruhig, ohne Hype.",
+                    "fr": "Comment un pays ou une entreprise gagne de l'argent, par personne. Les grands chiffres divisés par chaque habitant ou salarié. Factuel, posé, sans hype.",
+                    "it": "Come la Francia guadagna, a testa — conti pubblici e grandi imprese divisi per persona. Basato sui dati, calmo, senza hype."
+                },
+                "url": "https://www.youtube.com/@PerCapitaFR",
+                "id": "per_capita_fr",
+                "accent": "#2EC4B6"
+            },
+            {
+                "platform": "youtube",
+                "channel_dev_id": "world_in_numbers",
+                "multi_lang_channel": "true",
+                "language": "Italian",
+                "lang_code": "it",
+                "handle": "@PerCapitaIT",
+                "display_name": "Per Capita",
+                "description": {
+                    "en": "How Italy earns, per person — GDP, debt, and corporate revenue split across every citizen. Data-led, calm, no hype.",
+                    "es": "Cómo gana Italia, por persona — PIB, deuda e ingresos corporativos entre cada ciudadano. Con datos, tranquilo, sin exagerar.",
+                    "de": "Wie Italien verdient — pro Kopf. BIP, Schulden und Umsätze auf jeden Bürger verteilt. Datenbasiert, ruhig, ohne Hype.",
+                    "fr": "Comment l'Italie gagne de l'argent, par personne — PIB, dette et revenus d'entreprise par citoyen. Factuel, posé, sans hype.",
+                    "it": "Come un paese o un'azienda guadagna, a testa. PIL, debito e ricavi divisi per ogni cittadino o dipendente. Basato sui dati, calmo, senza hype."
+                },
+                "url": "https://www.youtube.com/@PerCapitaIT",
+                "id": "per_capita_it",
+                "accent": "#2EC4B6"
             },
             {
                 "platform": "youtube",
                 "channel_dev_id": "ai_gallery",
                 "multi_lang_channel": "false",
                 "language": "English",
+                "lang_code": "en",
                 "handle": {
                     "en": "AI Vivid Dreams",
                     "es": "Visiones de IA",
-                    "de": "KI-Visionen"
+                    "de": "KI-Visionen",
+                    "fr": "Visions IA",
+                    "it": "Visioni IA"
                 },
                 "description": {
                     "en": "Immerse yourself in a world of imagination, art, and sound — all created with cutting-edge AI.",
                     "es": "Sumérgete en un mundo de imaginación, arte y sonido, todo creado con IA de última generación.",
-                    "de": "Tauche ein in eine Welt der Fantasie, Kunst und Klänge – alles erschaffen mit modernster KI."
+                    "de": "Tauche ein in eine Welt der Fantasie, Kunst und Klänge – alles erschaffen mit modernster KI.",
+                    "fr": "Plongez dans un monde d'imagination, d'art et de son — le tout créé avec une IA de pointe.",
+                    "it": "Immergiti in un mondo di immaginazione, arte e suono — tutto creato con IA all'avanguardia."
                 },
                 "url": "https://www.youtube.com/channel/UCzx4ArnQeTqLHNOYJv7h_cQ",
-                "id": "ai_vivid_dreams"
+                "id": "ai_vivid_dreams",
+                "accent": "#ec4899"
             },
             {
                 "platform": "youtube",
@@ -102,9 +247,17 @@
                 "handle": "Imagination Station",
                 "multi_lang_channel": "true",
                 "language": "English",
-                "description": "For readers that crave a story of the imagination of AI, narrated and visually synced for you to read along.",
+                "lang_code": "en",
+                "description": {
+                    "en": "For readers that crave a story of the imagination of AI, narrated and visually synced for you to read along.",
+                    "es": "Para quienes buscan historias narradas por IA, con texto sincronizado para leer en voz alta.",
+                    "de": "Für Leser, die KI-Geschichten mit synchronem Text zum Mitlesen suchen.",
+                    "fr": "Pour les lecteurs qui veulent des histoires IA narrées, avec texte synchronisé.",
+                    "it": "Per chi ama storie narrate dall'IA, con testo sincronizzato da seguire."
+                },
                 "url": "https://www.youtube.com/channel/UCUwGW5fJRTTauKtzIPonPzA",
-                "id": "imagination_station_en"
+                "id": "imagination_station_en",
+                "accent": "#f59e0b"
             },
             {
                 "platform": "youtube",
@@ -112,9 +265,17 @@
                 "handle": "Libros Vivos",
                 "multi_lang_channel": "true",
                 "language": "Spanish",
-                "description": "Para lectores que anhelan una historia de la imaginación de la IA, narrada y sincronizada visualmente para que sigas la lectura.",
+                "lang_code": "es",
+                "description": {
+                    "en": "Spanish AI-narrated stories with read-along visuals.",
+                    "es": "Para lectores que anhelan una historia de la imaginación de la IA, narrada y sincronizada visualmente para que sigas la lectura.",
+                    "de": "Spanische KI-Geschichten mit synchronem Lesetext.",
+                    "fr": "Histoires narrées par l'IA en espagnol, avec texte synchronisé.",
+                    "it": "Storie narrate dall'IA in spagnolo, con testo sincronizzato."
+                },
                 "url": "https://www.youtube.com/channel/UCdPgBzyq5Z7o0owzw3rsdsg",
-                "id": "imagination_station_es"
+                "id": "imagination_station_es",
+                "accent": "#f59e0b"
             },
             {
                 "platform": "youtube",
@@ -122,9 +283,17 @@
                 "handle": "Bücher Leben",
                 "multi_lang_channel": "true",
                 "language": "German",
-                "description": "Für Leser, die sich nach einer Geschichte aus der Vorstellungskraft der KI sehnen – erzählt und visuell synchronisiert zum Mitlesen.",
+                "lang_code": "de",
+                "description": {
+                    "en": "German AI-narrated stories with read-along visuals.",
+                    "es": "Historias alemanas narradas por IA con texto sincronizado.",
+                    "de": "Für Leser, die sich nach einer Geschichte aus der Vorstellungskraft der KI sehnen – erzählt und visuell synchronisiert zum Mitlesen.",
+                    "fr": "Histoires allemandes narrées par l'IA, avec texte synchronisé.",
+                    "it": "Storie tedesche narrate dall'IA, con testo sincronizzato."
+                },
                 "url": "https://www.youtube.com/channel/UCvDczi3G2Sa04mZfIb9Enqw",
-                "id": "imagination_station_de"
+                "id": "imagination_station_de",
+                "accent": "#f59e0b"
             }
         ]
     },

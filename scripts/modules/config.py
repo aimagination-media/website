@@ -1,50 +1,74 @@
 # Configuration
 VAULT_PATH = '/mnt/ssd4k/Obsidian/Youtube/md_vault'
-OUTPUT_PATH = 'assets/data/content.json'
+OUTPUT_DIR = 'assets/data'
+LANGS = ('en', 'es', 'de', 'fr', 'it')
 CACHE_PATH = 'assets/data/playlist_cache.json'
 
-# Mappings for UI display
+# Mappings for UI display (channels that appear in generated JSON)
 CHANNEL_INFO = {
-    'math': {
-        'color': '#3b82f6', # Blue
-        'en': {'title': 'Mathematics', 'description': 'Master math concepts from basics to advanced topics'},
-        'es': {'title': 'Matemáticas', 'description': 'Domina conceptos matemáticos desde lo básico hasta temas avanzados'},
-        'de': {'title': 'Mathematik', 'description': 'Meistere mathematische Konzepte von den Grundlagen bis zu fortgeschrittenen Themen'},
-        'fr': {'title': 'Mathématiques', 'description': 'Maîtrissez les concepts mathématiques des bases aux sujets avancés'},
-        'it': {'title': 'Matematica', 'description': 'Padroneggia i concetti matematici dalle basi ai temi avanzati'}
-    },
-    'chemistry': {
-        'color': '#10b981', # Emerald
-        'en': {'title': 'Chemistry', 'description': 'Explore the fascinating world of chemical reactions'},
-        'es': {'title': 'Química', 'description': 'Explora el fascinante mundo de las reacciones químicas'},
-        'de': {'title': 'Chemie', 'description': 'Entdecke die faszinierende Welt der chemischen Reaktionen'},
-        'fr': {'title': 'Chimie', 'description': 'Explorez le monde fascinant des réactions chimiques'},
-        'it': {'title': 'Chimica', 'description': "Esplora l'affascinante mondo delle reazioni chimiche"}
-    },
-    'audiobook': {
-        'color': '#f59e0b', # Amber
-        'en': {'title': 'Audiobooks', 'description': 'Listen to engaging stories and educational content'},
-        'es': {'title': 'Audiolibros', 'description': 'Escucha historias cautivadoras y contenido educativo'},
-        'de': {'title': 'Hörbücher', 'description': 'Höre fesselnde Geschichten und Bildungsinhalte'},
-        'fr': {'title': 'Livres Audio', 'description': 'Écoutez des histoires captivantes et du contenu éducatif'},
-        'it': {'title': 'Audiolibri', 'description': 'Ascolta storie coinvolgenti e contenuti educativi'}
-    },
     'gallery': {
-        'color': '#ec4899', # Pink
+        'color': '#ec4899',
         'en': {'title': 'AI Vivid Dreams', 'description': 'Journey into the boundless imagination of AI art'},
         'es': {'title': 'Sueños Vívidos de IA', 'description': 'Viaje a la imaginación ilimitada del arte de la IA'},
         'de': {'title': 'KI Lebendige Träume', 'description': 'Reise in die grenzenlose Fantasie der KI-Kunst'},
-        'fr': {'title': 'Rêves Éclatants d\'IA', 'description': "Voyage dans l'imagination sans limites de l'art IA"},
-        'it': {'title': 'Sogni Vividi dell\'IA', 'description': "Viaggia nell'immaginazione senza limiti dell'arte IA"}
-    }
+        'fr': {'title': "Rêves Éclatants d'IA", 'description': "Voyage dans l'imagination sans limites de l'art IA"},
+        'it': {'title': "Sogni Vividi dell'IA", 'description': "Viaggia nell'imaginazione senza limiti dell'arte IA"},
+    },
+    'world_in_numbers': {
+        'color': '#2EC4B6',
+        'en': {
+            'title': 'Per Capita',
+            'description': (
+                'How a country or company really works — one person at a time. '
+                'Big GDP, revenue, and budgets divided by every resident or employee. '
+                'Data-led, calm, no hype.'
+            ),
+        },
+        'es': {
+            'title': 'Per Capita',
+            'description': (
+                'Cómo funciona de verdad un país o una empresa — persona a persona. '
+                'PIB, ingresos y presupuestos grandes divididos entre cada habitante o empleado. '
+                'Con datos, tranquilo, sin exagerar.'
+            ),
+        },
+        'de': {
+            'title': 'Per Capita',
+            'description': (
+                'Wie ein Land oder Unternehmen wirklich funktioniert — pro Kopf. '
+                'Große BIP-, Umsatz- und Budgetzahlen geteilt durch jede Person. '
+                'Datenbasiert, ruhig, ohne Hype.'
+            ),
+        },
+        'fr': {
+            'title': 'Per Capita',
+            'description': (
+                "Comment un pays ou une entreprise fonctionne vraiment — par personne. "
+                "PIB, revenus et budgets divisés par chaque habitant ou salarié. "
+                'Factuel, posé, sans hype.'
+            ),
+        },
+        'it': {
+            'title': 'Per Capita',
+            'description': (
+                'Come funziona davvero un paese o un\'azienda — a testa. '
+                'PIL, ricavi e bilanci divisi per ogni abitante o dipendente. '
+                'Basato sui dati, calmo, senza hype.'
+            ),
+        },
+    },
 }
 
-# Optional: Override channel names per language (takes precedence over CHANNEL_INFO titles)
-CHANNEL_NAME_MAPPING = {
-    # Example: Uncomment and customize as needed
-    # 'audiobook': {
-    #     'en': 'Imagination Station',
-    #     'es': 'Estación de Imaginación',
-    #     'de': 'Fantasiestation'
-    # },
-}
+CHANNEL_NAME_MAPPING = {}
+
+# Fields kept in each video object for the public site
+VIDEO_CARD_FIELDS = (
+    'title',
+    'video_id',
+    'thumbnail',
+    'published_at',
+    'state',
+    'serie',
+    'playlist_id',
+    'video_type',
+)

@@ -3,61 +3,62 @@ import { detectLanguage } from './modules/utils.js';
 import { translations } from './modules/translations.js';
 import { fetchContent } from './modules/api.js';
 import { updateUIText } from './modules/render.js';
-import { refreshContent, setupSearch, setupFilters } from './modules/filter.js';
-import { setupLanguageSelector, setupViewToggle, setupVideoTypeFilters } from './modules/events.js';
+import { refreshContent, setupSearch, setupFilters, setupFilterPanel } from './modules/filter.js';
+import { setupLanguageSelector, setupHeroActions, setupPlaylistShowAll } from './modules/events.js';
 import { initBranding } from './modules/branding.js';
-import { showVideoSkeleton, showPlaylistSkeleton } from './modules/skeleton.js';
-import { setupBottomNav, setupSwipeGestures } from './modules/mobile.js';
+import { showVideoSkeleton } from './modules/skeleton.js';
+
+function setActiveLanguageOption(lang) {
+    domElements.langOptions?.forEach(opt => {
+        opt.classList.toggle('active', opt.dataset.value === lang);
+    });
+    document.querySelectorAll('.lang-chip').forEach(chip => {
+        const on = chip.dataset.value === lang;
+        chip.classList.toggle('active', on);
+        chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+}
 
 async function initPortfolio() {
     try {
-        // Detect and set language
         state.currentLanguage = detectLanguage();
+        setActiveLanguageOption(state.currentLanguage);
         updateUIText();
-        initBranding(); // Initialize Morphing X Animation
+        initBranding();
 
-        // Show skeleton loading state
         showVideoSkeleton(domElements.videoGrid, 8);
 
-        // Fetch Content and Socials
-        await fetchContent();
+        await fetchContent(state.currentLanguage);
 
-        // Setup Search
         state.fuse = new Fuse(state.allVideos, {
-            keys: ['title', 'channelName', 'language', 'serie'],
-            threshold: 0.3
+            keys: ['title', 'channelName', 'language', 'serie', 'searchStr'],
+            threshold: 0.3,
         });
 
-        // Setup Event Listeners
         setupSearch();
         setupFilters();
+        setupFilterPanel();
         setupLanguageSelector();
-        setupViewToggle();
-        setupVideoTypeFilters();
+        setupPlaylistShowAll();
+        setupHeroActions();
 
-        // Mobile Enhancements
-        setupBottomNav();
-        setupSwipeGestures();
-
-        // Back to Top Button
         const backToTopBtn = document.getElementById('backToTop');
-        if (backToTopBtn) {
-            backToTopBtn.addEventListener('click', () => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-        }
+        backToTopBtn?.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
 
-        // Initial Render
-        refreshContent();
-
+        await refreshContent();
     } catch (error) {
-        console.error("Init Error:", error);
-        domElements.videoGrid.innerHTML = `
-            <div class="loading-state">
-                <p>⚠️ Unable to load content.</p>
-                <p class="text-muted text-sm">${error.message}</p>
-            </div>
-        `;
+        console.error('Init Error:', error);
+        if (domElements.videoGrid) {
+            const t = translations[state.currentLanguage] || translations.en;
+            domElements.videoGrid.innerHTML = `
+                <div class="loading-state">
+                    <p>⚠️ ${t.loadError || 'Unable to load content.'}</p>
+                    <p class="text-muted text-sm">${error.message}</p>
+                </div>
+            `;
+        }
     }
 }
 

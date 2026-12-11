@@ -61,5 +61,4 @@ export function initBranding() {
     // Start the cycle
     setInterval(cycleSymbol, intervalTime);
 
-    console.log('✨ Branding module initialized');
 }
