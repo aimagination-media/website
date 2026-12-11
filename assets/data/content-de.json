@@ -3784,7 +3784,7 @@
         "video_id": "BoFJOL2ej40",
         "thumbnail": "https://img.youtube.com/vi/BoFJOL2ej40/hqdefault.jpg",
         "published_at": "2026-12-11 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de"
@@ -8836,6 +8836,16 @@
             "video_id": "rQjZoYjN0y4",
             "thumbnail": "https://img.youtube.com/vi/rQjZoYjN0y4/hqdefault.jpg",
             "published_at": "2026-12-11 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de"
+          },
+          {
+            "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #06",
+            "video_id": "BoFJOL2ej40",
+            "thumbnail": "https://img.youtube.com/vi/BoFJOL2ej40/hqdefault.jpg",
+            "published_at": "2026-12-11 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
