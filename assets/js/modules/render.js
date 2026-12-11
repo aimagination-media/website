@@ -156,7 +156,12 @@ function buildVideoCard(video, index) {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
              </div>
            </div>`
-        : (isYoutubeVideoId(video.id)
+        : (isYoutubeVideoId(video.id) && video.embed === 'off'
+            ? `<a class="watch-on-youtube" href="https://www.youtube.com/${shortAttr ? 'shorts/' : 'watch?v='}${video.id}" target="_blank" rel="noopener" aria-label="Watch on YouTube: ${video.title}">
+                 ${thumbHtml}
+                 <span class="watch-on-youtube__play" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.52 7.74a8.6 8.6 0 0 0-6-6.06C55.27.3 34 .3 34 .3s-21.27 0-26.52 1.38a8.6 8.6 0 0 0-6 6.06A89.6 89.6 0 0 0 0 24a89.6 89.6 0 0 0 1.48 16.26 8.6 8.6 0 0 0 6 6.06C12.73 47.7 34 47.7 34 47.7s21.27 0 26.52-1.38a8.6 8.6 0 0 0 6-6.06A89.6 89.6 0 0 0 68 24a89.6 89.6 0 0 0-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+               </a>`
+            : isYoutubeVideoId(video.id)
             ? `<lite-youtube videoid="${video.id}" posterquality="hqdefault"${shortAttr} playlabel="Play: ${video.title}" params="controls=1&modestbranding=1&rel=0"></lite-youtube>`
             : `<div class="scheduled-thumbnail">${thumbHtml}</div>`);
 

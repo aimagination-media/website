@@ -3,6 +3,8 @@ VAULT_PATH = '/mnt/ssd4k/Obsidian/Youtube/md_vault'
 OUTPUT_DIR = 'assets/data'
 LANGS = ('en', 'es', 'de', 'fr', 'it')
 CACHE_PATH = 'assets/data/playlist_cache.json'
+# Local only (gitignored): oEmbed answers, so each publish run re-asks YouTube only for stale ids
+EMBED_CACHE_PATH = 'scripts/.embed_cache.json'
 
 # Mappings for UI display (channels that appear in generated JSON)
 CHANNEL_INFO = {
@@ -71,6 +73,7 @@ VIDEO_CARD_FIELDS = (
     'serie',
     'playlist_id',
     'video_type',
+    'embed',
 )
 # Channels kept out of the public hub (legacy). Owner 2026-12-11: Imagination Station and AI Vivid Dreams.
 HIDDEN_CHANNELS = {'book', 'stories', 'gallery', 'ai_gallery'}

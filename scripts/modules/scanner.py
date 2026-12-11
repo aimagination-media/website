@@ -12,6 +12,7 @@ from .config import (
 )
 from .utils import load_cache, save_cache
 from .youtube import fetch_playlist_title
+from .embed import embed_status
 from .parser import parse_frontmatter
 
 def _parse_publish_date(publish_date):
@@ -81,6 +82,31 @@ def _prune_lang_payload(lang_data):
             'playlists': playlists,
         }
     return pruned
+
+
+_FEED_STATES = ('published', 'scheduled', 'uploaded')
+
+
+def _apply_embed_status(data):
+    """Tag feed videos with YouTube's embed answer; drop past-dated ones YouTube no longer serves."""
+    feed = [
+        v
+        for lang in data.values()
+        for channel in lang.values()
+        for v in channel['videos']
+        if str(v.get('state', '')).lower() in _FEED_STATES and len(str(v.get('video_id') or '')) == 11
+    ]
+    status = embed_status(v['video_id'] for v in feed)
+    for v in feed:
+        s = status.get(v['video_id'])
+        if s:
+            v['embed'] = s
+    for lang in data.values():
+        for channel in lang.values():
+            keep = lambda v: not (v.get('embed') == 'gone' and _publish_date_has_passed(v.get('release_date')))
+            channel['videos'] = [v for v in channel['videos'] if keep(v)]
+            for playlist in channel['playlists'].values():
+                playlist['videos'] = [v for v in playlist['videos'] if keep(v)]
 
 
 def scan_vault():
@@ -236,6 +262,8 @@ def scan_vault():
                 data[lang][channel]['playlists'][playlist_id]['videos'].sort(
                     key=lambda x: x['published_at'] if x['published_at'] != 'TBA' else '9999-99-99'
                 )
+
+    _apply_embed_status(data)
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     for lang in LANGS:

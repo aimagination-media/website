@@ -30,6 +30,7 @@ function ingestChannel(lang, channelKey, channel, buckets) {
             serie: video.serie,
             playlistId: video.playlist_id,
             videoType: video.video_type,
+            embed: video.embed,
             searchStr: `${video.title} ${channelName} ${lang} ${video.serie || ''}`,
             isScheduled,
             sortTs,
