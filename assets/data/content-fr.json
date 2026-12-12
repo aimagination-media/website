@@ -13,7 +13,7 @@
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Chaque Norvégien est millionnaire, sur le papier",
@@ -4838,22 +4838,22 @@
         "video_id": "UxrIBWa4WjQ",
         "thumbnail": "https://img.youtube.com/vi/UxrIBWa4WjQ/hqdefault.jpg",
         "published_at": "2026-12-12 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #07",
         "video_id": "X4URHGbEg5M",
         "thumbnail": "https://img.youtube.com/vi/X4URHGbEg5M/hqdefault.jpg",
         "published_at": "2026-12-12 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #06",
@@ -10152,6 +10152,28 @@
             "video_id": "-EkFnrrPr1o",
             "thumbnail": "https://img.youtube.com/vi/-EkFnrrPr1o/hqdefault.jpg",
             "published_at": "2026-12-11 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "off"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲",
+            "video_id": "UxrIBWa4WjQ",
+            "thumbnail": "https://img.youtube.com/vi/UxrIBWa4WjQ/hqdefault.jpg",
+            "published_at": "2026-12-12 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_4k_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #07",
+            "video_id": "X4URHGbEg5M",
+            "thumbnail": "https://img.youtube.com/vi/X4URHGbEg5M/hqdefault.jpg",
+            "published_at": "2026-12-12 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
