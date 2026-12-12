@@ -31,7 +31,7 @@
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Cada noruego es millonario, sobre el papel",
@@ -4386,7 +4386,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-18 22:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4396,7 +4396,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-18 19:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4521,22 +4521,22 @@
         "video_id": "Zu3VW_TKW0Y",
         "thumbnail": "https://img.youtube.com/vi/Zu3VW_TKW0Y/hqdefault.jpg",
         "published_at": "2026-12-12 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #07",
         "video_id": "CW62i34xt7E",
         "thumbnail": "https://img.youtube.com/vi/CW62i34xt7E/hqdefault.jpg",
         "published_at": "2026-12-12 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
@@ -10159,6 +10159,28 @@
             "video_id": "YBQg5GsbAdw",
             "thumbnail": "https://img.youtube.com/vi/YBQg5GsbAdw/hqdefault.jpg",
             "published_at": "2026-12-11 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "off"
+          },
+          {
+            "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲",
+            "video_id": "Zu3VW_TKW0Y",
+            "thumbnail": "https://img.youtube.com/vi/Zu3VW_TKW0Y/hqdefault.jpg",
+            "published_at": "2026-12-12 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_4k_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #07",
+            "video_id": "CW62i34xt7E",
+            "thumbnail": "https://img.youtube.com/vi/CW62i34xt7E/hqdefault.jpg",
+            "published_at": "2026-12-12 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
