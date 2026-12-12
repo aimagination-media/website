@@ -4510,11 +4510,11 @@
         "video_id": "0pi-YKU9-bI",
         "thumbnail": "https://img.youtube.com/vi/0pi-YKU9-bI/hqdefault.jpg",
         "published_at": "2026-12-12 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲",
@@ -10181,6 +10181,17 @@
             "video_id": "CW62i34xt7E",
             "thumbnail": "https://img.youtube.com/vi/CW62i34xt7E/hqdefault.jpg",
             "published_at": "2026-12-12 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "off"
+          },
+          {
+            "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #08",
+            "video_id": "0pi-YKU9-bI",
+            "thumbnail": "https://img.youtube.com/vi/0pi-YKU9-bI/hqdefault.jpg",
+            "published_at": "2026-12-12 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
