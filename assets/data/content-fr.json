@@ -1694,26 +1694,6 @@
         "video_type": "quiz_short_fr"
       },
       {
-        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #07",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
-        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #06",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
         "title": "Quiz culture générale : tu CONFONDS encore ces 40 faits du quotidien ? 🔀 | Short #01",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -4384,6 +4364,26 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #07",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-18 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #06",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-18 15:00:00",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
