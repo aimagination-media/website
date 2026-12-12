@@ -4111,11 +4111,11 @@
         "video_id": "UnvgCL1ogvQ",
         "thumbnail": "https://img.youtube.com/vi/UnvgCL1ogvQ/hqdefault.jpg",
         "published_at": "2026-12-12 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲",
@@ -9612,6 +9612,17 @@
             "video_id": "SqKRjCLwZgg",
             "thumbnail": "https://img.youtube.com/vi/SqKRjCLwZgg/hqdefault.jpg",
             "published_at": "2026-12-12 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "off"
+          },
+          {
+            "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #08",
+            "video_id": "UnvgCL1ogvQ",
+            "thumbnail": "https://img.youtube.com/vi/UnvgCL1ogvQ/hqdefault.jpg",
+            "published_at": "2026-12-12 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

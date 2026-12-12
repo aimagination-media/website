@@ -5223,11 +5223,11 @@
         "video_id": "7YZDuO5sVAE",
         "thumbnail": "https://img.youtube.com/vi/7YZDuO5sVAE/hqdefault.jpg",
         "published_at": "2026-12-12 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲",
@@ -9735,6 +9735,17 @@
             "video_id": "oVcOOmM1xb8",
             "thumbnail": "https://img.youtube.com/vi/oVcOOmM1xb8/hqdefault.jpg",
             "published_at": "2026-12-12 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "off"
+          },
+          {
+            "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #08",
+            "video_id": "7YZDuO5sVAE",
+            "thumbnail": "https://img.youtube.com/vi/7YZDuO5sVAE/hqdefault.jpg",
+            "published_at": "2026-12-12 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

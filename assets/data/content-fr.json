@@ -4827,11 +4827,11 @@
         "video_id": "3h52XqjKslc",
         "thumbnail": "https://img.youtube.com/vi/3h52XqjKslc/hqdefault.jpg",
         "published_at": "2026-12-12 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲",
@@ -10174,6 +10174,17 @@
             "video_id": "X4URHGbEg5M",
             "thumbnail": "https://img.youtube.com/vi/X4URHGbEg5M/hqdefault.jpg",
             "published_at": "2026-12-12 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "off"
+          },
+          {
+            "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #08",
+            "video_id": "3h52XqjKslc",
+            "thumbnail": "https://img.youtube.com/vi/3h52XqjKslc/hqdefault.jpg",
+            "published_at": "2026-12-12 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
