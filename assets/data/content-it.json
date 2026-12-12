@@ -5116,50 +5116,54 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #05",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "Y-qxRPPXa3U",
+        "thumbnail": "https://img.youtube.com/vi/Y-qxRPPXa3U/hqdefault.jpg",
         "published_at": "2026-12-17 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "P7isJw5w_AI",
+        "thumbnail": "https://img.youtube.com/vi/P7isJw5w_AI/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #03",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "YsfEXS_mP0M",
+        "thumbnail": "https://img.youtube.com/vi/YsfEXS_mP0M/hqdefault.jpg",
         "published_at": "2026-12-16 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #02",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "qU3pJw0IR5o",
+        "thumbnail": "https://img.youtube.com/vi/qU3pJw0IR5o/hqdefault.jpg",
         "published_at": "2026-12-16 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #01",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-15 17:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5169,7 +5173,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-15 14:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5223,6 +5227,17 @@
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
+        "embed": "gone"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲",
+        "video_id": "2IAho18hbt4",
+        "thumbnail": "https://img.youtube.com/vi/2IAho18hbt4/hqdefault.jpg",
+        "published_at": "2026-12-12 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_4k_it",
         "embed": "gone"
       },
       {
