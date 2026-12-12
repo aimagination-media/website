@@ -46,7 +46,7 @@
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "Every Norwegian Is a Millionaire, on Paper",
@@ -4942,11 +4942,11 @@
         "video_id": "zOBJ8kILFPA",
         "thumbnail": "https://img.youtube.com/vi/zOBJ8kILFPA/hqdefault.jpg",
         "published_at": "2026-12-12T14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_4k_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #08",
@@ -4964,11 +4964,11 @@
         "video_id": "2vVzBBb1CDc",
         "thumbnail": "https://img.youtube.com/vi/2vVzBBb1CDc/hqdefault.jpg",
         "published_at": "2026-12-12 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #06",
@@ -10411,6 +10411,28 @@
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_short_en",
             "embed": "off"
+          },
+          {
+            "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #07",
+            "video_id": "2vVzBBb1CDc",
+            "thumbnail": "https://img.youtube.com/vi/2vVzBBb1CDc/hqdefault.jpg",
+            "published_at": "2026-12-12 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "off"
+          },
+          {
+            "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲",
+            "video_id": "zOBJ8kILFPA",
+            "thumbnail": "https://img.youtube.com/vi/zOBJ8kILFPA/hqdefault.jpg",
+            "published_at": "2026-12-12T14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_4k_en",
+            "embed": "ok"
           }
         ]
       },
