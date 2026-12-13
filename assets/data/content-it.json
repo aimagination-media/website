@@ -31,11 +31,11 @@
         "video_id": "FqUBG5-FusQ",
         "thumbnail": "https://img.youtube.com/vi/FqUBG5-FusQ/hqdefault.jpg",
         "published_at": "2026-12-13 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "L'export totale della Cina sovrasta quello della Germania — finché non si divide per le persone",
@@ -152,6 +152,23 @@
             "playlist_id": "PLNaIe78G7ab4",
             "video_type": "numbers_4k_it",
             "embed": "off"
+          }
+        ]
+      },
+      "PLc965ixc7fnI": {
+        "id": "PLc965ixc7fnI",
+        "title": "Ridisegnato",
+        "videos": [
+          {
+            "title": "I prezzi delle case USA sono triplicati dal 1995 — metà era inflazione",
+            "video_id": "FqUBG5-FusQ",
+            "thumbnail": "https://img.youtube.com/vi/FqUBG5-FusQ/hqdefault.jpg",
+            "published_at": "2026-12-13 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
           }
         ]
       }
