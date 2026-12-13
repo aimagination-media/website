@@ -31,11 +31,11 @@
         "video_id": "NucXglSS3VA",
         "thumbnail": "https://img.youtube.com/vi/NucXglSS3VA/hqdefault.jpg",
         "published_at": "2026-12-13 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Le total des exportations de la Chine éclipse celui de l'Allemagne — jusqu'à la division par habitant",
@@ -152,6 +152,23 @@
             "playlist_id": "PLBICBlOhF-bQ",
             "video_type": "numbers_4k_fr",
             "embed": "off"
+          }
+        ]
+      },
+      "PLcxoEFenvano": {
+        "id": "PLcxoEFenvano",
+        "title": "Redessiné",
+        "videos": [
+          {
+            "title": "Les prix des maisons aux États-Unis ont triplé depuis 1995 — la moitié relevait de l'inflation",
+            "video_id": "NucXglSS3VA",
+            "thumbnail": "https://img.youtube.com/vi/NucXglSS3VA/hqdefault.jpg",
+            "published_at": "2026-12-13 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
           }
         ]
       }

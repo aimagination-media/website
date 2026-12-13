@@ -31,11 +31,11 @@
         "video_id": "NeU3n04knBM",
         "thumbnail": "https://img.youtube.com/vi/NeU3n04knBM/hqdefault.jpg",
         "published_at": "2026-12-13 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLbozSavDCOpQ",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Chinas Exportsumme überragt Deutschlands — bis sie durch die Menschen geteilt wird",
@@ -152,6 +152,23 @@
             "playlist_id": "PLLQrrcGc1BKY",
             "video_type": "numbers_4k_de",
             "embed": "off"
+          }
+        ]
+      },
+      "PLbozSavDCOpQ": {
+        "id": "PLbozSavDCOpQ",
+        "title": "Neu gezeichnet",
+        "videos": [
+          {
+            "title": "US-Hauspreise seit 1995 verdreifacht — die Hälfte war Inflation",
+            "video_id": "NeU3n04knBM",
+            "thumbnail": "https://img.youtube.com/vi/NeU3n04knBM/hqdefault.jpg",
+            "published_at": "2026-12-13 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLbozSavDCOpQ",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
           }
         ]
       }
