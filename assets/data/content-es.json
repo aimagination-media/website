@@ -49,11 +49,11 @@
         "video_id": "MGvOzoe6p18",
         "thumbnail": "https://img.youtube.com/vi/MGvOzoe6p18/hqdefault.jpg",
         "published_at": "2026-12-13 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "El total de exportaciones de China empequeñece el de Alemania — hasta dividirlo por personas",
@@ -170,6 +170,23 @@
             "playlist_id": "PLInuApFq9FRw",
             "video_type": "numbers_4k_es",
             "embed": "off"
+          }
+        ]
+      },
+      "PLXxoecGWR2RE": {
+        "id": "PLXxoecGWR2RE",
+        "title": "Redibujado",
+        "videos": [
+          {
+            "title": "Los precios de la vivienda en EE. UU. se triplicaron desde 1995 — la mitad fue inflación",
+            "video_id": "MGvOzoe6p18",
+            "thumbnail": "https://img.youtube.com/vi/MGvOzoe6p18/hqdefault.jpg",
+            "published_at": "2026-12-13 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXxoecGWR2RE",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
           }
         ]
       }
