@@ -23,6 +23,39 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Los salarios italianos crecieron un 53 % desde 2000 — en euros reales, se redujeron",
+        "video_id": "jNlaEe2fH_8",
+        "thumbnail": "https://img.youtube.com/vi/jNlaEe2fH_8/hqdefault.jpg",
+        "published_at": "2026-12-15 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLXxoecGWR2RE",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
+        "title": "Francia frente a Alemania: la carga fiscal se reduce en un eje con base cero",
+        "video_id": "GQl3LRv9LAE",
+        "thumbnail": "https://img.youtube.com/vi/GQl3LRv9LAE/hqdefault.jpg",
+        "published_at": "2026-12-14 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLXxoecGWR2RE",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
+        "title": "Los precios de la vivienda en EE. UU. se triplicaron desde 1995 — la mitad fue inflación",
+        "video_id": "MGvOzoe6p18",
+        "thumbnail": "https://img.youtube.com/vi/MGvOzoe6p18/hqdefault.jpg",
+        "published_at": "2026-12-13 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLXxoecGWR2RE",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "El total de exportaciones de China empequeñece el de Alemania — hasta dividirlo por personas",
         "video_id": "2rGhCSbpd9M",
         "thumbnail": "https://img.youtube.com/vi/2rGhCSbpd9M/hqdefault.jpg",
