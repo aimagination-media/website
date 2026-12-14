@@ -20,11 +20,11 @@
         "video_id": "idOfFD9RoAY",
         "thumbnail": "https://img.youtube.com/vi/idOfFD9RoAY/hqdefault.jpg",
         "published_at": "2026-12-14 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "I prezzi delle case USA sono triplicati dal 1995 — metà era inflazione",
@@ -164,6 +164,17 @@
             "video_id": "FqUBG5-FusQ",
             "thumbnail": "https://img.youtube.com/vi/FqUBG5-FusQ/hqdefault.jpg",
             "published_at": "2026-12-13 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Francia contro Germania: il carico fiscale si riduce su un asse a base zero",
+            "video_id": "idOfFD9RoAY",
+            "thumbnail": "https://img.youtube.com/vi/idOfFD9RoAY/hqdefault.jpg",
+            "published_at": "2026-12-14 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
