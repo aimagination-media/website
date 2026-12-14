@@ -38,11 +38,11 @@
         "video_id": "GQl3LRv9LAE",
         "thumbnail": "https://img.youtube.com/vi/GQl3LRv9LAE/hqdefault.jpg",
         "published_at": "2026-12-14 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Los precios de la vivienda en EE. UU. se triplicaron desde 1995 — la mitad fue inflación",
@@ -182,6 +182,17 @@
             "video_id": "MGvOzoe6p18",
             "thumbnail": "https://img.youtube.com/vi/MGvOzoe6p18/hqdefault.jpg",
             "published_at": "2026-12-13 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXxoecGWR2RE",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Francia frente a Alemania: la carga fiscal se reduce en un eje con base cero",
+            "video_id": "GQl3LRv9LAE",
+            "thumbnail": "https://img.youtube.com/vi/GQl3LRv9LAE/hqdefault.jpg",
+            "published_at": "2026-12-14 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXxoecGWR2RE",
