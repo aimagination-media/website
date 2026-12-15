@@ -4857,11 +4857,11 @@
         "video_id": "BycQaTEwBZY",
         "thumbnail": "https://img.youtube.com/vi/BycQaTEwBZY/hqdefault.jpg",
         "published_at": "2026-12-15 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #13",
@@ -10612,6 +10612,17 @@
             "video_id": "oWbEF058AJQ",
             "thumbnail": "https://img.youtube.com/vi/oWbEF058AJQ/hqdefault.jpg",
             "published_at": "2026-12-15 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #01",
+            "video_id": "BycQaTEwBZY",
+            "thumbnail": "https://img.youtube.com/vi/BycQaTEwBZY/hqdefault.jpg",
+            "published_at": "2026-12-15 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
