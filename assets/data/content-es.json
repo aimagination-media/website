@@ -27,11 +27,11 @@
         "video_id": "jNlaEe2fH_8",
         "thumbnail": "https://img.youtube.com/vi/jNlaEe2fH_8/hqdefault.jpg",
         "published_at": "2026-12-15 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Francia frente a Alemania: la carga fiscal se reduce en un eje con base cero",
@@ -193,6 +193,17 @@
             "video_id": "GQl3LRv9LAE",
             "thumbnail": "https://img.youtube.com/vi/GQl3LRv9LAE/hqdefault.jpg",
             "published_at": "2026-12-14 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXxoecGWR2RE",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Los salarios italianos crecieron un 53 % desde 2000 — en euros reales, se redujeron",
+            "video_id": "jNlaEe2fH_8",
+            "thumbnail": "https://img.youtube.com/vi/jNlaEe2fH_8/hqdefault.jpg",
+            "published_at": "2026-12-15 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXxoecGWR2RE",
@@ -4857,11 +4868,11 @@
         "video_id": "oWbEF058AJQ",
         "thumbnail": "https://img.youtube.com/vi/oWbEF058AJQ/hqdefault.jpg",
         "published_at": "2026-12-15 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #12",
@@ -10595,6 +10606,17 @@
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
             "embed": "off"
+          },
+          {
+            "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #13",
+            "video_id": "oWbEF058AJQ",
+            "thumbnail": "https://img.youtube.com/vi/oWbEF058AJQ/hqdefault.jpg",
+            "published_at": "2026-12-15 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           }
         ]
       },
