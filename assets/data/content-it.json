@@ -5570,11 +5570,11 @@
         "video_id": "g0d-AOszSO4",
         "thumbnail": "https://img.youtube.com/vi/g0d-AOszSO4/hqdefault.jpg",
         "published_at": "2026-12-15 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #13",
@@ -10166,6 +10166,17 @@
             "video_id": "tg2OrUF4W0g",
             "thumbnail": "https://img.youtube.com/vi/tg2OrUF4W0g/hqdefault.jpg",
             "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #01",
+            "video_id": "g0d-AOszSO4",
+            "thumbnail": "https://img.youtube.com/vi/g0d-AOszSO4/hqdefault.jpg",
+            "published_at": "2026-12-15 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

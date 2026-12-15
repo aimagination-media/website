@@ -4458,11 +4458,11 @@
         "video_id": "fgT7zsq7QEw",
         "thumbnail": "https://img.youtube.com/vi/fgT7zsq7QEw/hqdefault.jpg",
         "published_at": "2026-12-15 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #13",
@@ -10043,6 +10043,17 @@
             "video_id": "MbwikA0Jj3k",
             "thumbnail": "https://img.youtube.com/vi/MbwikA0Jj3k/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #01",
+            "video_id": "fgT7zsq7QEw",
+            "thumbnail": "https://img.youtube.com/vi/fgT7zsq7QEw/hqdefault.jpg",
+            "published_at": "2026-12-15 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

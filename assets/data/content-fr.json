@@ -5174,11 +5174,11 @@
         "video_id": "gBvkl8ELCtc",
         "thumbnail": "https://img.youtube.com/vi/gBvkl8ELCtc/hqdefault.jpg",
         "published_at": "2026-12-15 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #13",
@@ -10605,6 +10605,17 @@
             "video_id": "cwNIHBNXkcg",
             "thumbnail": "https://img.youtube.com/vi/cwNIHBNXkcg/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #01",
+            "video_id": "gBvkl8ELCtc",
+            "thumbnail": "https://img.youtube.com/vi/gBvkl8ELCtc/hqdefault.jpg",
+            "published_at": "2026-12-15 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
