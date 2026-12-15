@@ -9,11 +9,11 @@
         "video_id": "ZdYk1e01d1k",
         "thumbnail": "https://img.youtube.com/vi/ZdYk1e01d1k/hqdefault.jpg",
         "published_at": "2026-12-15 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLbozSavDCOpQ",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Frankreich gegen Deutschland: Die Abgabenlast schrumpft auf einer nullbasierten Achse",
@@ -175,6 +175,17 @@
             "video_id": "1j4VjON-zSE",
             "thumbnail": "https://img.youtube.com/vi/1j4VjON-zSE/hqdefault.jpg",
             "published_at": "2026-12-14 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLbozSavDCOpQ",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Italiens Löhne stiegen seit 2000 um 53 % — in realen Euro schrumpften sie",
+            "video_id": "ZdYk1e01d1k",
+            "thumbnail": "https://img.youtube.com/vi/ZdYk1e01d1k/hqdefault.jpg",
+            "published_at": "2026-12-15 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLbozSavDCOpQ",
@@ -4458,11 +4469,11 @@
         "video_id": "MbwikA0Jj3k",
         "thumbnail": "https://img.youtube.com/vi/MbwikA0Jj3k/hqdefault.jpg",
         "published_at": "2026-12-15 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #12",
@@ -10026,6 +10037,17 @@
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
             "video_type": "quiz_short_de",
             "embed": "off"
+          },
+          {
+            "title": "Wahrzeichen Quiz — Der Eiffelturm ist GESCHENKT, diese 40 Städte nicht 🏛️ | Short #13",
+            "video_id": "MbwikA0Jj3k",
+            "thumbnail": "https://img.youtube.com/vi/MbwikA0Jj3k/hqdefault.jpg",
+            "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           }
         ]
       },

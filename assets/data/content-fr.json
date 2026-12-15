@@ -9,11 +9,11 @@
         "video_id": "BL5CkCUVVJg",
         "thumbnail": "https://img.youtube.com/vi/BL5CkCUVVJg/hqdefault.jpg",
         "published_at": "2026-12-15 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "France contre l'Allemagne : l'écart de charge fiscale se réduit sur un axe à base zéro",
@@ -175,6 +175,17 @@
             "video_id": "xAyKOIGWuxA",
             "thumbnail": "https://img.youtube.com/vi/xAyKOIGWuxA/hqdefault.jpg",
             "published_at": "2026-12-14 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Les salaires italiens ont augmenté de 53 % depuis 2000 — en euros réels, ils ont reculé",
+            "video_id": "BL5CkCUVVJg",
+            "thumbnail": "https://img.youtube.com/vi/BL5CkCUVVJg/hqdefault.jpg",
+            "published_at": "2026-12-15 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcxoEFenvano",
@@ -5174,11 +5185,11 @@
         "video_id": "cwNIHBNXkcg",
         "thumbnail": "https://img.youtube.com/vi/cwNIHBNXkcg/hqdefault.jpg",
         "published_at": "2026-12-15 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #12",
@@ -10588,6 +10599,17 @@
             "playlist_id": "PLVE4mdl-HN5E",
             "video_type": "quiz_short_fr",
             "embed": "off"
+          },
+          {
+            "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #13",
+            "video_id": "cwNIHBNXkcg",
+            "thumbnail": "https://img.youtube.com/vi/cwNIHBNXkcg/hqdefault.jpg",
+            "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
           }
         ]
       },
