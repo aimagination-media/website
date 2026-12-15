@@ -9,11 +9,11 @@
         "video_id": "rF_iuFkKTuo",
         "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
         "published_at": "2026-12-15 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Francia contro Germania: il carico fiscale si riduce su un asse a base zero",
@@ -175,6 +175,17 @@
             "video_id": "idOfFD9RoAY",
             "thumbnail": "https://img.youtube.com/vi/idOfFD9RoAY/hqdefault.jpg",
             "published_at": "2026-12-14 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "I salari italiani sono cresciuti del 53% dal 2000 — in euro reali, si sono ridotti",
+            "video_id": "rF_iuFkKTuo",
+            "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
+            "published_at": "2026-12-15 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
@@ -5570,11 +5581,11 @@
         "video_id": "tg2OrUF4W0g",
         "thumbnail": "https://img.youtube.com/vi/tg2OrUF4W0g/hqdefault.jpg",
         "published_at": "2026-12-15 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #12",
@@ -10149,6 +10160,17 @@
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
             "video_type": "quiz_short_it",
             "embed": "off"
+          },
+          {
+            "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #13",
+            "video_id": "tg2OrUF4W0g",
+            "thumbnail": "https://img.youtube.com/vi/tg2OrUF4W0g/hqdefault.jpg",
+            "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           }
         ]
       },

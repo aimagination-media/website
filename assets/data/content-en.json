@@ -13,7 +13,7 @@
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "off"
       },
       {
         "title": "France vs. Germany Tax Burden Shrinks on a Zero-Based Axis",
@@ -5228,11 +5228,11 @@
         "video_id": "7BvuooevrIQ",
         "thumbnail": "https://img.youtube.com/vi/7BvuooevrIQ/hqdefault.jpg",
         "published_at": "2026-12-15 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #12",
@@ -10780,6 +10780,17 @@
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_4k_en",
+            "embed": "ok"
+          },
+          {
+            "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #13",
+            "video_id": "7BvuooevrIQ",
+            "thumbnail": "https://img.youtube.com/vi/7BvuooevrIQ/hqdefault.jpg",
+            "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
             "embed": "ok"
           }
         ]
