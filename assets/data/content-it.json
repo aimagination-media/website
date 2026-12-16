@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Debito nazionale USA, diviso per persona",
+        "video_id": "uBfEKIoZncA",
+        "thumbnail": "https://img.youtube.com/vi/uBfEKIoZncA/hqdefault.jpg",
+        "published_at": "2026-12-16 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLdNvvci3mHBY",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
         "title": "I salari italiani sono cresciuti del 53% dal 2000 — in euro reali, si sono ridotti",
         "video_id": "rF_iuFkKTuo",
         "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
@@ -4471,7 +4482,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
-        "state": "FAILED",
+        "state": "CONTENT_READY",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_4k_en"
