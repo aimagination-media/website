@@ -9,11 +9,11 @@
         "video_id": "vcm0QAzbcY8",
         "thumbnail": "https://img.youtube.com/vi/vcm0QAzbcY8/hqdefault.jpg",
         "published_at": "2026-12-16 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Les salaires italiens ont augmenté de 53 % depuis 2000 — en euros réels, ils ont reculé",
@@ -149,6 +149,23 @@
       }
     ],
     "playlists": {
+      "PLCKgp-kVhvCM": {
+        "id": "PLCKgp-kVhvCM",
+        "title": "Divisé par tous",
+        "videos": [
+          {
+            "title": "Dette nationale des États-Unis, divisée par personne",
+            "video_id": "vcm0QAzbcY8",
+            "thumbnail": "https://img.youtube.com/vi/vcm0QAzbcY8/hqdefault.jpg",
+            "published_at": "2026-12-16 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          }
+        ]
+      },
       "PLBICBlOhF-bQ": {
         "id": "PLBICBlOhF-bQ",
         "title": "De quoi vit X ?",
@@ -5186,11 +5203,11 @@
         "video_id": "knpk-rQpPA8",
         "thumbnail": "https://img.youtube.com/vi/knpk-rQpPA8/hqdefault.jpg",
         "published_at": "2026-12-16 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #01",
@@ -10639,6 +10656,17 @@
             "video_id": "gBvkl8ELCtc",
             "thumbnail": "https://img.youtube.com/vi/gBvkl8ELCtc/hqdefault.jpg",
             "published_at": "2026-12-15 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #02",
+            "video_id": "knpk-rQpPA8",
+            "thumbnail": "https://img.youtube.com/vi/knpk-rQpPA8/hqdefault.jpg",
+            "published_at": "2026-12-16 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

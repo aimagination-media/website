@@ -9,11 +9,11 @@
         "video_id": "xPF1arv2d8w",
         "thumbnail": "https://img.youtube.com/vi/xPF1arv2d8w/hqdefault.jpg",
         "published_at": "2026-12-16 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcXNl-_Nyl88",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italiens Löhne stiegen seit 2000 um 53 % — in realen Euro schrumpften sie",
@@ -149,6 +149,23 @@
       }
     ],
     "playlists": {
+      "PLcXNl-_Nyl88": {
+        "id": "PLcXNl-_Nyl88",
+        "title": "Pro Kopf geteilt",
+        "videos": [
+          {
+            "title": "US-Staatsverschuldung, geteilt pro Person",
+            "video_id": "xPF1arv2d8w",
+            "thumbnail": "https://img.youtube.com/vi/xPF1arv2d8w/hqdefault.jpg",
+            "published_at": "2026-12-16 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcXNl-_Nyl88",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          }
+        ]
+      },
       "PLLQrrcGc1BKY": {
         "id": "PLLQrrcGc1BKY",
         "title": "Wovon lebt X?",
@@ -4470,11 +4487,11 @@
         "video_id": "OQpB9BKSGNw",
         "thumbnail": "https://img.youtube.com/vi/OQpB9BKSGNw/hqdefault.jpg",
         "published_at": "2026-12-16 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #01",
@@ -10077,6 +10094,17 @@
             "video_id": "fgT7zsq7QEw",
             "thumbnail": "https://img.youtube.com/vi/fgT7zsq7QEw/hqdefault.jpg",
             "published_at": "2026-12-15 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #02",
+            "video_id": "OQpB9BKSGNw",
+            "thumbnail": "https://img.youtube.com/vi/OQpB9BKSGNw/hqdefault.jpg",
+            "published_at": "2026-12-16 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
