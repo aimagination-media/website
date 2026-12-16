@@ -1704,16 +1704,6 @@
         "video_type": "quiz_short_en"
       },
       {
-        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #14",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
-      },
-      {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #19",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2285,16 +2275,6 @@
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
-      },
-      {
-        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #15",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5084,6 +5064,26 @@
         "video_type": "quiz_4k_en"
       },
       {
+        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #15",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-22 17:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #14",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-22 14:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #13",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -5105,13 +5105,14 @@
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #11",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "9ucGacZbh1c",
+        "thumbnail": "https://img.youtube.com/vi/9ucGacZbh1c/hqdefault.jpg",
         "published_at": "2026-12-20 17:00:00",
-        "state": "READY_FOR_UPLOAD",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #10",
@@ -5122,6 +5123,17 @@
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
+        "embed": "gone"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️",
+        "video_id": "VTD60rZjzOI",
+        "thumbnail": "https://img.youtube.com/vi/VTD60rZjzOI/hqdefault.jpg",
+        "published_at": "2026-12-19T14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_4k_en",
         "embed": "gone"
       },
       {

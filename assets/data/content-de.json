@@ -1214,16 +1214,6 @@
         "video_type": "quiz_short_de"
       },
       {
-        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #15",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
         "title": "Allgemeinwissen Quiz — 100 Wahr oder Falsch, die HÄLFTE rät nur noch 🪙 | Short #21",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2075,16 +2065,6 @@
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Wahr oder Falsch, die HÄLFTE rät nur noch 🪙 | Short #30",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
-        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #14",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -4325,6 +4305,26 @@
         "video_type": "versus_short_de"
       },
       {
+        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #15",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-22 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
+      },
+      {
+        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #14",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-22 15:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
+      },
+      {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #13",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -4346,13 +4346,14 @@
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #11",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "f_V2yjSX_9c",
+        "thumbnail": "https://img.youtube.com/vi/f_V2yjSX_9c/hqdefault.jpg",
         "published_at": "2026-12-20 18:00:00",
-        "state": "READY_FOR_UPLOAD",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
+        "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+        "video_type": "quiz_short_de",
+        "embed": "gone"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #10",
@@ -4363,6 +4364,17 @@
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
+        "embed": "gone"
+      },
+      {
+        "title": "Allgemeinwissen Quiz — 100 Wahr oder Falsch, die HÄLFTE rät nur noch 🪙",
+        "video_id": "dHWud0REBUk",
+        "thumbnail": "https://img.youtube.com/vi/dHWud0REBUk/hqdefault.jpg",
+        "published_at": "2026-12-19T15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+        "video_type": "quiz_4k_de",
         "embed": "gone"
       },
       {
