@@ -27,11 +27,11 @@
         "video_id": "aozOPxSad5U",
         "thumbnail": "https://img.youtube.com/vi/aozOPxSad5U/hqdefault.jpg",
         "published_at": "2026-12-16 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Los salarios italianos crecieron un 53 % desde 2000 — en euros reales, se redujeron",
@@ -167,6 +167,23 @@
       }
     ],
     "playlists": {
+      "PLFGzkrWU0YwY": {
+        "id": "PLFGzkrWU0YwY",
+        "title": "Dividido entre todos",
+        "videos": [
+          {
+            "title": "Deuda nacional de Estados Unidos, dividida por persona",
+            "video_id": "aozOPxSad5U",
+            "thumbnail": "https://img.youtube.com/vi/aozOPxSad5U/hqdefault.jpg",
+            "published_at": "2026-12-16 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLFGzkrWU0YwY",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          }
+        ]
+      },
       "PLInuApFq9FRw": {
         "id": "PLInuApFq9FRw",
         "title": "De qué vive X",
@@ -4869,11 +4886,11 @@
         "video_id": "F_LTxscvbbM",
         "thumbnail": "https://img.youtube.com/vi/F_LTxscvbbM/hqdefault.jpg",
         "published_at": "2026-12-16 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #01",
@@ -10646,6 +10663,17 @@
             "video_id": "BycQaTEwBZY",
             "thumbnail": "https://img.youtube.com/vi/BycQaTEwBZY/hqdefault.jpg",
             "published_at": "2026-12-15 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #02",
+            "video_id": "F_LTxscvbbM",
+            "thumbnail": "https://img.youtube.com/vi/F_LTxscvbbM/hqdefault.jpg",
+            "published_at": "2026-12-16 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
