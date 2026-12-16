@@ -9,11 +9,11 @@
         "video_id": "h0pGjjsC7NI",
         "thumbnail": "https://img.youtube.com/vi/h0pGjjsC7NI/hqdefault.jpg",
         "published_at": "2026-12-16 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italian Wages Grew 53% Since 2000 — In Real Euros, They Shrank",
@@ -149,6 +149,23 @@
       }
     ],
     "playlists": {
+      "PLXiKd84OJdBk": {
+        "id": "PLXiKd84OJdBk",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "US National Debt, Divided Per Person",
+            "video_id": "h0pGjjsC7NI",
+            "thumbnail": "https://img.youtube.com/vi/h0pGjjsC7NI/hqdefault.jpg",
+            "published_at": "2026-12-16 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          }
+        ]
+      },
       "PLdIOUkCMNFU8": {
         "id": "PLdIOUkCMNFU8",
         "title": "How X Makes Money",
@@ -5229,11 +5246,11 @@
         "video_id": "zdRLV6uoncg",
         "thumbnail": "https://img.youtube.com/vi/zdRLV6uoncg/hqdefault.jpg",
         "published_at": "2026-12-16 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #01",
@@ -10821,6 +10838,17 @@
             "video_id": "b-_ANliGlkM",
             "thumbnail": "https://img.youtube.com/vi/b-_ANliGlkM/hqdefault.jpg",
             "published_at": "2026-12-15 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #02",
+            "video_id": "zdRLV6uoncg",
+            "thumbnail": "https://img.youtube.com/vi/zdRLV6uoncg/hqdefault.jpg",
+            "published_at": "2026-12-16 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

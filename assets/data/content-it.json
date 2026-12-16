@@ -9,11 +9,11 @@
         "video_id": "uBfEKIoZncA",
         "thumbnail": "https://img.youtube.com/vi/uBfEKIoZncA/hqdefault.jpg",
         "published_at": "2026-12-16 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "I salari italiani sono cresciuti del 53% dal 2000 — in euro reali, si sono ridotti",
@@ -149,6 +149,23 @@
       }
     ],
     "playlists": {
+      "PLdNvvci3mHBY": {
+        "id": "PLdNvvci3mHBY",
+        "title": "Diviso per tutti",
+        "videos": [
+          {
+            "title": "Debito nazionale USA, diviso per persona",
+            "video_id": "uBfEKIoZncA",
+            "thumbnail": "https://img.youtube.com/vi/uBfEKIoZncA/hqdefault.jpg",
+            "published_at": "2026-12-16 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          }
+        ]
+      },
       "PLNaIe78G7ab4": {
         "id": "PLNaIe78G7ab4",
         "title": "Di cosa vive X?",
@@ -5582,11 +5599,11 @@
         "video_id": "qU3pJw0IR5o",
         "thumbnail": "https://img.youtube.com/vi/qU3pJw0IR5o/hqdefault.jpg",
         "published_at": "2026-12-16 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #01",
@@ -10200,6 +10217,17 @@
             "video_id": "g0d-AOszSO4",
             "thumbnail": "https://img.youtube.com/vi/g0d-AOszSO4/hqdefault.jpg",
             "published_at": "2026-12-15 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #02",
+            "video_id": "qU3pJw0IR5o",
+            "thumbnail": "https://img.youtube.com/vi/qU3pJw0IR5o/hqdefault.jpg",
+            "published_at": "2026-12-16 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
