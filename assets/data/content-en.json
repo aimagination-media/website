@@ -20,11 +20,11 @@
         "video_id": "dGwMX-fbhGQ",
         "thumbnail": "https://img.youtube.com/vi/dGwMX-fbhGQ/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "US National Debt, Divided Per Person",
@@ -202,6 +202,23 @@
             "playlist_id": "PLdIOUkCMNFU8",
             "video_type": "numbers_4k_en",
             "embed": "off"
+          }
+        ]
+      },
+      "PLO76rw3rLeL4": {
+        "id": "PLO76rw3rLeL4",
+        "title": "The Redraw",
+        "videos": [
+          {
+            "title": "Germany's Average Pay Hides €661 a Month",
+            "video_id": "dGwMX-fbhGQ",
+            "thumbnail": "https://img.youtube.com/vi/dGwMX-fbhGQ/hqdefault.jpg",
+            "published_at": "2026-12-17 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
           }
         ]
       }
@@ -5246,11 +5263,11 @@
         "video_id": "Xr3mSE1NGC0",
         "thumbnail": "https://img.youtube.com/vi/Xr3mSE1NGC0/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #03",
@@ -10882,6 +10899,17 @@
             "video_id": "OKq133wXFFA",
             "thumbnail": "https://img.youtube.com/vi/OKq133wXFFA/hqdefault.jpg",
             "published_at": "2026-12-16 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #04",
+            "video_id": "Xr3mSE1NGC0",
+            "thumbnail": "https://img.youtube.com/vi/Xr3mSE1NGC0/hqdefault.jpg",
+            "published_at": "2026-12-17 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

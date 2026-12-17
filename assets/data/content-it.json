@@ -20,11 +20,11 @@
         "video_id": "OhT6R6T744A",
         "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Debito nazionale USA, diviso per persona",
@@ -236,6 +236,17 @@
             "video_id": "rF_iuFkKTuo",
             "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
             "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "La retribuzione media in Germania nasconde 661 € al mese",
+            "video_id": "OhT6R6T744A",
+            "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
+            "published_at": "2026-12-17 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
@@ -5599,11 +5610,11 @@
         "video_id": "P7isJw5w_AI",
         "thumbnail": "https://img.youtube.com/vi/P7isJw5w_AI/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #03",
@@ -10261,6 +10272,17 @@
             "video_id": "YsfEXS_mP0M",
             "thumbnail": "https://img.youtube.com/vi/YsfEXS_mP0M/hqdefault.jpg",
             "published_at": "2026-12-16 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #04",
+            "video_id": "P7isJw5w_AI",
+            "thumbnail": "https://img.youtube.com/vi/P7isJw5w_AI/hqdefault.jpg",
+            "published_at": "2026-12-17 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
