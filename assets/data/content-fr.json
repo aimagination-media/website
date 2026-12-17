@@ -5,6 +5,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "La richesse des ménages américains s'élève en moyenne à 1 million $ — le milieu en a bien moins",
+        "video_id": "KbaoFxyknxQ",
+        "thumbnail": "https://img.youtube.com/vi/KbaoFxyknxQ/hqdefault.jpg",
+        "published_at": "2026-12-18 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLcxoEFenvano",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
+        "title": "Le salaire moyen en Allemagne cache 661 € par mois",
+        "video_id": "d1T1JzcEwJI",
+        "thumbnail": "https://img.youtube.com/vi/d1T1JzcEwJI/hqdefault.jpg",
+        "published_at": "2026-12-17 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLcxoEFenvano",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
         "title": "Dette nationale des États-Unis, divisée par personne",
         "video_id": "vcm0QAzbcY8",
         "thumbnail": "https://img.youtube.com/vi/vcm0QAzbcY8/hqdefault.jpg",

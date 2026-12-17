@@ -5,6 +5,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "US Household Wealth Averages $1 Million — The Middle Has Far Less",
+        "video_id": "vRU8aSOGe3o",
+        "thumbnail": "https://img.youtube.com/vi/vRU8aSOGe3o/hqdefault.jpg",
+        "published_at": "2026-12-18 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
+        "title": "Germany's Average Pay Hides €661 a Month",
+        "video_id": "dGwMX-fbhGQ",
+        "thumbnail": "https://img.youtube.com/vi/dGwMX-fbhGQ/hqdefault.jpg",
+        "published_at": "2026-12-17 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
         "title": "US National Debt, Divided Per Person",
         "video_id": "h0pGjjsC7NI",
         "thumbnail": "https://img.youtube.com/vi/h0pGjjsC7NI/hqdefault.jpg",

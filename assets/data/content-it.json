@@ -5,6 +5,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "La ricchezza media delle famiglie USA è 1 milione di dollari — il centro ha molto meno",
+        "video_id": "4ffTIsKIQDY",
+        "thumbnail": "https://img.youtube.com/vi/4ffTIsKIQDY/hqdefault.jpg",
+        "published_at": "2026-12-18 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLc965ixc7fnI",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
+        "title": "La retribuzione media in Germania nasconde 661 € al mese",
+        "video_id": "OhT6R6T744A",
+        "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
+        "published_at": "2026-12-17 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLc965ixc7fnI",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
         "title": "Debito nazionale USA, diviso per persona",
         "video_id": "uBfEKIoZncA",
         "thumbnail": "https://img.youtube.com/vi/uBfEKIoZncA/hqdefault.jpg",

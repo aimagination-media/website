@@ -5,6 +5,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "US-Haushaltsvermögen im Schnitt 1 Million $ — Die Mitte hat weit weniger",
+        "video_id": "wYnM8UkCo2w",
+        "thumbnail": "https://img.youtube.com/vi/wYnM8UkCo2w/hqdefault.jpg",
+        "published_at": "2026-12-18 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLbozSavDCOpQ",
+        "video_type": "numbers_short_de",
+        "embed": "gone"
+      },
+      {
+        "title": "Deutschlands Durchschnittsverdienst verbirgt 661 € im Monat",
+        "video_id": "ucWKypp3YOc",
+        "thumbnail": "https://img.youtube.com/vi/ucWKypp3YOc/hqdefault.jpg",
+        "published_at": "2026-12-17 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLbozSavDCOpQ",
+        "video_type": "numbers_short_de",
+        "embed": "gone"
+      },
+      {
         "title": "US-Staatsverschuldung, geteilt pro Person",
         "video_id": "xPF1arv2d8w",
         "thumbnail": "https://img.youtube.com/vi/xPF1arv2d8w/hqdefault.jpg",

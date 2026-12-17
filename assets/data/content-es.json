@@ -23,6 +23,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "La riqueza de los hogares de EE. UU. promedia $1 millón — el hogar del medio tiene mucho menos",
+        "video_id": "cjxFkncCji0",
+        "thumbnail": "https://img.youtube.com/vi/cjxFkncCji0/hqdefault.jpg",
+        "published_at": "2026-12-18 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLXxoecGWR2RE",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
+        "title": "El salario promedio de Alemania oculta €661 al mes",
+        "video_id": "kMKJh_EUB_U",
+        "thumbnail": "https://img.youtube.com/vi/kMKJh_EUB_U/hqdefault.jpg",
+        "published_at": "2026-12-17 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLXxoecGWR2RE",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "Deuda nacional de Estados Unidos, dividida por persona",
         "video_id": "aozOPxSad5U",
         "thumbnail": "https://img.youtube.com/vi/aozOPxSad5U/hqdefault.jpg",
