@@ -20,11 +20,11 @@
         "video_id": "ucWKypp3YOc",
         "thumbnail": "https://img.youtube.com/vi/ucWKypp3YOc/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLbozSavDCOpQ",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "US-Staatsverschuldung, geteilt pro Person",
@@ -236,6 +236,17 @@
             "video_id": "ZdYk1e01d1k",
             "thumbnail": "https://img.youtube.com/vi/ZdYk1e01d1k/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLbozSavDCOpQ",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Deutschlands Durchschnittsverdienst verbirgt 661 € im Monat",
+            "video_id": "ucWKypp3YOc",
+            "thumbnail": "https://img.youtube.com/vi/ucWKypp3YOc/hqdefault.jpg",
+            "published_at": "2026-12-17 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLbozSavDCOpQ",
@@ -4487,11 +4498,11 @@
         "video_id": "j8oILduLcyo",
         "thumbnail": "https://img.youtube.com/vi/j8oILduLcyo/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #03",
@@ -10138,6 +10149,17 @@
             "video_id": "coMafHk78tw",
             "thumbnail": "https://img.youtube.com/vi/coMafHk78tw/hqdefault.jpg",
             "published_at": "2026-12-16 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #04",
+            "video_id": "j8oILduLcyo",
+            "thumbnail": "https://img.youtube.com/vi/j8oILduLcyo/hqdefault.jpg",
+            "published_at": "2026-12-17 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

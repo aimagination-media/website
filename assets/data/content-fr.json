@@ -20,11 +20,11 @@
         "video_id": "d1T1JzcEwJI",
         "thumbnail": "https://img.youtube.com/vi/d1T1JzcEwJI/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Dette nationale des États-Unis, divisée par personne",
@@ -236,6 +236,17 @@
             "video_id": "BL5CkCUVVJg",
             "thumbnail": "https://img.youtube.com/vi/BL5CkCUVVJg/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Le salaire moyen en Allemagne cache 661 € par mois",
+            "video_id": "d1T1JzcEwJI",
+            "thumbnail": "https://img.youtube.com/vi/d1T1JzcEwJI/hqdefault.jpg",
+            "published_at": "2026-12-17 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcxoEFenvano",
@@ -5203,11 +5214,11 @@
         "video_id": "T4EFO4wteQM",
         "thumbnail": "https://img.youtube.com/vi/T4EFO4wteQM/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #03",
@@ -10700,6 +10711,17 @@
             "video_id": "jwjecMaSepw",
             "thumbnail": "https://img.youtube.com/vi/jwjecMaSepw/hqdefault.jpg",
             "published_at": "2026-12-16 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #04",
+            "video_id": "T4EFO4wteQM",
+            "thumbnail": "https://img.youtube.com/vi/T4EFO4wteQM/hqdefault.jpg",
+            "published_at": "2026-12-17 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
