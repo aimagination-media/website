@@ -5132,43 +5132,47 @@
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #15",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "leGL1VXV9EI",
+        "thumbnail": "https://img.youtube.com/vi/leGL1VXV9EI/hqdefault.jpg",
         "published_at": "2026-12-22 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #14",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "o4rC4cJOLZk",
+        "thumbnail": "https://img.youtube.com/vi/o4rC4cJOLZk/hqdefault.jpg",
         "published_at": "2026-12-22 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #13",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "6iGiANO-1Ro",
+        "thumbnail": "https://img.youtube.com/vi/6iGiANO-1Ro/hqdefault.jpg",
         "published_at": "2026-12-21 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #12",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "Y7vf3N0nTLM",
+        "thumbnail": "https://img.youtube.com/vi/Y7vf3N0nTLM/hqdefault.jpg",
         "published_at": "2026-12-21 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #11",
@@ -5252,11 +5256,11 @@
         "video_id": "yRUDXlgrDik",
         "thumbnail": "https://img.youtube.com/vi/yRUDXlgrDik/hqdefault.jpg",
         "published_at": "2026-12-17 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #04",
@@ -10910,6 +10914,17 @@
             "video_id": "Xr3mSE1NGC0",
             "thumbnail": "https://img.youtube.com/vi/Xr3mSE1NGC0/hqdefault.jpg",
             "published_at": "2026-12-17 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #05",
+            "video_id": "yRUDXlgrDik",
+            "thumbnail": "https://img.youtube.com/vi/yRUDXlgrDik/hqdefault.jpg",
+            "published_at": "2026-12-17 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

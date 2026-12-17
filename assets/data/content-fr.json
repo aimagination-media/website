@@ -5083,43 +5083,47 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #15",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "h8WjWqICPX8",
+        "thumbnail": "https://img.youtube.com/vi/h8WjWqICPX8/hqdefault.jpg",
         "published_at": "2026-12-22 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #14",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "61FJN8SqA5Y",
+        "thumbnail": "https://img.youtube.com/vi/61FJN8SqA5Y/hqdefault.jpg",
         "published_at": "2026-12-22 15:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #13",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "B-YsqwM8sI4",
+        "thumbnail": "https://img.youtube.com/vi/B-YsqwM8sI4/hqdefault.jpg",
         "published_at": "2026-12-21 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #12",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "kLLyEM-RcsE",
+        "thumbnail": "https://img.youtube.com/vi/kLLyEM-RcsE/hqdefault.jpg",
         "published_at": "2026-12-21 15:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #11",
@@ -5203,11 +5207,11 @@
         "video_id": "KF5qQ692nuY",
         "thumbnail": "https://img.youtube.com/vi/KF5qQ692nuY/hqdefault.jpg",
         "published_at": "2026-12-17 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #04",
@@ -10722,6 +10726,17 @@
             "video_id": "T4EFO4wteQM",
             "thumbnail": "https://img.youtube.com/vi/T4EFO4wteQM/hqdefault.jpg",
             "published_at": "2026-12-17 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #05",
+            "video_id": "KF5qQ692nuY",
+            "thumbnail": "https://img.youtube.com/vi/KF5qQ692nuY/hqdefault.jpg",
+            "published_at": "2026-12-17 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
