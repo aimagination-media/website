@@ -4890,11 +4890,11 @@
         "video_id": "LQI0ccdcnHo",
         "thumbnail": "https://img.youtube.com/vi/LQI0ccdcnHo/hqdefault.jpg",
         "published_at": "2026-12-17 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #04",
@@ -10733,6 +10733,17 @@
             "video_id": "J3wFYFoukb8",
             "thumbnail": "https://img.youtube.com/vi/J3wFYFoukb8/hqdefault.jpg",
             "published_at": "2026-12-17 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #05",
+            "video_id": "LQI0ccdcnHo",
+            "thumbnail": "https://img.youtube.com/vi/LQI0ccdcnHo/hqdefault.jpg",
+            "published_at": "2026-12-17 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
