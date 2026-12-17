@@ -1754,16 +1754,6 @@
         "video_type": "quiz_short_it"
       },
       {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #17",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
         "title": "Quiz Vita Quotidiana — 40 Domande: RIESCI a Spiegare il Pane Imburrato? 🍞 | Short #13",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2015,16 +2005,6 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #16",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5440,6 +5420,26 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "BAD_VIDEO_DROP",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #17",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-23 17:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #16",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-23 14:00:00",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
