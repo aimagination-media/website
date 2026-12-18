@@ -113,6 +113,19 @@
       flex-wrap: wrap;
       gap: 10px;
     }
+  
+    .lang-select {
+      background: #000000;
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      padding: 6px 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .lang-select:focus { outline: 1px solid var(--amber); }
+
   </style>
 </head>
 <body>
@@ -120,131 +133,482 @@
     <header class="topbar">
       <div>
         <div class="eyebrow">SAT-04 // LEGAL &amp; DATA SAFETY MANIFEST</div>
-        <h1>Orbit 400 — Privacy Policy</h1>
+        <h1 id="page-h1">Orbit 400 — Privacy Policy</h1>
       </div>
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
-        <button id="btn-es" onclick="setLang('es')">ES</button>
-      </div>
+      <select id="lang-select" class="lang-select" aria-label="Language" onchange="setLang(this.value)">
+          <option value="en">EN · English</option>
+          <option value="es">ES · Español</option>
+          <option value="pt-BR">PT-BR · Português (BR)</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="fr">FR · Français</option>
+          <option value="it">IT · Italiano</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="ko">KO · 한국어</option>
+          <option value="zh-CN">ZH-CN · 简体中文</option>
+          <option value="pl">PL · Polski</option>
+      </select>
     </header>
-
-    <!-- ENGLISH -->
     <section id="content-en">
-      <p class="meta">Effective Date: 2026-11-25 · Package: com.aimagination.orbit400 · Platforms: Android &amp; Wear OS</p>
-
-      <div class="card amber">
-        <h2>TL;DR — Zero Data Collected</h2>
-        <p><strong>Orbit 400</strong> is designed to be <strong>100% offline-first</strong>. We do not operate user accounts, tracking servers, advertising networks, or third-party analytics SDKs. Your steps, game progress, and story choices stay exclusively on your own devices.</p>
-      </div>
-
-      <div class="card">
-        <h2>1. Data We Collect &amp; Share</h2>
-        <ul>
-          <li><strong>Personal Data Collected:</strong> None.</li>
-          <li><strong>Data Shared with Third Parties:</strong> None.</li>
-          <li><strong>Advertising &amp; Analytics SDKs:</strong> None.</li>
-          <li><strong>Location / GPS / Heart Rate:</strong> Not requested and never accessed.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>2. Permissions Used (Strictly On-Device)</h2>
-        <ul>
-          <li><strong>Physical Activity (<code>ACTIVITY_RECOGNITION</code>):</strong> Used solely on-device to read your hardware step counter so your footsteps generate in-game Kinetic Hydrogen (kH). Raw step data never leaves your phone or watch.</li>
-          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Optional):</strong> Used locally to alert you of incoming story transmissions or timed in-game events.</li>
-          <li><strong>Wearable Data Layer (Watch ↔ Phone Sync):</strong> If you install the app on both a paired Android phone and Wear OS smartwatch, your local game save state syncs directly between your paired devices via Google Play Services Wearable Data Layer.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>3. Local Storage &amp; Shareable Telemetry Cards</h2>
-        <p>All game progress is stored locally in your device's private app storage. If you choose to export a Shareable Telemetry Card, the image is rendered 100% locally on your device and handed to Android's native Share Sheet only when you tap export.</p>
-      </div>
-
-      <div class="card">
-        <h2>4. Optional In-App Purchases (Google Play Billing)</h2>
-        <p>Act 1 is completely free. If you choose to purchase the optional one-time <em>Season 1 Full Unlock</em> or <em>Supporter Edition</em>, payment processing and purchase verification are handled directly by <strong>Google Play Billing</strong> in accordance with Google's Privacy Policy. We never see or store your payment card or billing details.</p>
-      </div>
-
-      <div class="card">
-        <h2>5. Children's Privacy</h2>
-        <p>Orbit 400 is intended for audiences aged 13 and older and does not knowingly collect personal information from anyone, including children.</p>
-      </div>
-
-      <div class="card">
-        <h2>6. Contact &amp; Updates</h2>
-        <p>If this policy ever changes (for example, if an optional cloud feature is introduced in a future season), we will update this page before releasing the change. Questions or support requests:</p>
-        <p><strong>Support Email:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
-      </div>
+<p class="meta">Effective Date: 2026-11-25 · Package: com.aimagination.orbit400 · Platforms: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>TL;DR — Zero Data Collected</h2>
+  <p><strong>Orbit 400</strong> is designed to be <strong>100% offline-first</strong>. We do not operate user accounts, tracking servers, advertising networks, or third-party analytics SDKs. The game stores your steps, progress, and story choices on your devices. You choose whether to share an export.</p>
+</div>
+<div class="card">
+  <h2>1. Data We Collect &amp; Share</h2>
+  <ul>
+    <li><strong>Personal Data Collected:</strong> None.</li>
+    <li><strong>Optional Sharing:</strong> See section 3 for exports you can share.</li>
+    <li><strong>Advertising &amp; Analytics SDKs:</strong> None.</li>
+    <li><strong>Location / GPS / Heart Rate:</strong> Not requested and never accessed.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Permissions Used (Strictly On-Device)</h2>
+  <ul>
+    <li><strong>Physical Activity (<code>ACTIVITY_RECOGNITION</code>):</strong> Used solely on-device to read your hardware step counter so your footsteps can generate in-game Kinetic Hydrogen (kH).</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Optional):</strong> Used locally to alert you of incoming story transmissions or timed in-game events.</li>
+    <li><strong>Wearable Data Layer (Watch ↔ Phone Sync):</strong> If you install the app on both a paired Android phone and Wear OS smartwatch, your local game save state syncs directly between your paired devices via Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Local Storage &amp; Optional Exports</h2>
+  <p>All game progress is stored locally in your device's private app storage. If you choose to export a Shareable Telemetry Card, the image is rendered 100% locally on your device and handed to Android's native Share Sheet only when you tap export.</p>
+  <p>The optional Rig Flight Recorder stores diagnostic events, including step counts, timestamps, and sync events, on your devices. If you select <strong>EXPORT RIG LOG</strong> on the phone, the app prepares a ZIP that can include logs from your paired watch. You choose the recipient or destination in Android's share sheet.</p>
+</div>
+<div class="card">
+  <h2>4. Optional In-App Purchases (Google Play Billing)</h2>
+  <p>Act 1 is completely free. If you choose to purchase the optional one-time <em>Season 1 Full Unlock</em> or <em>Supporter Edition</em>, payment processing and purchase verification are handled directly by <strong>Google Play Billing</strong> in accordance with Google's Privacy Policy. We never see or store your payment card or billing details.</p>
+</div>
+<div class="card">
+  <h2>5. Children's Privacy</h2>
+  <p>Orbit 400 is intended for audiences aged 13 and older and does not knowingly collect personal information from anyone, including children.</p>
+</div>
+<div class="card">
+  <h2>6. Contact &amp; Updates</h2>
+  <p>If this policy ever changes, we will update this page before releasing the change. Questions or support requests:</p>
+  <p><strong>Support Email:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
     </section>
-
-    <!-- ESPAÑOL -->
     <section id="content-es" class="hidden">
-      <p class="meta">Fecha de entrada en vigor: 25/11/2026 · Paquete: com.aimagination.orbit400 · Plataformas: Android y Wear OS</p>
-
-      <div class="card amber">
-        <h2>Resumen — Cero Datos Recopilados</h2>
-        <p><strong>Orbit 400</strong> está diseñado para funcionar <strong>100% offline</strong>. No tenemos cuentas de usuario, servidores de seguimiento, redes de anuncios ni SDKs de analítica de terceros. Tus pasos, tu progreso y tus decisiones permanecen exclusivamente en tus propios dispositivos.</p>
-      </div>
-
-      <div class="card">
-        <h2>1. Datos que Recopilamos y Compartimos</h2>
-        <ul>
-          <li><strong>Datos personales recopilados:</strong> Ninguno.</li>
-          <li><strong>Datos compartidos con terceros:</strong> Ninguno.</li>
-          <li><strong>Anuncios y analíticas de terceros:</strong> Ninguno.</li>
-          <li><strong>Ubicación / GPS / Ritmo cardíaco:</strong> No se solicitan ni se accede a ellos.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>2. Permisos Utilizados (Solo en tu Dispositivo)</h2>
-        <ul>
-          <li><strong>Actividad física (<code>ACTIVITY_RECOGNITION</code>):</strong> Se usa únicamente en local para leer el podómetro del dispositivo y convertir tus pasos en Hidrógeno Cinético (kH) dentro del juego. Los datos de pasos nunca salen de tu teléfono o reloj.</li>
-          <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>, Opcional):</strong> Se usan localmente para avisarte de transmisiones entrantes o eventos del juego.</li>
-          <li><strong>Sincronización Wear OS ↔ Teléfono:</strong> Si instalas el juego en tu teléfono Android y en tu reloj Wear OS vinculado, la partida guardada se sincroniza directamente entre ambos dispositivos mediante Google Play Services Wearable Data Layer.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>3. Almacenamiento Local y Tarjetas de Telemetría</h2>
-        <p>Todo tu progreso se guarda localmente en el almacenamiento privado de la app. Cuando eliges exportar una Tarjeta de Telemetría, la imagen se genera 100% en tu dispositivo y solo se comparte a través del menú nativo de Android si tú pulsas compartir.</p>
-      </div>
-
-      <div class="card">
-        <h2>4. Compras Opcionales (Google Play Billing)</h2>
-        <p>El Acto 1 es totalmente gratuito. Si decides comprar el desbloqueo único de la <em>Temporada 1</em> o la <em>Edición Supporter</em>, el pago y la verificación de licencia son gestionados directamente por <strong>Google Play Billing</strong> según la Política de Privacidad de Google. Nunca accedemos ni almacenamos tus datos bancarios.</p>
-      </div>
-
-      <div class="card">
-        <h2>5. Privacidad de Menores</h2>
-        <p>Orbit 400 está dirigido a mayores de 13 años y no recopila información personal de ningún usuario.</p>
-      </div>
-
-      <div class="card">
-        <h2>6. Contacto y Actualizaciones</h2>
-        <p>Si esta política cambiara en el futuro, actualizaremos esta página antes de publicar cualquier cambio. Consultas o soporte:</p>
-        <p><strong>Correo de soporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
-      </div>
+<p class="meta">Fecha de entrada en vigor: 2026-11-25 · Paquete: com.aimagination.orbit400 · Plataformas: Android y Wear OS</p>
+<div class="card amber">
+  <h2>Resumen — Cero datos recopilados</h2>
+  <p><strong>Orbit 400</strong> está diseñado para funcionar <strong>100 % sin conexión</strong>. No operamos cuentas de usuario, servidores de seguimiento, redes publicitarias ni SDK de analítica de terceros. El juego guarda tus pasos, progreso y decisiones de la historia en tus propios dispositivos. Tú decides si quieres compartir una exportación.</p>
+</div>
+<div class="card">
+  <h2>1. Datos que recopilamos y compartimos</h2>
+  <ul>
+    <li><strong>Datos personales recopilados:</strong> ninguno.</li>
+    <li><strong>Compartición opcional:</strong> consulta la sección 3 sobre las exportaciones que puedes compartir.</li>
+    <li><strong>SDK de publicidad y analítica:</strong> ninguno.</li>
+    <li><strong>Ubicación / GPS / Frecuencia cardíaca:</strong> no se solicitan ni se accede a ellos en ningún momento.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Permisos utilizados (estrictamente en el dispositivo)</h2>
+  <ul>
+    <li><strong>Actividad física (<code>ACTIVITY_RECOGNITION</code>):</strong> se utiliza únicamente en el dispositivo para leer el contador de pasos de hardware y convertir tus pasos en Hidrógeno Cinético (kH) dentro del juego.</li>
+    <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>, opcional):</strong> se utiliza de forma local para avisarte de transmisiones entrantes de la historia o eventos cronometrados del juego.</li>
+    <li><strong>Wearable Data Layer (sincronización Reloj ↔ Teléfono):</strong> si instalas la app tanto en un teléfono Android como en un reloj Wear OS vinculados, tu partida local se sincroniza directamente entre ambos dispositivos mediante Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Almacenamiento local y exportaciones opcionales</h2>
+  <p>Todo el progreso del juego se almacena de forma local en el almacenamiento privado de la app en tu dispositivo. Si decides exportar una Tarjeta de Telemetría, la imagen se genera al 100 % en tu dispositivo y se entrega al menú nativo de compartir de Android solo cuando pulsas exportar.</p>
+  <p>El registrador de vuelo opcional del equipo guarda eventos de diagnóstico —incluidos conteos de pasos, marcas de tiempo y eventos de sincronización— en tus dispositivos. Si seleccionas <strong>EXPORT RIG LOG</strong> en el teléfono, la app prepara un archivo ZIP que puede incluir registros de tu reloj vinculado. Tú eliges el destinatario o destino en el menú de compartir de Android.</p>
+</div>
+<div class="card">
+  <h2>4. Compras opcionales en la app (Google Play Billing)</h2>
+  <p>El Acto 1 es completamente gratis. Si decides adquirir el desbloqueo único opcional <em>Temporada 1 completa</em> o la <em>Edición Supporter</em>, el procesamiento del pago y la verificación de compra son gestionados directamente por <strong>Google Play Billing</strong> conforme a la Política de privacidad de Google. Nunca vemos ni almacenamos tu tarjeta de pago ni tus datos de facturación.</p>
+</div>
+<div class="card">
+  <h2>5. Privacidad de menores</h2>
+  <p>Orbit 400 está dirigido a un público mayor de 13 años y no recopila deliberadamente información personal de nadie, incluidos menores.</p>
+</div>
+<div class="card">
+  <h2>6. Contacto y actualizaciones</h2>
+  <p>Si esta política cambia alguna vez, actualizaremos esta página antes de publicar el cambio. Para dudas o solicitudes de soporte:</p>
+  <p><strong>Correo de soporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
     </section>
-
+    <section id="content-pt-BR" class="hidden">
+<p class="meta">Vigência: 25/11/2026 · Pacote: com.aimagination.orbit400 · Plataformas: Android e Wear OS</p>
+<div class="card amber">
+  <h2>Resumo — Zero Dados Coletados</h2>
+  <p>O <strong>Orbit 400</strong> foi projetado para ser <strong>100% offline</strong>. Não operamos contas de usuário, servidores de rastreamento, redes de anúncios ou SDKs de análise de terceiros. O jogo salva seus passos, progresso e escolhas da história apenas nos seus dispositivos. Só você decide se quer compartilhar alguma exportação.</p>
+</div>
+<div class="card">
+  <h2>1. Dados que Coletamos e Compartilhamos</h2>
+  <ul>
+    <li><strong>Dados Pessoais Coletados:</strong> Nenhum.</li>
+    <li><strong>Compartilhamento Opcional:</strong> Veja a seção 3 sobre exportações que você pode compartilhar.</li>
+    <li><strong>SDKs de Anúncios e Análise:</strong> Nenhum.</li>
+    <li><strong>Localização / GPS / Batimentos Cardíacos:</strong> Não solicitados e nunca acessados.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Permissões Utilizadas (Apenas no Dispositivo)</h2>
+  <ul>
+    <li><strong>Atividade Física (<code>ACTIVITY_RECOGNITION</code>):</strong> Usada exclusivamente no dispositivo para ler o contador de passos de hardware e converter seus passos em Hidrogênio Cinético (kH) no jogo.</li>
+    <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>, Opcional):</strong> Usada localmente para avisar sobre novas transmissões da história ou eventos cronometrados no jogo.</li>
+    <li><strong>Wearable Data Layer (Sincronia Relógio ↔ Celular):</strong> Se você instalar o app em um celular Android e em um relógio Wear OS pareados, seu progresso local é sincronizado diretamente entre eles via Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Armazenamento Local e Exportações Opcionais</h2>
+  <p>Todo o progresso do jogo fica salvo localmente no armazenamento privado do app no seu dispositivo. Se você optar por exportar um Cartão de Telemetria Compartilhável, a imagem é gerada 100% localmente e enviada ao menu nativo de compartilhamento do Android apenas quando você tocar em exportar.</p>
+  <p>O Gravador de Voo do Aparelho (opcional) armazena eventos de diagnóstico, incluindo contagem de passos, carimbos de data/hora e eventos de sincronização, nos seus dispositivos. Ao selecionar <strong>EXPORTAR LOG DO APARELHO</strong> no celular, o app prepara um arquivo ZIP que pode incluir logs do relógio pareado. Você escolhe o destinatário no menu de compartilhamento do Android.</p>
+</div>
+<div class="card">
+  <h2>4. Compras Opcionais no App (Google Play Billing)</h2>
+  <p>O Ato 1 é totalmente gratuito. Se você escolher adquirir a compra única opcional de <em>Desbloqueio Completo da Temporada 1</em> ou a <em>Edição Apoiador</em>, o processamento e a verificação do pagamento são feitos diretamente pelo <strong>Google Play Billing</strong>, conforme a Política de Privacidade do Google. Nunca vemos nem armazenamos seus dados de cartão ou cobrança.</p>
+</div>
+<div class="card">
+  <h2>5. Privacidade de Crianças e Adolescentes</h2>
+  <p>O Orbit 400 é destinado a pessoas com 13 anos ou mais e não coleta intencionalmente informações pessoais de ninguém, incluindo crianças.</p>
+</div>
+<div class="card">
+  <h2>6. Contato e Atualizações</h2>
+  <p>Se esta política mudar no futuro, atualizaremos esta página antes de publicar a alteração. Dúvidas ou pedidos de suporte:</p>
+  <p><strong>E-mail de Suporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-de" class="hidden">
+<p class="meta">Stand: 25.11.2026 · Paket: com.aimagination.orbit400 · Plattformen: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>Kurzfassung — Keine Datenerfassung</h2>
+  <p><strong>Orbit 400</strong> ist zu <strong>100 % offline-first</strong> konzipiert. Wir betreiben keine Benutzerkonten, keine Tracking-Server, keine Werbenetzwerke und keine Analyse-SDKs von Drittanbietern. Das Spiel speichert Ihre Schritte, Ihren Fortschritt und Ihre Story-Entscheidungen lokal auf Ihren Geräten. Sie entscheiden selbst, ob Sie einen Export teilen.</p>
+</div>
+<div class="card">
+  <h2>1. Daten, die wir erfassen &amp; teilen</h2>
+  <ul>
+    <li><strong>Erfasste personenbezogene Daten:</strong> Keine.</li>
+    <li><strong>Optionales Teilen:</strong> Siehe Abschnitt 3 für Exporte, die Sie teilen können.</li>
+    <li><strong>Werbe- &amp; Analyse-SDKs:</strong> Keine.</li>
+    <li><strong>Standort / GPS / Herzfrequenz:</strong> Werden nicht angefordert und niemals abgerufen.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Verwendete Berechtigungen (strikt lokal)</h2>
+  <ul>
+    <li><strong>Körperliche Aktivität (<code>ACTIVITY_RECOGNITION</code>):</strong> Wird ausschließlich lokal genutzt, um Ihren Hardware-Schrittzähler auszulesen, damit Ihre Schritte im Spiel Kinetischen Wasserstoff (kH) erzeugen.</li>
+    <li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>, optional):</strong> Werden lokal genutzt, um Sie über eingehende Story-Funksprüche oder zeitgesteuerte Ereignisse zu informieren.</li>
+    <li><strong>Wearable Data Layer (Uhr ↔ Handy-Sync):</strong> Wenn Sie die App auf einem gekoppelten Android-Handy und einer Wear OS-Smartwatch installieren, wird Ihr lokaler Spielstand direkt über den Google Play Services Wearable Data Layer zwischen Ihren Geräten synchronisiert.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Lokale Speicherung &amp; optionale Exporte</h2>
+  <p>Der gesamte Spielfortschritt wird lokal im privaten App-Speicher Ihres Geräts abgelegt. Wenn Sie eine teilbare Telemetrie-Karte exportieren, wird das Bild zu 100 % lokal auf Ihrem Gerät erstellt und erst beim Tippen auf Export an das native Android-Teilen-Menü übergeben.</p>
+  <p>Der optionale Flugschreiber speichert Diagnose-Ereignisse wie Schrittzahlen, Zeitstempel und Sync-Ereignisse auf Ihren Geräten. Wenn Sie auf dem Handy <strong>GERÄTE-LOG EXPORTIEREN</strong> wählen, erstellt die App eine ZIP-Datei, die auch Protokolle Ihrer gekoppelten Uhr enthalten kann. Sie wählen Empfänger oder Ziel selbst im Teilen-Menü.</p>
+</div>
+<div class="card">
+  <h2>4. Optionale In-App-Käufe (Google Play Billing)</h2>
+  <p>Akt 1 ist vollständig kostenlos. Wenn Sie den optionalen Einmalkauf <em>Staffel 1 Vollversion</em> oder <em>Supporter-Edition</em> wählen, erfolgen Zahlungsabwicklung und Kaufprüfung direkt über <strong>Google Play Billing</strong> gemäß der Datenschutzerklärung von Google. Wir sehen oder speichern niemals Ihre Zahlungs- oder Abrechnungsdaten.</p>
+</div>
+<div class="card">
+  <h2>5. Datenschutz von Kindern</h2>
+  <p>Orbit 400 richtet sich an Personen ab 13 Jahren und erfasst wissentlich keine personenbezogenen Daten von Kindern oder anderen Personen.</p>
+</div>
+<div class="card">
+  <h2>6. Kontakt &amp; Änderungen</h2>
+  <p>Sollte sich diese Erklärung jemals ändern, aktualisieren wir diese Seite vor der Veröffentlichung der Änderung. Fragen oder Support-Anfragen:</p>
+  <p><strong>Support-E-Mail:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-fr" class="hidden">
+<p class="meta">Date d'effet : 25/11/2026 · Package : com.aimagination.orbit400 · Plateformes : Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>En bref — Aucune donnée collectée</h2>
+  <p><strong>Orbit 400</strong> est conçu pour fonctionner <strong>100 % hors ligne</strong>. Nous n'exploitons aucun compte utilisateur, serveur de suivi, réseau publicitaire ou SDK d'analyse tiers. Le jeu stocke vos pas, votre progression et vos choix narratifs sur vos appareils. Vous seul décidez de partager ou non un export.</p>
+</div>
+<div class="card">
+  <h2>1. Données collectées et partagées</h2>
+  <ul>
+    <li><strong>Données personnelles collectées :</strong> Aucune.</li>
+    <li><strong>Partage optionnel :</strong> Voir la section 3 pour les exports que vous pouvez partager.</li>
+    <li><strong>SDK publicitaires et analytiques :</strong> Aucun.</li>
+    <li><strong>Localisation / GPS / Fréquence cardiaque :</strong> Jamais demandés ni consultés.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Autorisations utilisées (strictement locales)</h2>
+  <ul>
+    <li><strong>Activité physique (<code>ACTIVITY_RECOGNITION</code>) :</strong> Utilisée uniquement sur l'appareil pour lire votre compteur de pas matériel afin que vos pas génèrent de l'Hydrogène Cinétique (kH) en jeu.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optionnel) :</strong> Utilisées localement pour vous avertir des transmissions entrantes ou d'événements chronométrés.</li>
+    <li><strong>Wearable Data Layer (Synchro Montre ↔ Téléphone) :</strong> Si vous installez l'application sur un téléphone Android et une montre Wear OS associés, votre sauvegarde locale se synchronise directement entre eux via Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Stockage local et exports optionnels</h2>
+  <p>Toute votre progression est enregistrée localement dans le stockage privé de l'application. Si vous exportez une carte de télémétrie, l'image est générée à 100 % sur votre appareil et transmise au menu de partage natif d'Android uniquement lorsque vous appuyez sur exporter.</p>
+  <p>L'enregistreur de vol optionnel conserve des événements de diagnostic (nombre de pas, horodatages, synchronisations) sur vos appareils. Si vous choisissez <strong>EXPORTER JOURNAL</strong> sur téléphone, l'application prépare une archive ZIP pouvant inclure les journaux de votre montre associée. Vous choisissez le destinataire via le menu de partage Android.</p>
+</div>
+<div class="card">
+  <h2>4. Achats intégrés optionnels (Google Play Billing)</h2>
+  <p>L'Acte 1 est entièrement gratuit. Si vous achetez l'extension unique optionnelle <em>Saison 1 complète</em> ou l'<em>Édition Supporter</em>, le paiement et la vérification sont traités directement par <strong>Google Play Billing</strong> conformément à la politique de confidentialité de Google. Nous ne voyons ni ne stockons jamais votre carte bancaire ou vos informations de facturation.</p>
+</div>
+<div class="card">
+  <h2>5. Vie privée des enfants</h2>
+  <p>Orbit 400 s'adresse à un public de 13 ans et plus et ne collecte sciemment aucune donnée personnelle, y compris auprès des enfants.</p>
+</div>
+<div class="card">
+  <h2>6. Contact et mises à jour</h2>
+  <p>Si cette politique évolue, nous mettrons cette page à jour avant la publication du changement. Questions ou demandes d'assistance :</p>
+  <p><strong>E-mail d'assistance :</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-it" class="hidden">
+<p class="meta">Data di efficacia: 2026-11-25 · Pacchetto: com.aimagination.orbit400 · Piattaforme: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>In breve — Zero dati raccolti</h2>
+  <p><strong>Orbit 400</strong> è progettato per funzionare <strong>100% offline</strong>. Non gestiamo account utente, server di tracciamento, reti pubblicitarie né SDK di analisi di terze parti. Il gioco salva passi, progressi e scelte narrative solo sui tuoi dispositivi. Decidi tu se condividere un'esportazione.</p>
+</div>
+<div class="card">
+  <h2>1. Dati raccolti e condivisi</h2>
+  <ul>
+    <li><strong>Dati personali raccolti:</strong> nessuno.</li>
+    <li><strong>Condivisione facoltativa:</strong> vedi sezione 3 per le esportazioni condivisibili.</li>
+    <li><strong>SDK pubblicitari e di analisi:</strong> nessuno.</li>
+    <li><strong>Posizione / GPS / Battito cardiaco:</strong> mai richiesti né letti.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Permessi utilizzati (solo sul dispositivo)</h2>
+  <ul>
+    <li><strong>Attività fisica (<code>ACTIVITY_RECOGNITION</code>):</strong> usata solo sul dispositivo per leggere il contapassi hardware e trasformare i tuoi passi in Idrogeno Cinetico (kH) di gioco.</li>
+    <li><strong>Notifiche (<code>POST_NOTIFICATIONS</code>, facoltativo):</strong> usate localmente per avvisarti di nuove trasmissioni o eventi a tempo.</li>
+    <li><strong>Wearable Data Layer (Sync Orologio ↔ Telefono):</strong> se installi l'app su telefono Android e smartwatch Wear OS abbinati, il salvataggio locale si sincronizza direttamente tra i dispositivi tramite Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Archiviazione locale ed esportazioni facoltative</h2>
+  <p>Tutti i progressi sono salvati nella memoria privata dell'app sul tuo dispositivo. Se scegli di esportare una Scheda Telemetrica, l'immagine viene generata al 100% in locale e passata al menu di condivisione Android solo al tuo tocco.</p>
+  <p>Il Registratore di Volo Rig facoltativo salva eventi diagnostici (conteggi passi, orari ed eventi di sincronizzazione) sui tuoi dispositivi. Se selezioni <strong>ESPORTA LOG RIG</strong> su telefono, l'app crea un file ZIP che può includere i log dell'orologio abbinato. Scegli tu destinatario o destinazione dal menu di Android.</p>
+</div>
+<div class="card">
+  <h2>4. Acquisti in-app facoltativi (Google Play Billing)</h2>
+  <p>L'Atto 1 è completamente gratuito. Se acquisti lo sblocco unico facoltativo <em>Stagione 1 Completa</em> o la <em>Supporter Edition</em>, pagamento e verifica sono gestiti direttamente da <strong>Google Play Billing</strong> secondo la Privacy Policy di Google. Non vediamo né conserviamo mai i dati della tua carta o di fatturazione.</p>
+</div>
+<div class="card">
+  <h2>5. Privacy dei minori</h2>
+  <p>Orbit 400 è destinato a un pubblico dai 13 anni in su e non raccoglie consapevolmente informazioni personali di alcuno, inclusi i minori.</p>
+</div>
+<div class="card">
+  <h2>6. Contatti e aggiornamenti</h2>
+  <p>In caso di modifiche a questa informativa, aggiorneremo la pagina prima del rilascio. Domande o richieste di supporto:</p>
+  <p><strong>Email di supporto:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-ja" class="hidden">
+<p class="meta">発効日: 2026-11-25 · パッケージ: com.aimagination.orbit400 · プラットフォーム: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>要約 — データ収集ゼロ</h2>
+  <p><strong>Orbit 400</strong>は<strong>100%オフラインファースト</strong>で設計されています。ユーザーアカウント、追跡サーバー、広告ネットワーク、サードパーティの分析SDKは一切運用していません。歩数、進行状況、物語の選択はあなたの端末内に保存されます。エクスポートを共有するかどうかは、あなた自身が決めることができます。</p>
+</div>
+<div class="card">
+  <h2>1. 収集および共有するデータ</h2>
+  <ul>
+    <li><strong>収集する個人データ：</strong>なし。</li>
+    <li><strong>任意のエクスポート共有：</strong>共有可能な出力については第3項をご覧ください。</li>
+    <li><strong>広告・分析SDK：</strong>なし。</li>
+    <li><strong>位置情報／GPS／心拍数：</strong>要求せず、アクセスすることもありません。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. 使用する権限（端末内限定）</h2>
+  <ul>
+    <li><strong>身体活動（<code>ACTIVITY_RECOGNITION</code>）：</strong>端末のハードウェア歩数計を読み取り、歩数をゲーム内の運動水素（kH）に変換するためだけに端末内で使用します。</li>
+    <li><strong>通知（<code>POST_NOTIFICATIONS</code>、任意）：</strong>物語の通信受信や時間制限付きイベントをローカルでお知らせするために使用します。</li>
+    <li><strong>Wearable Data Layer（ウォッチ ↔ スマホ同期）：</strong>ペアリングされたAndroidスマホとWear OSウォッチの両方にアプリをインストールしている場合、Google Play開発者サービスのWearable Data Layerを通じて、ローカルのセーブデータが端末間で直接同期されます。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. ローカル保存と任意のエクスポート</h2>
+  <p>すべてのゲーム進行データは端末内のプライベート領域にローカル保存されます。共有用テレメトリカードを出力する場合、画像は端末内で100%ローカル生成され、あなたがエクスポートをタップしたときのみAndroid標準の共有シートへ渡されます。</p>
+  <p>任意のリグ・フライトレコーダーは、歩数、タイムスタンプ、同期イベントなどの診断ログを端末に保存します。スマホで<strong>リグログを書き出す</strong>を選択すると、ペアリング済みウォッチのログを含むZIPファイルが作成されます。送信先や保存先はAndroidの共有シートであなたが指定します。</p>
+</div>
+<div class="card">
+  <h2>4. 任意のアプリ内課金（Google Play Billing）</h2>
+  <p>第1幕は完全無料です。任意の買い切り商品（<em>シーズン1完全版アンロック</em>または<em>サポーター・エディション</em>）を購入する場合、決済処理と購入確認はGoogleのプライバシーポリシーに従い<strong>Google Play Billing</strong>が直接処理します。当方が決済カードや請求情報を閲覧・保存することは一切ありません。</p>
+</div>
+<div class="card">
+  <h2>5. 子どものプライバシー</h2>
+  <p>Orbit 400は13歳以上を対象としており、子どもを含むいかなるユーザーからも意図的に個人情報を収集することはありません。</p>
+</div>
+<div class="card">
+  <h2>6. お問い合わせと更新</h2>
+  <p>本ポリシーを変更する場合は、適用前にこのページを更新します。ご質問やサポートのご依頼は以下までご連絡ください。</p>
+  <p><strong>サポートメール：</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-ko" class="hidden">
+<p class="meta">시행일: 2026-11-25 · 패키지: com.aimagination.orbit400 · 플랫폼: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>요약 — 개인정보를 전혀 수집하지 않습니다</h2>
+  <p><strong>Orbit 400</strong>은 <strong>100% 오프라인 우선</strong>으로 설계되었습니다. 사용자 계정, 추적 서버, 광고 네트워크, 제3자 분석 SDK를 일절 운영하지 않습니다. 걸음 수, 진행 상황, 스토리 선택은 오직 사용자의 기기에만 저장되며, 내보내기 공유 여부도 사용자가 직접 선택합니다.</p>
+</div>
+<div class="card">
+  <h2>1. 수집 및 공유하는 데이터</h2>
+  <ul>
+    <li><strong>수집하는 개인정보:</strong> 없음.</li>
+    <li><strong>선택적 공유:</strong> 공유 가능한 내보내기 기능은 제3항을 참고하세요.</li>
+    <li><strong>광고 및 분석 SDK:</strong> 없음.</li>
+    <li><strong>위치 / GPS / 심박수:</strong> 요청하지 않으며 절대 접근하지 않습니다.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. 사용 권한 (철저히 기기 내부 전용)</h2>
+  <ul>
+    <li><strong>신체 활동 (<code>ACTIVITY_RECOGNITION</code>):</strong> 발걸음을 게임 내 운동 수소(kH)로 전환하기 위해 기기의 하드웨어 만보기 센서를 읽는 데에만 사용됩니다.</li>
+    <li><strong>알림 (<code>POST_NOTIFICATIONS</code>, 선택):</strong> 새 스토리 무전 수신이나 시간 제한 이벤트를 기기 내에서 알리는 데 사용됩니다.</li>
+    <li><strong>Wearable Data Layer (워치 ↔ 폰 동기화):</strong> 페어링된 Android 스마트폰과 Wear OS 스마트워치 모두에 앱을 설치한 경우, Google Play 서비스의 Wearable Data Layer를 통해 로컬 저장 데이터가 두 기기 간에 직접 동기화됩니다.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 로컬 저장소 및 선택적 내보내기</h2>
+  <p>모든 게임 진행 데이터는 기기의 비공개 앱 저장소에 로컬로 보관됩니다. 공유용 텔레메트리 카드를 내보내면 이미지는 기기에서 100% 로컬로 렌더링되며, 사용자가 내보내기를 누를 때만 Android 기본 공유 시트로 전달됩니다.</p>
+  <p>선택적 장비 비행 기록 장치는 걸음 수, 타임스탬프, 동기화 이벤트 등 진단 기록을 기기에 저장합니다. 스마트폰에서 <strong>장비 로그 내보내기</strong>를 선택하면 페어링된 워치의 로그가 포함될 수 있는 ZIP 파일을 생성하며, 수신자나 저장 위치는 사용자가 Android 공유 시트에서 직접 지정합니다.</p>
+</div>
+<div class="card">
+  <h2>4. 선택적 인앱 구매 (Google Play 결제)</h2>
+  <p>1막은 완전히 무료입니다. 선택적인 1회성 <em>시즌 1 전체 해제</em> 또는 <em>서포터 에디션</em>을 구매하는 경우, 결제 처리 및 구매 검증은 Google 개인정보처리방침에 따라 <strong>Google Play 결제</strong>에서 직접 처리합니다. 당사는 결제 카드나 청구 정보를 열람하거나 저장하지 않습니다.</p>
+</div>
+<div class="card">
+  <h2>5. 아동 개인정보 보호</h2>
+  <p>Orbit 400은 만 13세 이상 이용자를 대상으로 하며, 아동을 포함한 누구의 개인정보도 고의로 수집하지 않습니다.</p>
+</div>
+<div class="card">
+  <h2>6. 문의 및 업데이트</h2>
+  <p>본 방침이 변경될 경우 변경 사항을 배포하기 전에 이 페이지를 업데이트합니다. 문의 또는 지원 요청:</p>
+  <p><strong>지원 이메일:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-zh-CN" class="hidden">
+<p class="meta">生效日期：2026-11-25 · 包名：com.aimagination.orbit400 · 平台：Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>摘要 — 零数据收集</h2>
+  <p><strong>Orbit 400</strong> 按 <strong>100% 离线优先</strong>原则设计。我们不运营用户账号、追踪服务器、广告网络或第三方分析 SDK。游戏仅在你的设备本地存储步数、进度与剧情选择。是否导出分享完全由你决定。</p>
+</div>
+<div class="card">
+  <h2>1. 我们收集与共享的数据</h2>
+  <ul>
+    <li><strong>收集的个人数据：</strong>无。</li>
+    <li><strong>可选分享：</strong>可导出的内容请参阅第3节。</li>
+    <li><strong>广告与分析 SDK：</strong>无。</li>
+    <li><strong>位置 / GPS / 心率：</strong>不请求且从不访问。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. 使用的权限（仅限设备本地）</h2>
+  <ul>
+    <li><strong>健身运动（<code>ACTIVITY_RECOGNITION</code>）：</strong>仅用于在设备本地读取硬件计步器，将你的脚步转化为游戏内的动能氢 (kH)。</li>
+    <li><strong>通知（<code>POST_NOTIFICATIONS</code>，可选）：</strong>用于在本地提醒你查收新的剧情传输或限时游戏事件。</li>
+    <li><strong>Wearable Data Layer（手表 ↔ 手机同步）：</strong>如果你在已配对的 Android 手机和 Wear OS 智能手表上同时安装了本应用，本地游戏存档将通过 Google Play Services Wearable Data Layer 在配对设备间直接同步。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 本地存储与可选导出</h2>
+  <p>所有游戏进度均存储在你设备的私有应用存储空间中。若你选择导出可分享的遥测卡，图片将在你的设备本地 100% 渲染完成，且仅在你点击导出时移交至 Android 原生分享面板。</p>
+  <p>可选的终端飞行记录仪会在设备本地存储诊断事件（包括步数、时间戳与同步事件）。若你在手机上选择<strong>导出终端日志</strong>，应用会打包一份 ZIP 文件（可能包含已配对设备的日志）。接收方或保存位置完全由你在 Android 分享面板中选择。</p>
+</div>
+<div class="card">
+  <h2>4. 可选应用内购买（Google Play 结算）</h2>
+  <p>第一幕完全免费。若你选择一次性购买可选的<em>第一季完整解锁</em>或<em>支持者版</em>，付款处理与购买验证均由 <strong>Google Play 结算</strong>依据 Google 隐私政策直接完成。我们从不查看或存储你的支付卡或账单信息。</p>
+</div>
+<div class="card">
+  <h2>5. 儿童隐私</h2>
+  <p>Orbit 400 面向13岁及以上受众，不会有意收集任何个人（包括儿童）的个人信息。</p>
+</div>
+<div class="card">
+  <h2>6. 联系与更新</h2>
+  <p>如本政策发生变更，我们将在发布更新前同步更新本页面。如有疑问或支持需求，请联系：</p>
+  <p><strong>支持邮箱：</strong><a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
+    <section id="content-pl" class="hidden">
+<p class="meta">Data wejścia w życie: 2026-11-25 · Pakiet: com.aimagination.orbit400 · Platformy: Android &amp; Wear OS</p>
+<div class="card amber">
+  <h2>W skrócie — Zero zbieranych danych</h2>
+  <p><strong>Orbit 400</strong> została zaprojektowana jako gra <strong>w 100% offline</strong>. Nie prowadzimy kont użytkowników, serwerów śledzących, sieci reklamowych ani zewnętrznych pakietów SDK do analityki. Gra zapisuje twoje kroki, postępy i wybory fabularne wyłącznie na twoich urządzeniach. To ty decydujesz, czy udostępnić eksport.</p>
+</div>
+<div class="card">
+  <h2>1. Dane, które zbieramy i udostępniamy</h2>
+  <ul>
+    <li><strong>Zbierane dane osobowe:</strong> Brak.</li>
+    <li><strong>Opcjonalne udostępnianie:</strong> Zobacz punkt 3 dotyczący eksportów, które możesz udostępnić.</li>
+    <li><strong>SDK reklamowe i analityczne:</strong> Brak.</li>
+    <li><strong>Lokalizacja / GPS / Tętno:</strong> Nie wymagamy i nigdy nie pobieramy.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>2. Używane uprawnienia (wyłącznie lokalnie)</h2>
+  <ul>
+    <li><strong>Aktywność fizyczna (<code>ACTIVITY_RECOGNITION</code>):</strong> Używane wyłącznie lokalnie do odczytu sprzętowego licznika kroków, aby twoje kroki mogły generować w grze Wodór Kinetyczny (kH).</li>
+    <li><strong>Powiadomienia (<code>POST_NOTIFICATIONS</code>, opcjonalne):</strong> Używane lokalnie, by informować o nadchodzących transmisjach fabularnych lub czasowych wydarzeniach w grze.</li>
+    <li><strong>Wearable Data Layer (synchronizacja Zegarek ↔ Telefon):</strong> Jeśli zainstalujesz aplikację na sparowanym telefonie Android i zegarku Wear OS, lokalny zapis gry synchronizuje się bezpośrednio między sparowanymi urządzeniami przez Google Play Services Wearable Data Layer.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Pamięć lokalna i opcjonalne eksporty</h2>
+  <p>Cały postęp gry jest zapisywany lokalnie w prywatnej pamięci aplikacji na urządzeniu. Jeśli zdecydujesz się wyeksportować Kartę Telemetrii, obraz jest renderowany w 100% lokalnie na urządzeniu i przekazywany do systemowego okna udostępniania Androida dopiero po kliknięciu eksportu.</p>
+  <p>Opcjonalny Rejestrator Lotu Sprzętu zapisuje na urządzeniach zdarzenia diagnostyczne, w tym liczby kroków, znaczniki czasu i zdarzenia synchronizacji. Po wybraniu opcji <strong>EKSPORTUJ LOG SPRZĘTU</strong> na telefonie aplikacja przygotuje plik ZIP mogący zawierać logi ze sparowanego zegarka. Odbiorcę lub miejsce docelowe wybierasz w systemowym oknie udostępniania Androida.</p>
+</div>
+<div class="card">
+  <h2>4. Opcjonalne zakupy w aplikacji (Google Play Billing)</h2>
+  <p>Akt 1 jest całkowicie darmowy. Jeśli zdecydujesz się kupić opcjonalne, jednorazowe <em>Pełne odblokowanie 1. sezonu</em> lub <em>Edycję Wspierającego</em>, przetwarzanie płatności i weryfikację zakupu obsługuje bezpośrednio <strong>Google Play Billing</strong> zgodnie z Polityką prywatności Google. Nigdy nie widzimy ani nie przechowujemy danych twojej karty ani rozliczeń.</p>
+</div>
+<div class="card">
+  <h2>5. Prywatność dzieci</h2>
+  <p>Orbit 400 jest przeznaczona dla odbiorców w wieku 13 lat i starszych i nie zbiera świadomie danych osobowych od nikogo, w tym od dzieci.</p>
+</div>
+<div class="card">
+  <h2>6. Kontakt i aktualizacje</h2>
+  <p>Jeśli ta polityka kiedykolwiek się zmieni, zaktualizujemy tę stronę przed wprowadzeniem zmian. Pytania lub zgłoszenia wsparcia:</p>
+  <p><strong>E-mail wsparcia:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
+</div>
+    </section>
     <footer>
-      <span><a href="index.html">&larr; Back to Orbit 400</a> · <a href="terms.html">Terms of Service</a></span>
+      <span><a href="index.html">&larr; <span id="lbl-back">Back to Orbit 400</span></a> · <a href="terms.html" id="lbl-other">Terms of Service</a></span>
       <span>100% OFFLINE · ZERO ADS · ZERO TRACKING</span>
     </footer>
   </main>
-
   <script>
+    const PAGE_TITLES = {"en": "Orbit 400 — Privacy Policy", "es": "Orbit 400 — Política de privacidad", "pt-BR": "Orbit 400 — Política de Privacidade", "de": "Orbit 400 — Datenschutzerklärung", "fr": "Orbit 400 — Politique de confidentialité", "it": "Orbit 400 — Informativa sulla Privacy", "ja": "Orbit 400 — プライバシーポリシー", "ko": "Orbit 400 — 개인정보 처리방침", "zh-CN": "Orbit 400 — 隐私政策", "pl": "Orbit 400 — Polityka prywatności"};
+    const BACK_LABELS = {"en": "Back to Orbit 400", "es": "Volver a Orbit 400", "pt-BR": "Voltar ao Orbit 400", "de": "Zurück zu Orbit 400", "fr": "Retour à Orbit 400", "it": "Torna a Orbit 400", "ja": "Orbit 400へ戻る", "ko": "Orbit 400으로 돌아가기", "zh-CN": "返回 Orbit 400", "pl": "Wróć do Orbit 400"};
+    const OTHER_LABELS = {"en": "Terms of Service", "es": "Términos de servicio", "pt-BR": "Termos de Serviço", "de": "Nutzungsbedingungen", "fr": "Conditions d'utilisation", "it": "Termini di Servizio", "ja": "利用規約", "ko": "서비스 이용약관", "zh-CN": "服务条款", "pl": "Regulamin"};
+    
+    const SUPPORTED_LANGS = ["en", "es", "pt-BR", "de", "fr", "it", "ja", "ko", "zh-CN", "pl"];
+    function detectLang() {
+      const saved = localStorage.getItem('orbit400_lang');
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+      const nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('pt')) return SUPPORTED_LANGS.includes('pt-BR') ? 'pt-BR' : 'en';
+      if (nav.startsWith('zh')) return SUPPORTED_LANGS.includes('zh-CN') ? 'zh-CN' : 'en';
+      const prefix = nav.split('-')[0];
+      return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
+    }
+
     function setLang(lang) {
-      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
-      document.getElementById('content-es').classList.toggle('hidden', lang !== 'es');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
+      SUPPORTED_LANGS.forEach(function (l) {
+        const sec = document.getElementById('content-' + l);
+        if (sec) sec.classList.toggle('hidden', l !== lang);
+      });
+      const t = PAGE_TITLES[lang] || PAGE_TITLES.en;
+      document.title = t;
+      const h1 = document.getElementById('page-h1');
+      if (h1) h1.textContent = t;
+      const b = document.getElementById('lbl-back');
+      if (b) b.textContent = BACK_LABELS[lang] || BACK_LABELS.en;
+      const o = document.getElementById('lbl-other');
+      if (o) o.textContent = OTHER_LABELS[lang] || OTHER_LABELS.en;
       document.documentElement.lang = lang;
+      const sel = document.getElementById('lang-select');
+      if (sel) sel.value = lang;
+      localStorage.setItem('orbit400_lang', lang);
     }
-    if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
-      setLang('es');
-    }
+    setLang(detectLang());
   </script>
 </body>
 </html>

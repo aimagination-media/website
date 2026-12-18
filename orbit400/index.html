@@ -352,6 +352,19 @@
       color: var(--muted);
     }
     footer a { color: var(--cyan); text-decoration: none; }
+  
+    .lang-select {
+      background: #000000;
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      padding: 6px 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .lang-select:focus { outline: 1px solid var(--amber); }
+
   </style>
 </head>
 <body>
@@ -362,60 +375,49 @@
         <span>ORBIT 400 // MK-IV</span>
       </div>
       <div class="nav-right">
-        <a href="#features" data-en="Features" data-es="Características">Features</a>
-        <a href="#pricing" data-en="Ethical Model" data-es="Modelo Ético">Ethical Model</a>
-        <a href="#press" data-en="Press Kit" data-es="Press Kit">Press Kit</a>
-        <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
-        <div class="lang-toggle" role="group" aria-label="Language">
-          <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
-          <button id="btn-es" onclick="setLang('es')">ES</button>
-        </div>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#pricing" data-i18n="nav_pricing">Ethical Model</a>
+        <a href="#press" data-i18n="nav_press">Press Kit</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <select id="lang-select" class="lang-select" aria-label="Language" onchange="setLang(this.value)">
+          <option value="en">EN · English</option>
+          <option value="es">ES · Español</option>
+          <option value="pt-BR">PT-BR · Português (BR)</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="fr">FR · Français</option>
+          <option value="it">IT · Italiano</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="ko">KO · 한국어</option>
+          <option value="zh-CN">ZH-CN · 简体中文</option>
+          <option value="pl">PL · Polski</option>
+        </select>
       </div>
     </nav>
 
-    <!-- HERO -->
     <header class="hero">
       <div>
-        <div class="eyebrow" data-en="SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS" data-es="SAT-04 // 400 KM DE ALTITUD · ANDROID Y WEAR OS">
-          SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS
-        </div>
-        <h1 data-en="YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span>" data-es="TUS PASOS SON <span>SU OXÍGENO.</span>">
-          YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span>
-        </h1>
-        <p class="lead" data-en="An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt 10-second haptic signals, and keep Leo alive across a 40-day narrative season." data-es="Un thriller narrativo de supervivencia al caminar, 100% offline, creado de forma nativa para teléfonos Android y relojes Wear OS. Camina para dar energía a una radio orbital, descifra señales hápticas de 10 segundos y mantén vivo a Leo durante una temporada de 40 días.">
-          An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt 10-second haptic signals, and keep Leo alive across a 40-day narrative season.
-        </p>
-
+        <div class="eyebrow" data-i18n="hero_eyebrow">SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS</div>
+        <h1 data-i18n="hero_h1">YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span></h1>
+        <p class="lead" data-i18n="hero_lead">An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt orbital signals, and keep Leo alive through a three-act story.</p>
         <div class="cta-row">
-          <!-- Replace href with your Google Play / Closed Beta Opt-In URL -->
-          <a class="btn btn-primary" href="mailto:aimagination.media@gmail.com?subject=Orbit%20400%20Closed%20Beta%20Access" data-en="Join Closed Beta (Android / Wear OS)" data-es="Unirse a la Beta Cerrada (Android / Wear OS)">
-            Join Closed Beta (Android / Wear OS)
-          </a>
-          <a class="btn btn-secondary" href="#press" data-en="Press &amp; Creator Kit" data-es="Press Kit y Creadores">
-            Press &amp; Creator Kit
-          </a>
+          <a class="btn btn-primary" href="mailto:aimagination.media@gmail.com?subject=Orbit%20400%20Closed%20Beta%20Access" data-i18n="cta_primary">Join Closed Beta (Android / Wear OS)</a>
+          <a class="btn btn-secondary" href="#press" data-i18n="cta_secondary">Press &amp; Creator Kit</a>
         </div>
-
         <div class="trust-strip">
-          <span data-en="100% Offline" data-es="100% Offline">100% Offline</span>
-          <span data-en="Zero Ads" data-es="Sin Anuncios">Zero Ads</span>
-          <span data-en="Act 1 Free (~2 Weeks)" data-es="Acto 1 Gratis (~2 Semanas)">Act 1 Free (~2 Weeks)</span>
-          <span data-en="Phone + Watch Sync" data-es="Móvil + Wear OS">Phone + Watch Sync</span>
+          <span data-i18n="trust_offline">100% Offline</span>
+          <span data-i18n="trust_ads">Zero Ads</span>
+          <span data-i18n="trust_act1">Act 1 Free</span>
+          <span data-i18n="trust_sync">Phone + Watch Sync</span>
         </div>
       </div>
 
-      <!-- Diegetic Terminal Card -->
       <div class="fui-box" aria-label="Intercepted Transmission Preview">
         <div class="terminal-header">
           <span>SIG-T2 // 1420.4 MHz</span>
           <span style="color: var(--amber);">O2: 18%</span>
         </div>
-        <p class="line-station" data-en="[STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED." data-es="[ESTACIÓN] RESERVA DE SOPORTE VITAL CRÍTICA. POTENCIA AGOTADA.">
-          [STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED.
-        </p>
-        <p class="line-kael" data-en="&ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;" data-es="&ldquo;Si alguien está leyendo esta banda... no cortes la portadora. Cada pulso que envías me compra una hora más.&rdquo;">
-          &ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;
-        </p>
+        <p class="line-station" data-i18n="term_station">[STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED.</p>
+        <p class="line-kael" data-i18n="term_leo">&ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;</p>
         <div class="telemetry-bar" aria-hidden="true">
           <div class="cell on"></div><div class="cell on"></div><div class="cell on"></div><div class="cell on"></div>
           <div class="cell on"></div><div class="cell on"></div><div class="cell on"></div><div class="cell on"></div>
@@ -427,96 +429,83 @@
           <span style="color:var(--cyan);">75,000 / 250,000 kH</span>
         </div>
         <div class="choice-preview">
-          <div class="choice-pill" data-en="OPEN THE MANIFEST" data-es="ABRIR EL MANIFIESTO">OPEN THE MANIFEST</div>
-          <div class="choice-pill b" data-en="STAY DARK" data-es="MANTENER SILENCIO">STAY DARK</div>
+          <div class="choice-pill" data-i18n="term_choice_a">OPEN THE MANIFEST</div>
+          <div class="choice-pill b" data-i18n="term_choice_b">STAY DARK</div>
         </div>
       </div>
     </header>
 
-    <!-- FEATURES -->
     <section id="features">
       <div class="sec-head">
-        <div class="eyebrow">01 // HARDWARE AS FICTION</div>
-        <h2 data-en="Built for Real Walking, Not Endless Grinding" data-es="Diseñado para Caminar, No para Perder el Tiempo">Built for Real Walking, Not Endless Grinding</h2>
+        <div class="eyebrow" data-i18n="feat_eyebrow">01 // HARDWARE AS FICTION</div>
+        <h2 data-i18n="feat_h2">Built for Real Walking, Not Endless Grinding</h2>
       </div>
       <div class="grid-3">
         <div class="fui-box">
-          <h3 class="card-title" data-en="Phone Standalone + Wear OS" data-es="Móvil Solo o con Wear OS">Phone Standalone + Wear OS</h3>
-          <p class="card-body" data-en="Play the entire 40-day thriller standalone on any Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile." data-es="Juega la temporada completa solo en tu teléfono Android con Widget OLED, o sincroniza tu Wear OS con háptica de bisel, Complicación y Tile nativo.">
-            Play the entire 40-day thriller standalone on any Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile.
-          </p>
+          <h3 class="card-title" data-i18n="feat1_title">Phone Standalone + Wear OS</h3>
+          <p class="card-body" data-i18n="feat1_body">Play the full season on a compatible Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile.</p>
         </div>
         <div class="fui-box">
-          <h3 class="card-title" data-en="Leo Talks Back" data-es="Leo Responde y Recuerda">Leo Talks Back</h3>
-          <p class="card-body" data-en="A complete 3-act sci-fi script in English &amp; Spanish with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale." data-es="Guion completo de 3 actos en español e inglés con 14 decisiones binarias que Leo recuerda días después, hasta un final que tú decides.">
-            A complete 3-act sci-fi script in English &amp; Spanish with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale.
-          </p>
+          <h3 class="card-title" data-i18n="feat2_title">Leo Talks Back</h3>
+          <p class="card-body" data-i18n="feat2_body">A complete 3-act sci-fi script in 10 languages with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale.</p>
         </div>
         <div class="fui-box">
-          <h3 class="card-title" data-en="5 Tactile Instruments" data-es="5 Instrumentos Táctiles">5 Tactile Instruments</h3>
-          <p class="card-body" data-en="Crack signals in 5–12 seconds with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, and Burst Shield—pure #000000 OLED craft built for real-world battery budgets." data-es="Descifra señales en 5–12 segundos con Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge y Burst Shield en estética OLED #000000.">
-            Crack signals in 5–12 seconds with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, and Burst Shield—pure #000000 OLED craft built for real-world battery budgets.
-          </p>
+          <h3 class="card-title" data-i18n="feat3_title">6 Tactile Instruments</h3>
+          <p class="card-body" data-i18n="feat3_body">Crack signals with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, Burst Shield, and Phase Align—pure #000000 OLED craft built for real-world battery budgets.</p>
         </div>
       </div>
     </section>
 
-    <!-- ETHICAL MONETIZATION -->
     <section id="pricing">
       <div class="sec-head">
-        <div class="eyebrow">02 // ETHICAL INDIE PROMISE</div>
-        <h2 data-en="Zero Ads. Zero Subscriptions. Zero Step-Selling." data-es="Sin Anuncios. Sin Suscripciones. Sin Trampas.">Zero Ads. Zero Subscriptions. Zero Step-Selling.</h2>
+        <div class="eyebrow" data-i18n="price_eyebrow">02 // ETHICAL INDIE PROMISE</div>
+        <h2 data-i18n="price_h2">Zero Ads. Zero Subscriptions. Zero Step-Selling.</h2>
       </div>
       <div class="grid-2">
         <div class="fui-box">
-          <h3 class="card-title" data-en="Act 1: BEACON (0 – 75,000 Steps) — FREE" data-es="Acto 1: BEACON (0 – 75.000 Pasos) — GRATIS">Act 1: BEACON (0 – 75,000 Steps) — FREE</h3>
-          <p class="card-body" data-en="Play ~10–14 days completely free with zero ads and zero energy timers. Even if you pause at 75k steps, your footsteps never stop counting and zero progress is ever lost." data-es="Juega unas 2 semanas totalmente gratis, sin anuncios ni temporizadores. Incluso si pausas en 75.000 pasos, tus pasos siguen contando y nunca pierdes progreso.">
-            Play ~10–14 days completely free with zero ads and zero energy timers. Even if you pause at 75k steps, your footsteps never stop counting and zero progress is ever lost.
-          </p>
+          <h3 class="card-title" data-i18n="price1_title">Act 1: BEACON — FREE</h3>
+          <p class="card-body" data-i18n="price1_body">Play all of Act 1, including its finale, free of charge and without ads. Your footsteps keep counting at the end of Act 1, even if you wait to unlock the rest of the season.</p>
         </div>
         <div class="fui-box amber">
-          <h3 class="card-title" data-en="Full Season 1 (€5.99) · Supporter (€9.99)" data-es="Temporada 1 (5,99 €) · Supporter (9,99 €)">Full Season 1 (€5.99) · Supporter (€9.99)</h3>
-          <p class="card-body" data-en="One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes." data-es="Un pago único desbloquea Actos 2 y 3, finales alternativos, Epílogo y Archivo en móvil y reloj. La edición Supporter añade temas CRT Verde Fósforo y Ámbar.">
-            One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes.
-          </p>
+          <h3 class="card-title" data-i18n="price2_title">Full Season 1 (€5.99) · Supporter (€9.99)</h3>
+          <p class="card-body" data-i18n="price2_body">One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes.</p>
         </div>
       </div>
     </section>
 
-    <!-- PRESS KIT -->
     <section id="press">
       <div class="sec-head">
-        <div class="eyebrow">03 // PRESS &amp; CREATOR FACT SHEET</div>
-        <h2 data-en="Press Kit &amp; Media Contact" data-es="Press Kit y Contacto de Prensa">Press Kit &amp; Media Contact</h2>
+        <div class="eyebrow" data-i18n="press_eyebrow">03 // PRESS &amp; CREATOR FACT SHEET</div>
+        <h2 data-i18n="press_h2">Press Kit &amp; Media Contact</h2>
       </div>
       <div class="fui-box">
         <table>
           <tr>
-            <th data-en="Title" data-es="Título">Title</th>
+            <th data-i18n="press_title_k">Title</th>
             <td><strong>Orbit 400</strong> (Play Store: <em>Orbit 400: Walk to Survive</em>)</td>
           </tr>
           <tr>
-            <th data-en="Developer" data-es="Desarrollador">Developer</th>
-            <td data-en="Independent Solo Developer" data-es="Desarrollador Indie en Solitario">Independent Solo Developer</td>
+            <th data-i18n="press_dev_k">Developer</th>
+            <td data-i18n="press_dev_v">Independent Solo Developer</td>
           </tr>
           <tr>
-            <th data-en="Platforms" data-es="Plataformas">Platforms</th>
+            <th data-i18n="press_plat_k">Platforms</th>
             <td>Android Phone (Standalone) + Wear OS (Native App, Watch Face Complication, Wear Tile)</td>
           </tr>
           <tr>
-            <th data-en="Languages" data-es="Idiomas">Languages</th>
-            <td>English (EN) &amp; Spanish (ES) — full narrative &amp; UI parity</td>
+            <th data-i18n="press_lang_k">Languages</th>
+            <td data-i18n="press_lang_v">10 Languages: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — full narrative &amp; UI parity</td>
           </tr>
           <tr>
-            <th data-en="Pricing" data-es="Precio">Pricing</th>
+            <th data-i18n="press_price_k">Pricing</th>
             <td>Act 1 Free · Season 1 Full Unlock €5.99 / $5.99 · Supporter Pack €9.99 / $9.99 (100% Offline, Zero Ads)</td>
           </tr>
           <tr>
-            <th data-en="Privacy" data-es="Privacidad">Privacy</th>
-            <td>Zero data collected, zero tracking SDKs, zero accounts (<a href="privacy.html">Privacy Policy</a>)</td>
+            <th data-i18n="press_priv_k">Privacy</th>
+            <td><span data-i18n="press_priv_v">Zero data collected, zero tracking SDKs, zero accounts</span> (<a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>)</td>
           </tr>
           <tr>
-            <th data-en="Press / Review Codes" data-es="Prensa / Códigos">Press / Review Codes</th>
+            <th data-i18n="press_contact_k">Press / Review Codes</th>
             <td><a href="mailto:aimagination.media@gmail.com?subject=Press%20Inquiry%20-%20Orbit%20400">aimagination.media@gmail.com</a></td>
           </tr>
         </table>
@@ -525,22 +514,39 @@
 
     <footer>
       <span>&copy; 2026 ORBIT 400 · <a href="https://aimaginationx.com" target="_blank" rel="noopener">AIMAGINATION</a></span>
-      <span><a href="privacy.html" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a> · <a href="terms.html" data-en="Terms of Service" data-es="Términos del Servicio">Terms of Service</a></span>
+      <span><a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a> · <a href="terms.html" data-i18n="footer_terms">Terms of Service</a></span>
     </footer>
   </div>
 
   <script>
+    const I18N = {"en": {"nav_features": "Features", "nav_pricing": "Ethical Model", "nav_press": "Press Kit", "nav_privacy": "Privacy", "hero_eyebrow": "SAT-04 // 400 KM ALTITUDE · ANDROID &amp; WEAR OS", "hero_h1": "YOUR FOOTSTEPS ARE <span>HIS OXYGEN.</span>", "hero_lead": "An offline-first, real-time sci-fi survival thriller built natively for Android Phones and Wear OS smartwatches. Walk to power a dying orbital radio, decrypt orbital signals, and keep Leo alive through a three-act story.", "cta_primary": "Join Closed Beta (Android / Wear OS)", "cta_secondary": "Press &amp; Creator Kit", "trust_offline": "100% Offline", "trust_ads": "Zero Ads", "trust_act1": "Act 1 Free", "trust_sync": "Phone + Watch Sync", "term_station": "[STATION] LIFE SUPPORT RESERVE CRITICAL. CARRIER POWER DEPLETED.", "term_leo": "&ldquo;If anyone is reading this band—don't drop the carrier. Every spike you send buys me another hour.&rdquo;", "term_choice_a": "OPEN THE MANIFEST", "term_choice_b": "STAY DARK", "feat_eyebrow": "01 // HARDWARE AS FICTION", "feat_h2": "Built for Real Walking, Not Endless Grinding", "feat1_title": "Phone Standalone + Wear OS", "feat1_body": "Play the full season on a compatible Android phone with an OLED Home Widget—or pair your Wear OS watch for rotary haptics, a Watch Face Complication, and a native Wear Tile.", "feat2_title": "Leo Talks Back", "feat2_body": "A complete 3-act sci-fi script in 10 languages with 14 binary uplink choices that Leo remembers days later—culminating in a player-driven launch finale.", "feat3_title": "6 Tactile Instruments", "feat3_body": "Crack signals with Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, Burst Shield, and Phase Align—pure #000000 OLED craft built for real-world battery budgets.", "price_eyebrow": "02 // ETHICAL INDIE PROMISE", "price_h2": "Zero Ads. Zero Subscriptions. Zero Step-Selling.", "price1_title": "Act 1: BEACON — FREE", "price1_body": "Play all of Act 1, including its finale, free of charge and without ads. Your footsteps keep counting at the end of Act 1, even if you wait to unlock the rest of the season.", "price2_title": "Full Season 1 (€5.99) · Supporter (€9.99)", "price2_body": "One-time purchase unlocks Acts 2 &amp; 3, dual endings, Epilogue, and Lore Archive across both your Phone and Wear OS watch. Supporter adds Phosphor Green &amp; Amber CRT themes.", "press_eyebrow": "03 // PRESS &amp; CREATOR FACT SHEET", "press_h2": "Press Kit &amp; Media Contact", "press_title_k": "Title", "press_dev_k": "Developer", "press_dev_v": "Independent Solo Developer", "press_plat_k": "Platforms", "press_lang_k": "Languages", "press_lang_v": "10 Languages: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — full narrative &amp; UI parity", "press_price_k": "Pricing", "press_priv_k": "Privacy", "press_priv_v": "Zero data collected, zero tracking SDKs, zero accounts", "press_contact_k": "Press / Review Codes", "footer_privacy": "Privacy Policy", "footer_terms": "Terms of Service", "footer_back": "Back to Orbit 400"}, "es": {"nav_features": "Características", "nav_pricing": "Modelo ético", "nav_press": "Press Kit", "nav_privacy": "Privacidad", "hero_eyebrow": "SAT-04 // 400 KM DE ALTITUD · ANDROID Y WEAR OS", "hero_h1": "TUS PASOS SON <span>SU OXÍGENO.</span>", "hero_lead": "Un thriller de supervivencia espacial a pie, en tiempo real y 100 % sin conexión, creado de forma nativa para teléfonos Android y relojes Wear OS. Camina para alimentar una radio orbital moribunda, descifra señales y mantén con vida a Leo en una historia de tres actos.", "cta_primary": "Únete a la beta cerrada (Android / Wear OS)", "cta_secondary": "Press Kit y creadores", "trust_offline": "100 % sin conexión", "trust_ads": "Cero anuncios", "trust_act1": "Acto 1 gratis", "trust_sync": "Sync Teléfono + Reloj", "term_station": "[ESTACIÓN] RESERVA VITAL CRÍTICA. ENERGÍA DE SEÑAL AGOTADA.", "term_leo": "&ldquo;Si alguien lee esta banda, no sueltes la línea. Cada pulso que envías me compra otra hora.&rdquo;", "term_choice_a": "ABRIR EL MANIFIESTO", "term_choice_b": "SEGUIR A OSCURAS", "feat_eyebrow": "01 // HARDWARE COMO FICCIÓN", "feat_h2": "Hecho para caminar de verdad, no para farmear", "feat1_title": "Teléfono independiente + Wear OS", "feat1_body": "Juega la temporada completa en un teléfono Android compatible con widget OLED, o vincula tu reloj Wear OS para disfrutar de vibración rotatoria, complicación de esfera y tarjeta nativa.", "feat2_title": "Leo te responde", "feat2_body": "Un guion completo de ciencia ficción en 3 actos y 10 idiomas, con 14 decisiones binarias que Leo recuerda días después y un final de lanzamiento decidido por ti.", "feat3_title": "6 instrumentos táctiles", "feat3_body": "Descifra señales con Bloqueo Armónico, Interceptor Morse, Patrón Eco, Pulso de Carga, Escudo de Ráfaga y Alineación de Fase. Estética OLED en negro puro #000000 pensada para cuidar tu batería.", "price_eyebrow": "02 // PROMESA INDIE ÉTICA", "price_h2": "Cero anuncios. Cero suscripciones. Cero venta de pasos.", "price1_title": "Acto 1: BALIZA — GRATIS", "price1_body": "Juega todo el Acto 1, incluido su final, gratis y sin anuncios. Tus pasos siguen contando al terminar el Acto 1, incluso si decides esperar antes de desbloquear el resto de la temporada.", "price2_title": "Temporada 1 completa (5,99 €) · Supporter (9,99 €)", "price2_body": "Un pago único desbloquea los Actos 2 y 3, finales dobles, el Epílogo y el Archivo de Lore en tu teléfono y tu reloj Wear OS. La edición Supporter añade temas CRT Verde Fósforo y Ámbar.", "press_eyebrow": "03 // FICHA DE PRENSA Y CREADORES", "press_h2": "Press Kit y contacto de prensa", "press_title_k": "Título", "press_dev_k": "Desarrollador", "press_dev_v": "Desarrollador indie en solitario", "press_plat_k": "Plataformas", "press_lang_k": "Idiomas", "press_lang_v": "10 idiomas: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — paridad total de narrativa e interfaz", "press_price_k": "Precio", "press_priv_k": "Privacidad", "press_priv_v": "Cero datos recopilados, cero SDK de rastreo, cero cuentas", "press_contact_k": "Prensa / Códigos de análisis", "footer_privacy": "Política de privacidad", "footer_terms": "Términos de servicio", "footer_back": "Volver a Orbit 400"}, "pt-BR": {"nav_features": "Recursos", "nav_pricing": "Modelo Ético", "nav_press": "Press Kit", "nav_privacy": "Privacidade", "hero_eyebrow": "SAT-04 // 400 KM DE ALTITUDE · ANDROID E WEAR OS", "hero_h1": "SEUS PASSOS SÃO <span>O OXIGÊNIO DELE.</span>", "hero_lead": "Um thriller de sobrevivência e ficção científica em tempo real, pensado para rodar offline, feito nativamente para celulares Android e smartwatches Wear OS. Caminhe para alimentar um rádio orbital morrendo, decifre sinais e mantenha Leo vivo por uma história em três atos.", "cta_primary": "Entrar no Beta Fechado (Android / Wear OS)", "cta_secondary": "Kit para Imprensa e Criadores", "trust_offline": "100% Offline", "trust_ads": "Zero Anúncios", "trust_act1": "Ato 1 Grátis", "trust_sync": "Sincronia Celular + Relógio", "term_station": "[ESTAÇÃO] RESERVA DE SUPORTE DE VIDA CRÍTICA. ENERGIA DO SINAL ESGOTADA.", "term_leo": "&ldquo;Se alguém estiver ouvindo esta faixa — não derrube a linha. Cada pulso que você envia me compra mais uma hora.&rdquo;", "term_choice_a": "ABRIR O ARQUIVO", "term_choice_b": "FICAR EM SILÊNCIO", "feat_eyebrow": "01 // HARDWARE COMO FICÇÃO", "feat_h2": "Feito para Caminhadas Reais, Não para Grind Infinito", "feat1_title": "Celular Independente + Wear OS", "feat1_body": "Jogue a temporada inteira em um celular Android compatível com widget OLED na tela inicial — ou pareie seu relógio Wear OS para vibração rotativa, complicação no mostrador e bloco nativo.", "feat2_title": "Leo Responde a Você", "feat2_body": "Um roteiro completo de ficção científica em 3 atos, traduzido para 10 idiomas, com 14 escolhas binárias que Leo lembra dias depois — culminando em um final conduzido pelas suas decisões.", "feat3_title": "6 Instrumentos Táteis", "feat3_body": "Decifre sinais com Trava Harmônica, Interceptador Morse, Padrão de Eco, Surto de Pulso, Escudo de Rajada e Alinhamento de Fase — estética OLED #000000 criada para economizar bateria de verdade.", "price_eyebrow": "02 // PROMESSA INDIE ÉTICA", "price_h2": "Zero Anúncios. Zero Assinaturas. Zero Venda de Passos.", "price1_title": "Ato 1: FAROL — GRÁTIS", "price1_body": "Jogue todo o Ato 1, incluindo o seu final, de graça e sem anúncios. Seus passos continuam contando no fim do Ato 1, mesmo que você espere para desbloquear o restante da temporada.", "price2_title": "Temporada 1 Completa (€ 5,99) · Apoiador (€ 9,99)", "price2_body": "Uma compra única desbloqueia os Atos 2 e 3, dois finais, o Epílogo e o Arquivo de Dossiês tanto no celular quanto no relógio Wear OS. A edição Apoiador inclui temas CRT Fósforo Verde e Âmbar.", "press_eyebrow": "03 // FICHA TÉCNICA PARA IMPRENSA E CRIADORES", "press_h2": "Press Kit e Contato de Mídia", "press_title_k": "Título", "press_dev_k": "Desenvolvedor", "press_dev_v": "Desenvolvedor Indie Solo", "press_plat_k": "Plataformas", "press_lang_k": "Idiomas", "press_lang_v": "10 idiomas: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — narrativa e interface completas", "press_price_k": "Preço", "press_priv_k": "Privacidade", "press_priv_v": "Zero dados coletados, zero SDKs de rastreamento, zero contas", "press_contact_k": "Imprensa / Códigos de Review", "footer_privacy": "Política de Privacidade", "footer_terms": "Termos de Serviço", "footer_back": "Voltar ao Orbit 400"}, "de": {"nav_features": "Features", "nav_pricing": "Faires Modell", "nav_press": "Presse-Kit", "nav_privacy": "Datenschutz", "hero_eyebrow": "SAT-04 // 400 KM HÖHE · ANDROID &amp; WEAR OS", "hero_h1": "DEINE SCHRITTE SIND <span>SEIN SAUERSTOFF.</span>", "hero_lead": "Ein Offline-first, Echtzeit-Sci-Fi-Survival-Thriller, nativ gebaut für Android-Smartphones und Wear OS-Smartwatches. Geh los, um ein sterbendes Funkgerät im Orbit zu speisen, Signale zu knacken und Leo durch drei Akte am Leben zu halten.", "cta_primary": "Geschlossene Beta (Android / Wear OS)", "cta_secondary": "Presse- &amp; Creator-Kit", "trust_offline": "100 % Offline", "trust_ads": "Keine Werbung", "trust_act1": "Akt 1 Frei", "trust_sync": "Handy + Uhr Sync", "term_station": "[STATION] LEBENSERHALTUNG KRITISCH. TRÄGERLEISTUNG ERSCHÖPFT.", "term_leo": "&ldquo;Falls jemand diese Frequenz liest – lass die Leitung nicht fallen. Jeder Puls, den du sendest, kauft mir eine weitere Stunde.&rdquo;", "term_choice_a": "LISTE ÖFFNEN", "term_choice_b": "DUNKEL BLEIBEN", "feat_eyebrow": "01 // HARDWARE ALS FIKTION", "feat_h2": "Gemacht für echtes Gehen, nicht für endloses Grinden", "feat1_title": "Handy Standalone + Wear OS", "feat1_body": "Spiele die ganze Staffel auf einem kompatiblen Android-Handy mit OLED-Widget – oder kopple deine Wear OS-Uhr für Drehhaptik, eine Zifferblatt-Komplikation und eine native Wear-Kachel.", "feat2_title": "Leo antwortet dir", "feat2_body": "Ein komplettes Sci-Fi-Skript in 3 Akten und 10 Sprachen mit 14 binären Uplink-Entscheidungen, an die sich Leo Tage später erinnert – bis zum Startfinale in deiner Hand.", "feat3_title": "6 taktile Instrumente", "feat3_body": "Knacke Signale mit Harmonic Lock, Morse Interceptor, Echo Pattern, Pulse Surge, Burst Shield und Phase Align – echtes #000000-OLED-Design für reale Akkulaufzeiten.", "price_eyebrow": "02 // FAIRES INDIE-VERSPRECHEN", "price_h2": "Keine Werbung. Keine Abos. Kein Schrittverkauf.", "price1_title": "Akt 1: BEACON — KOSTENLOS", "price1_body": "Spiele den gesamten Akt 1 inklusive Finale völlig kostenlos und ohne Werbung. Deine Schritte zählen am Ende von Akt 1 weiter, auch wenn du den Rest erst später freischaltest.", "price2_title": "Volle Staffel 1 (5,99 €) · Supporter (9,99 €)", "price2_body": "Einmalkauf schaltet Akt 2 &amp; 3, zwei Enden, Epilog und Lore-Archiv auf Handy und Wear OS-Uhr frei. Supporter bietet dazu CRT-Designs in Phosphorgrün &amp; Bernstein.", "press_eyebrow": "03 // PRESSE- &amp; CREATOR-FAKTENBLATT", "press_h2": "Presse-Kit &amp; Medienkontakt", "press_title_k": "Titel", "press_dev_k": "Entwickler", "press_dev_v": "Unabhängiger Solo-Entwickler", "press_plat_k": "Plattformen", "press_lang_k": "Sprachen", "press_lang_v": "10 Sprachen: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — volle Story- &amp; UI-Parität", "press_price_k": "Preise", "press_priv_k": "Datenschutz", "press_priv_v": "Keine Datenerfassung, keine Tracking-SDKs, keine Konten", "press_contact_k": "Presse / Review-Codes", "footer_privacy": "Datenschutzerklärung", "footer_terms": "Nutzungsbedingungen", "footer_back": "Zurück zu Orbit 400"}, "fr": {"nav_features": "Fonctionnalités", "nav_pricing": "Modèle éthique", "nav_press": "Kit presse", "nav_privacy": "Confidentialité", "hero_eyebrow": "SAT-04 // ALTITUDE 400 KM · ANDROID &amp; WEAR OS", "hero_h1": "VOS PAS SONT <span>SON OXYGÈNE.</span>", "hero_lead": "Un thriller narratif de survie SF en temps réel, 100 % hors ligne, conçu nativement pour smartphones Android et montres Wear OS. Marchez pour alimenter une radio orbitale mourante, décryptez des signaux et gardez Leo en vie au fil de trois actes.", "cta_primary": "Rejoindre la bêta fermée (Android / Wear OS)", "cta_secondary": "Kit presse &amp; créateurs", "trust_offline": "100 % hors ligne", "trust_ads": "Zéro publicité", "trust_act1": "Acte 1 gratuit", "trust_sync": "Synchro Tel + Montre", "term_station": "[STATION] RÉSERVE SURVIE CRITIQUE. PUISSANCE PORTEUSE ÉPUISÉE.", "term_leo": "&ldquo;Si quelqu'un lit cette bande — ne coupe pas la ligne. Chaque pic que tu envoies me gagne une heure de plus.&rdquo;", "term_choice_a": "OUVRIR LE MANIFESTE", "term_choice_b": "RESTER MUET", "feat_eyebrow": "01 // LE MATÉRIEL COMME FICTION", "feat_h2": "Pensé pour la vraie marche, pas le grind infini", "feat1_title": "Téléphone seul + Wear OS", "feat1_body": "Jouez toute la saison sur un smartphone Android compatible avec widget OLED — ou associez votre montre Wear OS pour l'haptique rotative, la complication de cadran et la carte Wear native.", "feat2_title": "Leo vous répond", "feat2_body": "Un scénario SF complet en 3 actes traduit en 10 langues, avec 14 choix radio binaires dont Leo se souvient des jours plus tard — jusqu'à un final de lancement entre vos mains.", "feat3_title": "6 instruments tactiles", "feat3_body": "Brisez les signaux avec Verrou Harmonique, Intercepteur Morse, Motif Écho, Pic d'Impulsion, Bouclier Rafale et Alignement de Phase — en noir pur #000000 OLED taillé pour votre batterie.", "price_eyebrow": "02 // PROMESSE INDÉ ÉTHIQUE", "price_h2": "Zéro pub. Zéro abonnement. Zéro vente de pas.", "price1_title": "Acte 1 : BALISE — GRATUIT", "price1_body": "Jouez tout l'Acte 1, y compris son final, gratuitement et sans publicité. Vos pas continuent d'être comptés à la fin de l'Acte 1, même si vous attendez avant de débloquer la suite.", "price2_title": "Saison 1 complète (5,99 €) · Supporter (9,99 €)", "price2_body": "Un achat unique débloque les Actes 2 &amp; 3, les doubles fins, l'Épilogue et les Archives sur téléphone ET montre Wear OS. L'édition Supporter ajoute les thèmes CRT Phosphore Vert &amp; Ambre.", "press_eyebrow": "03 // FICHE PRESSE &amp; CRÉATEURS", "press_h2": "Kit presse &amp; contact média", "press_title_k": "Titre", "press_dev_k": "Développeur", "press_dev_v": "Développeur indépendant solo", "press_plat_k": "Plateformes", "press_lang_k": "Langues", "press_lang_v": "10 langues : EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — parité complète récit &amp; interface", "press_price_k": "Tarifs", "press_priv_k": "Confidentialité", "press_priv_v": "Aucune donnée collectée, aucun SDK de suivi, aucun compte", "press_contact_k": "Presse / Clés de test", "footer_privacy": "Politique de confidentialité", "footer_terms": "Conditions d'utilisation", "footer_back": "Retour à Orbit 400"}, "it": {"nav_features": "Funzioni", "nav_pricing": "Modello etico", "nav_press": "Press Kit", "nav_privacy": "Privacy", "hero_eyebrow": "SAT-04 // 400 KM DI QUOTA · ANDROID &amp; WEAR OS", "hero_h1": "I TUOI PASSI SONO <span>IL SUO OSSIGENO.</span>", "hero_lead": "Un thriller sci-fi di sopravvivenza offline, in tempo reale, creato per smartphone Android e smartwatch Wear OS. Cammina per alimentare una radio orbitale morente, decifra segnali e tieni in vita Leo in una storia in tre atti.", "cta_primary": "Unisciti alla Beta Chiusa (Android / Wear OS)", "cta_secondary": "Press &amp; Creator Kit", "trust_offline": "100% Offline", "trust_ads": "Zero Pubblicità", "trust_act1": "Atto 1 Gratis", "trust_sync": "Sync Telefono + Orologio", "term_station": "[STAZIONE] RISERVA VITALE CRITICA. ENERGIA PORTANTE ESAURITA.", "term_leo": "&ldquo;Se qualcuno legge questa banda—non chiudere la linea. Ogni impulso che mandi mi regala un'altra ora.&rdquo;", "term_choice_a": "APRI IL REGISTRO", "term_choice_b": "RESTA AL BUIO", "feat_eyebrow": "01 // HARDWARE COME NARRAZIONE", "feat_h2": "Pensato per camminare davvero, non per il grinding", "feat1_title": "Telefono Standalone + Wear OS", "feat1_body": "Gioca tutta la stagione su uno smartphone Android compatibile con widget OLED—oppure abbina il tuo smartwatch Wear OS per feedback rotativo, complicazione e Tile nativo.", "feat2_title": "Leo ti risponde", "feat2_body": "Una sceneggiatura sci-fi completa in 3 atti e 10 lingue con 14 scelte binarie che Leo ricorda giorni dopo—fino a un finale di lancio deciso da te.", "feat3_title": "6 Strumenti Tattili", "feat3_body": "Decifra i segnali con Blocco Armonico, Intercettore Morse, Schema Eco, Picco Impulso, Scudo Raffica e Allinea Fase—stile OLED puro #000000 a basso consumo.", "price_eyebrow": "02 // PROMESSA INDIE ETICA", "price_h2": "Zero Pubblicità. Zero Abbonamenti. Zero Vendita Passi.", "price1_title": "Atto 1: FARO — GRATIS", "price1_body": "Gioca tutto l'Atto 1, finale incluso, gratis e senza pubblicità. I tuoi passi continuano a essere conteggiati anche al termine dell'Atto 1, se scegli di aspettare prima di sbloccare il resto.", "price2_title": "Stagione 1 Completa (€5,99) · Supporter (€9,99)", "price2_body": "Un acquisto unico sblocca Atti 2 &amp; 3, doppi finali, Epilogo e Archivio Lore sia su telefono sia su Wear OS. La Supporter aggiunge i temi CRT fosforo verde e ambra.", "press_eyebrow": "03 // SCHEDA STAMPA &amp; CREATOR", "press_h2": "Press Kit &amp; Contatti Media", "press_title_k": "Titolo", "press_dev_k": "Sviluppo", "press_dev_v": "Sviluppatore Indipendente Solo", "press_plat_k": "Piattaforme", "press_lang_k": "Lingue", "press_lang_v": "10 Lingue: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — parità completa di storia e UI", "press_price_k": "Prezzo", "press_priv_k": "Privacy", "press_priv_v": "Zero dati raccolti, zero SDK di tracciamento, zero account", "press_contact_k": "Stampa / Codici Recensione", "footer_privacy": "Informativa Privacy", "footer_terms": "Termini di Servizio", "footer_back": "Torna a Orbit 400"}, "ja": {"nav_features": "特徴", "nav_pricing": "誠実な料金", "nav_press": "プレスキット", "nav_privacy": "プライバシー", "hero_eyebrow": "SAT-04 // 高度400 KM · ANDROID &amp; WEAR OS", "hero_h1": "あなたの足音が、<span>彼の酸素になる。</span>", "hero_lead": "AndroidスマートフォンとWear OSスマートウォッチ向けにネイティブ開発された、完全オフライン・リアルタイムSFサバイバルスリラー。歩いて途切れかけの軌道無線を動かし、信号を復号し、全3幕の物語を通じてレオを生き延びさせろ。", "cta_primary": "クローズドベータに参加 (Android / Wear OS)", "cta_secondary": "プレス＆クリエイターキット", "trust_offline": "100%オフライン", "trust_ads": "広告なし", "trust_act1": "第1幕無料", "trust_sync": "スマホ＋ウォッチ同期", "term_station": "[STATION] // 生命維持予備が危険水準。搬送波電力が枯渇。", "term_leo": "&ldquo;誰かこの帯域を聴いてるなら――回線を切るな。お前が送るパルス1回で、俺はあと1時間生きられる。&rdquo;", "term_choice_a": "名簿を開く", "term_choice_b": "沈黙を保つ", "feat_eyebrow": "01 // ハードウェア即フィクション", "feat_h2": "果てしない作業ではなく、現実の歩行のために", "feat1_title": "スマホ単体 ＋ Wear OS", "feat1_body": "OLEDホームウィジェット付きの対応Androidスマホで全編をプレイ。Wear OSウォッチと連携すれば、回転触覚操作、コンプリケーション、ネイティブWearタイルも利用できます。", "feat2_title": "レオが返事をする", "feat2_body": "10言語対応・全3幕のSF脚本。レオが数日後に記憶している14の二択アップリンク選択が、あなた自身の決断で動く打ち上げクライマックスへと収束します。", "feat3_title": "6種の触覚計器", "feat3_body": "ハーモニック・ロック、モールス傍受機、エコー・パターン、パルス・サージ、バースト・シールド、フェーズ・アラインで信号を解読。現実のバッテリー消費に配慮した純黒#000000 OLED設計。", "price_eyebrow": "02 // 誠実なインディーの約束", "price_h2": "広告なし。サブスクなし。歩数販売なし。", "price1_title": "第1幕：BEACON — 無料", "price1_body": "第1幕を最終話まで、完全無料・広告なしでプレイ可能。残りのシーズンをアンロックするまで待っている間も、第1幕の終了時点であなたの歩数はカウントされ続けます。", "price2_title": "シーズン1完全版 (€5.99) · サポーター (€9.99)", "price2_body": "一度きりの購入で、第2・第3幕、2種類のエンディング、エピローグ、機密アーカイブをスマホとWear OSウォッチの両方で解放。サポーター版は蛍光グリーン＆アンバーのCRTテーマ付き。", "press_eyebrow": "03 // プレス＆クリエイター向けファクトシート", "press_h2": "プレスキット＆メディア連絡先", "press_title_k": "タイトル", "press_dev_k": "開発", "press_dev_v": "個人インディー開発者", "press_plat_k": "プラットフォーム", "press_lang_k": "対応言語", "press_lang_v": "10言語：EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — 物語＆UI完全対応", "press_price_k": "価格", "press_priv_k": "プライバシー", "press_priv_v": "データ収集ゼロ、追跡SDKゼロ、アカウント不要", "press_contact_k": "プレス／レビューコード", "footer_privacy": "プライバシーポリシー", "footer_terms": "利用規約", "footer_back": "Orbit 400へ戻る"}, "ko": {"nav_features": "특징", "nav_pricing": "수익 모델", "nav_press": "프레스 킷", "nav_privacy": "개인정보", "hero_eyebrow": "SAT-04 // 고도 400 KM · ANDROID &amp; WEAR OS", "hero_h1": "당신의 발걸음이 <span>그의 산소입니다.</span>", "hero_lead": "Android 스마트폰과 Wear OS 스마트워치를 위해 네이티브로 제작된 오프라인 우선 실시간 SF 생존 스릴러. 걸어서 꺼져가는 궤도 무전기에 전력을 보내고, 신호를 해독하며, 3막의 이야기 속에서 레오를 살리세요.", "cta_primary": "비공개 베타 참여 (Android / Wear OS)", "cta_secondary": "프레스 &amp; 크리에이터 킷", "trust_offline": "100% 오프라인", "trust_ads": "광고 없음", "trust_act1": "1막 무료", "trust_sync": "폰 + 워치 동기화", "term_station": "[STATION] 생명 유지 예비량 위태로움. 반송파 전력 고갈.", "term_leo": "&ldquo;누구든 이 주파수를 보고 있다면—끊지 마세요. 보내주시는 펄스 하나가 저한테 한 시간을 더 벌어줘요.&rdquo;", "term_choice_a": "명단 열기", "term_choice_b": "침묵 유지", "feat_eyebrow": "01 // 이야기가 되는 하드웨어", "feat_h2": "끝없는 반복이 아닌, 진짜 걸음을 위한 설계", "feat1_title": "스마트폰 단독 + Wear OS", "feat1_body": "OLED 홈 위젯이 지원되는 Android 스마트폰만으로 시즌 전체를 플레이하거나, Wear OS 워치를 연동해 회전 햅틱, 워치 페이스 컴플리케이션, 네이티브 Wear 타일을 경험하세요.", "feat2_title": "레오가 직접 답합니다", "feat2_body": "10개 언어로 완성된 3막 SF 각본과 14개의 이진 업링크 선택지. 레오는 며칠 뒤에도 당신의 선택을 기억하며, 결국 플레이어가 이끄는 발사 피날레로 이어집니다.", "feat3_title": "6종의 햅틱 해독 장비", "feat3_body": "하모닉 록, 모스 인터셉터, 에코 패턴, 펄스 서지, 버스트 실드, 위상 정렬로 신호를 해독하세요. 실제 배터리 수명을 고려한 순수 #000000 OLED 설계입니다.", "price_eyebrow": "02 // 윤리적 인디의 약속", "price_h2": "광고 없음. 구독 없음. 걸음 판매 없음.", "price1_title": "1막: 비콘 — 무료", "price1_body": "피날레를 포함한 1막 전체를 광고 없이 무료로 즐기세요. 1막이 끝난 뒤 바로 잠금 해제하지 않아도 걸음 수는 계속 정상적으로 기록됩니다.", "price2_title": "시즌 1 전체 (€5.99) · 서포터 (€9.99)", "price2_body": "단 한 번의 구매로 2·3막, 멀티 엔딩, 에필로그, 로어 아카이브를 스마트폰과 Wear OS 워치 모두에서 해제합니다. 서포터 에디션에는 인광 그린 &amp; 앰버 CRT 테마가 포함됩니다.", "press_eyebrow": "03 // 프레스 &amp; 크리에이터 팩트 시트", "press_h2": "프레스 킷 &amp; 미디어 문의", "press_title_k": "제목", "press_dev_k": "개발자", "press_dev_v": "독립 1인 개발자", "press_plat_k": "플랫폼", "press_lang_k": "지원 언어", "press_lang_v": "10개 언어: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — 전체 스토리 &amp; UI 지원", "press_price_k": "가격", "press_priv_k": "개인정보 보호", "press_priv_v": "데이터 수집 없음, 추적 SDK 없음, 계정 없음", "press_contact_k": "프레스 / 리뷰 코드 문의", "footer_privacy": "개인정보 처리방침", "footer_terms": "서비스 이용약관", "footer_back": "Orbit 400으로 돌아가기"}, "zh-CN": {"nav_features": "游戏特色", "nav_pricing": "良心定价", "nav_press": "媒体资料包", "nav_privacy": "隐私政策", "hero_eyebrow": "SAT-04 // 400 KM 轨道高度 · ANDROID &amp; WEAR OS", "hero_h1": "你的脚步就是<span>他的氧气。</span>", "hero_lead": "一款离线优先、实时推进的科幻生存惊悚游戏，原生专为 Android 手机与 Wear OS 智能手表打造。用行走为濒临熄灭的轨道电台供能，破译轨道信号，在三幕故事中保住里奥的性命。", "cta_primary": "加入封闭测试 (Android / Wear OS)", "cta_secondary": "媒体与创作者资料包", "trust_offline": "100% 离线", "trust_ads": "零广告", "trust_act1": "第一幕免费", "trust_sync": "手机+手表同步", "term_station": "[空间站] 维生储备告急。载波能量已耗尽。", "term_leo": "&ldquo;如果有人在监听这个频段——别断开载波。你发来的每一次脉冲，都能为我多换一小时。&rdquo;", "term_choice_a": "打开舱单", "term_choice_b": "保持静默", "feat_eyebrow": "01 // 硬件即叙事", "feat_h2": "为真实行走而生，拒绝无尽肝度", "feat1_title": "手机独立版 + Wear OS", "feat1_body": "在兼容的 Android 手机上通过 OLED 桌面小组件畅玩完整赛季——或配对 Wear OS 手表，体验表冠触觉反馈、表盘复杂功能与原生 Wear 磁贴。", "feat2_title": "里奥会真正回应你", "feat2_body": "支持10种语言的完整三幕科幻剧本，包含14个二选一上行抉择——里奥会在数日后铭记你的决定，并通向由你主导的发射终局。", "feat3_title": "6款触觉仪器", "feat3_body": "使用谐波锁定、莫尔斯截获、回波阵列、脉冲涌流、突波护盾与相位校准破译信号——纯黑 #000000 OLED 工艺，严守真实续航预算。", "price_eyebrow": "02 // 独立良心承诺", "price_h2": "零广告。零订阅。零步数售卖。", "price1_title": "第一幕：信标 — 免费", "price1_body": "免费且无广告畅玩整个第一幕（含幕终高潮）。即使你暂不解锁后续章节，在第一幕结束后你的步数仍会继续累计。", "price2_title": "完整第一季 (€5.99) · 支持者版 (€9.99)", "price2_body": "一次买断即可同时在手机与 Wear OS 手表解锁第二、三幕、双结局、尾声与机密档案库。支持者版额外赠送荧光绿与琥珀 CRT 主题。", "press_eyebrow": "03 // 媒体与创作者资料表", "press_h2": "媒体资料包与联系", "press_title_k": "游戏名称", "press_dev_k": "开发者", "press_dev_v": "独立单人开发者", "press_plat_k": "支持平台", "press_lang_k": "支持语言", "press_lang_v": "10种语言：EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — 完整剧情与界面同步", "press_price_k": "定价", "press_priv_k": "隐私保护", "press_priv_v": "零数据收集、零追踪 SDK、零账号", "press_contact_k": "媒体 / 评测码联系", "footer_privacy": "隐私政策", "footer_terms": "服务条款", "footer_back": "返回 Orbit 400"}, "pl": {"nav_features": "Funkcje", "nav_pricing": "Etyczny model", "nav_press": "Press Kit", "nav_privacy": "Prywatność", "hero_eyebrow": "SAT-04 // 400 KM WYSOKOŚCI · ANDROID &amp; WEAR OS", "hero_h1": "TWOJE KROKI TO <span>JEGO TLEN.</span>", "hero_lead": "Działający offline thriller survivalowy sci-fi w czasie rzeczywistym, stworzony natywnie dla telefonów Android i smartwatchy Wear OS. Idź, by zasilać gasnące radio orbitalne, odszyfrowywać sygnały z orbity i utrzymać Leo przy życiu przez trzyaktową opowieść.", "cta_primary": "Dołącz do zamkniętej bety (Android / Wear OS)", "cta_secondary": "Zestaw prasowy i dla twórców", "trust_offline": "100% Offline", "trust_ads": "Zero reklam", "trust_act1": "Akt 1 za darmo", "trust_sync": "Synchronizacja Telefon + Zegarek", "term_station": "[STACJA] REZERWA PODTRZYMYWANIA ŻYCIA KRYTYCZNA. MOC NOŚNEJ WYCZERPANA.", "term_leo": "&ldquo;Jeśli ktoś słucha tego pasma — nie przerywaj łącza. Każdy wysłany impuls kupuje mi kolejną godzinę.&rdquo;", "term_choice_a": "OTWÓRZ LISTĘ", "term_choice_b": "ZOSTAŃ W CIENIU", "feat_eyebrow": "01 // SPRZĘT JAKO FIKCJA", "feat_h2": "Stworzona do prawdziwego chodzenia, nie do grindu", "feat1_title": "Samodzielny telefon + Wear OS", "feat1_body": "Przejdź cały sezon na zgodnym telefonie Android z widżetem OLED na ekranie głównym — lub sparuj zegarek Wear OS, by korzystać z obrotowej haptyki, komplikacji tarczy i natywnego kafelka.", "feat2_title": "Leo odpowiada", "feat2_body": "Pełny, trzyaktowy scenariusz sci-fi w 10 językach z 14 binarnymi decyzjami radiowymi, które Leo pamięta po dniach — zakończony finałem startu zależnym od ciebie.", "feat3_title": "6 haptycznych instrumentów", "feat3_body": "Łam sygnały za pomocą Blokady Harmonicznej, Przechwytywacza Morse'a, Wzorca Echa, Skoku Impulsu, Tarczy Serii i Wyrównania Fazy — czysty interfejs OLED #000000 stworzony z myślą o baterii.", "price_eyebrow": "02 // ETYCZNA OBIETNICA INDIE", "price_h2": "Zero reklam. Zero subskrypcji. Zero sprzedawania kroków.", "price1_title": "Akt 1: SYGNAŁ — ZA DARMO", "price1_body": "Zagraj w cały Akt 1, łącznie z jego finałem, za darmo i bez reklam. Twoje kroki nie przestają się liczyć na końcu Aktu 1, nawet jeśli zaczekasz z odblokowaniem reszty sezonu.", "price2_title": "Pełny Sezon 1 (5,99 €) · Wspierający (9,99 €)", "price2_body": "Jednorazowy zakup odblokowuje Akty 2 i 3, dwa zakończenia, Epilog oraz Archiwum Akt na telefonie i zegarku Wear OS. Edycja Wspierającego dodaje motywy CRT w kolorze zielonego i bursztynowego fosforu.", "press_eyebrow": "03 // KARTA INFORMACYJNA DLA PRASY I TWÓRCÓW", "press_h2": "Press Kit i kontakt dla mediów", "press_title_k": "Tytuł", "press_dev_k": "Twórca", "press_dev_v": "Niezależny twórca solo", "press_plat_k": "Platformy", "press_lang_k": "Języki", "press_lang_v": "10 języków: EN, ES, PT-BR, DE, FR, IT, JA, KO, ZH-CN, PL — pełna zgodność fabuły i interfejsu", "press_price_k": "Cena", "press_priv_k": "Prywatność", "press_priv_v": "Zero zbieranych danych, zero SDK śledzących, zero kont", "press_contact_k": "Prasa / Kody recenzenckie", "footer_privacy": "Polityka prywatności", "footer_terms": "Regulamin", "footer_back": "Wróć do Orbit 400"}};
+    const TITLES = {"en": "Orbit 400 — Your Footsteps Are His Oxygen", "es": "Orbit 400 — Tus pasos son su oxígeno", "pt-BR": "Orbit 400 — Seus Passos São o Oxigênio Dele", "de": "Orbit 400 — Deine Schritte sind sein Sauerstoff", "fr": "Orbit 400 — Vos pas sont son oxygène", "it": "Orbit 400 — I tuoi passi sono il suo ossigeno", "ja": "Orbit 400 — あなたの足音が、彼の酸素になる", "ko": "Orbit 400 — 당신의 발걸음이 그의 산소입니다", "zh-CN": "Orbit 400 — 你的脚步就是他的氧气", "pl": "Orbit 400 — Twoje kroki to jego tlen"};
+    
+    const SUPPORTED_LANGS = ["en", "es", "pt-BR", "de", "fr", "it", "ja", "ko", "zh-CN", "pl"];
+    function detectLang() {
+      const saved = localStorage.getItem('orbit400_lang');
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+      const nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('pt')) return SUPPORTED_LANGS.includes('pt-BR') ? 'pt-BR' : 'en';
+      if (nav.startsWith('zh')) return SUPPORTED_LANGS.includes('zh-CN') ? 'zh-CN' : 'en';
+      const prefix = nav.split('-')[0];
+      return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
+    }
+
     function setLang(lang) {
-      document.querySelectorAll('[data-' + lang + ']').forEach(function (el) {
-        el.innerHTML = el.getAttribute('data-' + lang);
+      if (!I18N[lang]) lang = 'en';
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k] !== undefined) el.innerHTML = dict[k];
       });
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.title = TITLES[lang] || TITLES.en;
       document.documentElement.lang = lang;
+      const sel = document.getElementById('lang-select');
+      if (sel) sel.value = lang;
+      localStorage.setItem('orbit400_lang', lang);
     }
-    if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
-      setLang('es');
-    }
+    setLang(detectLang());
   </script>
 </body>
 </html>

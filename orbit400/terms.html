@@ -113,6 +113,19 @@
       flex-wrap: wrap;
       gap: 10px;
     }
+  
+    .lang-select {
+      background: #000000;
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      padding: 6px 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .lang-select:focus { outline: 1px solid var(--amber); }
+
   </style>
 </head>
 <body>
@@ -120,133 +133,482 @@
     <header class="topbar">
       <div>
         <div class="eyebrow">SAT-04 // OPERATOR LICENSE &amp; TERMS</div>
-        <h1>Orbit 400 — Terms of Service</h1>
+        <h1 id="page-h1">Orbit 400 — Terms of Service</h1>
       </div>
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
-        <button id="btn-es" onclick="setLang('es')">ES</button>
-      </div>
+      <select id="lang-select" class="lang-select" aria-label="Language" onchange="setLang(this.value)">
+          <option value="en">EN · English</option>
+          <option value="es">ES · Español</option>
+          <option value="pt-BR">PT-BR · Português (BR)</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="fr">FR · Français</option>
+          <option value="it">IT · Italiano</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="ko">KO · 한국어</option>
+          <option value="zh-CN">ZH-CN · 简体中文</option>
+          <option value="pl">PL · Polski</option>
+      </select>
     </header>
-
-    <!-- ENGLISH -->
     <section id="content-en">
-      <p class="meta">Effective Date: 2026-11-26 · Publisher: AImagination Studio · Package: com.aimagination.orbit400</p>
-
-      <div class="card amber">
-        <h2>Summary</h2>
-        <p><strong>Orbit 400</strong> is an offline narrative walking-survival game for Android Phones and Wear OS smartwatches published by <strong>AImagination Studio</strong>. By downloading or playing Orbit 400, you agree to these Terms of Service.</p>
-      </div>
-
-      <div class="card">
-        <h2>1. Personal License &amp; Intellectual Property</h2>
-        <p>AImagination Studio grants you a personal, non-exclusive, non-transferable, revocable license to install and play Orbit 400 on compatible Android and Wear OS devices that you own or control, for personal, non-commercial entertainment.</p>
-        <p>All game code, narrative scripts, artwork, UI designs, audio/haptic patterns, and trademarks remain the exclusive property of AImagination Studio. You are warmly encouraged to share gameplay screenshots, videos, and in-game Telemetry Cards on social platforms.</p>
-      </div>
-
-      <div class="card">
-        <h2>2. In-App Purchases, Pricing &amp; Refunds</h2>
-        <ul>
-          <li><strong>Act 1 Free Access:</strong> Act 1 of Orbit 400 is playable free of charge with zero advertisements.</li>
-          <li><strong>Optional One-Time Unlocks:</strong> You may optionally purchase permanent digital unlocks (such as <em>Season 1 Full Unlock</em> or <em>Supporter Edition</em>) via <strong>Google Play Billing</strong>. One purchase unlocks eligible content across both your Android phone and paired Wear OS watch signed into the same Google Play account.</li>
-          <li><strong>Billing &amp; Refunds:</strong> All payments, taxes/VAT, purchase restorations, and refund requests are processed directly by Google Play under the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a> and Google Play's statutory consumer refund policies (including EEA/UK consumer rights).</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>3. Real-World Walking Safety &amp; Not Medical Advice</h2>
-        <ul>
-          <li><strong>Stay Aware of Your Surroundings:</strong> Orbit 400 converts your real-world footsteps into in-game energy. Never interact with your phone or watch screen while crossing streets, driving, cycling, or navigating hazards. Always obey local pedestrian and traffic laws.</li>
-          <li><strong>Entertainment Only (Not a Health/Medical App):</strong> Orbit 400 is a work of interactive science fiction. It does not provide medical, clinical, or fitness advice, and you can pause gameplay at any time using the free in-game <em>Go Dark</em> feature. Walk only within your comfortable physical limits.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>4. Offline Storage &amp; Updates</h2>
-        <p>Because Orbit 400 operates offline without cloud accounts, your game progress is stored locally on your device(s). Uninstalling the app or wiping device data without a paired device backup may reset local story progress, though any Google Play purchases can always be restored via <em>Restore Uplink</em>.</p>
-      </div>
-
-      <div class="card">
-        <h2>5. Warranty Disclaimer &amp; Governing Law</h2>
-        <p>Orbit 400 is provided "as is" to the fullest extent permitted by applicable law, without overriding any mandatory statutory consumer rights you hold under European Union, Spanish, or local consumer protection laws.</p>
-      </div>
-
-      <div class="card">
-        <h2>6. Contact &amp; Developer Support</h2>
-        <p>For customer support, bug reports, or questions regarding these Terms:</p>
-        <p><strong>Publisher:</strong> AImagination Studio (Madrid, Spain)<br />
-        <strong>Support Email:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
-        <strong>Privacy Policy:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
-      </div>
+<p class="meta">Effective Date: 2026-11-26 · Publisher: AImagination Studio · Package: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Summary</h2>
+  <p><strong>Orbit 400</strong> is an offline narrative walking-survival game for Android Phones and Wear OS smartwatches published by <strong>AImagination Studio</strong>. By downloading or playing Orbit 400, you agree to these Terms of Service.</p>
+</div>
+<div class="card">
+  <h2>1. Personal License &amp; Intellectual Property</h2>
+  <p>AImagination Studio grants you a personal, non-exclusive, non-transferable, revocable license to install and play Orbit 400 on compatible Android and Wear OS devices that you own or control, for personal, non-commercial entertainment.</p>
+  <p>All game code, narrative scripts, artwork, UI designs, audio/haptic patterns, and trademarks remain the exclusive property of AImagination Studio. You are warmly encouraged to share gameplay screenshots, videos, and in-game Telemetry Cards on social platforms.</p>
+</div>
+<div class="card">
+  <h2>2. In-App Purchases, Pricing &amp; Refunds</h2>
+  <ul>
+    <li><strong>Act 1 Free Access:</strong> Act 1 of Orbit 400 is playable free of charge with zero advertisements.</li>
+    <li><strong>Optional One-Time Unlocks:</strong> You may optionally purchase permanent digital unlocks (such as <em>Season 1 Full Unlock</em> or <em>Supporter Edition</em>) via <strong>Google Play Billing</strong>. One purchase unlocks eligible content across both your Android phone and paired Wear OS watch signed into the same Google Play account.</li>
+    <li><strong>Billing &amp; Refunds:</strong> All payments, taxes/VAT, purchase restorations, and refund requests are processed directly by Google Play under the <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a> and Google Play's statutory consumer refund policies (including EEA/UK consumer rights).</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Real-World Walking Safety &amp; Not Medical Advice</h2>
+  <ul>
+    <li><strong>Stay Aware of Your Surroundings:</strong> Orbit 400 converts your real-world footsteps into in-game energy. Never interact with your phone or watch screen while crossing streets, driving, cycling, or navigating hazards. Always obey local pedestrian and traffic laws.</li>
+    <li><strong>Entertainment Only (Not a Health/Medical App):</strong> Orbit 400 is a work of interactive science fiction. It does not provide medical, clinical, or fitness advice, and you can pause gameplay at any time using the free in-game <em>Go Dark</em> feature. Walk only within your comfortable physical limits.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Offline Storage &amp; Updates</h2>
+  <p>Because Orbit 400 operates offline without cloud accounts, your game progress is stored locally on your device(s). Uninstalling the app or wiping device data without a paired device backup may reset local story progress, though any Google Play purchases can always be restored via <em>Restore Uplink</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Warranty Disclaimer &amp; Governing Law</h2>
+  <p>Orbit 400 is provided "as is" to the fullest extent permitted by applicable law, without overriding any mandatory statutory consumer rights you hold under European Union, Spanish, or local consumer protection laws.</p>
+</div>
+<div class="card">
+  <h2>6. Contact &amp; Developer Support</h2>
+  <p>For customer support, bug reports, or questions regarding these Terms:</p>
+  <p><strong>Publisher:</strong> AImagination Studio (Madrid, Spain)<br />
+  <strong>Support Email:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Privacy Policy:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
     </section>
-
-    <!-- ESPAÑOL -->
     <section id="content-es" class="hidden">
-      <p class="meta">Fecha de entrada en vigor: 26/11/2026 · Editor: AImagination Studio · Paquete: com.aimagination.orbit400</p>
-
-      <div class="card amber">
-        <h2>Resumen</h2>
-        <p><strong>Orbit 400</strong> es un juego narrativo de supervivencia al caminar 100% offline para teléfonos Android y relojes Wear OS publicado por <strong>AImagination Studio</strong>. Al descargar o jugar a Orbit 400, aceptas estos Términos del Servicio.</p>
-      </div>
-
-      <div class="card">
-        <h2>1. Licencia Personal y Propiedad Intelectual</h2>
-        <p>AImagination Studio te concede una licencia personal, no exclusiva, intransferible y revocable para instalar y jugar a Orbit 400 en los dispositivos Android y Wear OS compatibles que poseas o controles, para tu entretenimiento personal y no comercial.</p>
-        <p>Todo el código, guion narrativo, diseño visual, patrones hápticos y marcas pertenecen a AImagination Studio. Te animamos libremente a compartir capturas, vídeos de gameplay y Tarjetas de Telemetría del juego en redes sociales.</p>
-      </div>
-
-      <div class="card">
-        <h2>2. Compras Integradas, Precios y Reembolsos</h2>
-        <ul>
-          <li><strong>Acto 1 Gratuito:</strong> El Acto 1 de Orbit 400 es completamente gratuito y sin anuncios.</li>
-          <li><strong>Desbloqueos Únicos Opcionales:</strong> Puedes adquirir compras digitales permanentes (como el <em>Desbloqueo Completo de la Temporada 1</em> o la <em>Edición Supporter</em>) a través de <strong>Google Play Billing</strong>. Una sola compra desbloquea el contenido tanto en tu teléfono Android como en tu reloj Wear OS vinculado con la misma cuenta de Google Play.</li>
-          <li><strong>Pagos y Reembolsos:</strong> Todos los cobros, impuestos (IVA), restauraciones de compras y solicitudes de reembolso son gestionados directamente por Google Play conforme a las <a href="https://play.google.com/intl/es_es/about/play-terms/" target="_blank" rel="noopener">Condiciones del Servicio de Google Play</a> y la normativa europea/española de protección al consumidor.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>3. Seguridad Vial al Caminar y Aviso No Médico</h2>
-        <ul>
-          <li><strong>Presta Atención a tu Entorno:</strong> Orbit 400 convierte tus pasos reales en energía dentro del juego. No mires ni manipules la pantalla del móvil o del reloj al cruzar calles, conducir o caminar por zonas de riesgo.</li>
-          <li><strong>Solo Entretenimiento (No es una App Médica):</strong> Orbit 400 es una obra de ciencia ficción interactiva; no ofrece asesoramiento médico ni deportivo, y puedes pausar la partida gratis en cualquier momento mediante el modo <em>Modo Silencio (Go Dark)</em>.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>4. Guardado Local</h2>
-        <p>Al funcionar 100% offline sin cuentas en servidores externos, tu partida se almacena localmente en tu dispositivo. Desinstalar la app o borrar los datos sin tener otro dispositivo sincronizado puede reiniciar el progreso local, aunque las compras realizadas en Google Play pueden restaurarse siempre desde el juego.</p>
-      </div>
-
-      <div class="card">
-        <h2>5. Garantías y Legislación Aplicable</h2>
-        <p>Orbit 400 se ofrece tal cual en la medida permitida por la ley aplicable, respetando siempre todos los derechos legales irrenunciables que te corresponden como consumidor según la normativa española y de la Unión Europea.</p>
-      </div>
-
-      <div class="card">
-        <h2>6. Contacto y Soporte</h2>
-        <p>Para soporte técnico, consultas o reclamaciones:</p>
-        <p><strong>Editor:</strong> AImagination Studio (Madrid, España)<br />
-        <strong>Correo de soporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
-        <strong>Política de Privacidad:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
-      </div>
+<p class="meta">Fecha de entrada en vigor: 2026-11-26 · Editor: AImagination Studio · Paquete: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Resumen</h2>
+  <p><strong>Orbit 400</strong> es un juego narrativo de supervivencia a pie sin conexión para teléfonos Android y relojes Wear OS publicado por <strong>AImagination Studio</strong>. Al descargar o jugar a Orbit 400, aceptas estos Términos de servicio.</p>
+</div>
+<div class="card">
+  <h2>1. Licencia personal y propiedad intelectual</h2>
+  <p>AImagination Studio te concede una licencia personal, no exclusiva, intransferible y revocable para instalar y jugar a Orbit 400 en dispositivos Android y Wear OS compatibles de tu propiedad o bajo tu control, para entretenimiento personal y no comercial.</p>
+  <p>Todo el código del juego, guiones narrativos, arte, diseños de interfaz, patrones de audio/hápticos y marcas registradas siguen siendo propiedad exclusiva de AImagination Studio. Te animamos a compartir capturas, vídeos y Tarjetas de Telemetría del juego en redes sociales.</p>
+</div>
+<div class="card">
+  <h2>2. Compras en la app, precios y reembolsos</h2>
+  <ul>
+    <li><strong>Acceso gratuito al Acto 1:</strong> el Acto 1 de Orbit 400 es jugable gratis y sin anuncios.</li>
+    <li><strong>Desbloqueos únicos opcionales:</strong> puedes adquirir de forma opcional desbloqueos digitales permanentes (como <em>Temporada 1 completa</em> o la <em>Edición Supporter</em>) mediante <strong>Google Play Billing</strong>. Una sola compra desbloquea el contenido elegible tanto en tu teléfono Android como en tu reloj Wear OS vinculado con la misma cuenta de Google Play.</li>
+    <li><strong>Facturación y reembolsos:</strong> todos los pagos, impuestos/IVA, restauraciones de compra y solicitudes de reembolso son procesados directamente por Google Play según los <a href="https://play.google.com/intl/es/about/play-terms/" target="_blank" rel="noopener">Términos de servicio de Google Play</a> y las políticas legales de reembolso de Google Play (incluidos los derechos del consumidor del EEE y Reino Unido).</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Seguridad al caminar y aviso no médico</h2>
+  <ul>
+    <li><strong>Mantén la atención en tu entorno:</strong> Orbit 400 convierte tus pasos reales en energía dentro del juego. Nunca interactúes con la pantalla de tu teléfono o reloj al cruzar calles, conducir, ir en bicicleta o atravesar zonas peligrosas. Respeta siempre las normas locales de tráfico y peatones.</li>
+    <li><strong>Solo entretenimiento (no es una app médica ni de salud):</strong> Orbit 400 es una obra de ciencia ficción interactiva. No ofrece asesoramiento médico, clínico ni de entrenamiento físico, y puedes pausar la partida en cualquier momento con la función gratuita <em>Apagón</em>. Camina siempre dentro de tus límites físicos.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Almacenamiento sin conexión y actualizaciones</h2>
+  <p>Dado que Orbit 400 funciona sin conexión y sin cuentas en la nube, tu progreso se guarda de forma local en tus dispositivos. Desinstalar la app o borrar sus datos sin una copia en un dispositivo vinculado puede reiniciar el progreso local, aunque las compras de Google Play siempre pueden restaurarse mediante <em>Restaurar enlace</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Exención de garantías y ley aplicable</h2>
+  <p>Orbit 400 se ofrece "tal cual" en la máxima medida permitida por la ley aplicable, sin anular ningún derecho legal obligatorio que te corresponda como persona consumidora en virtud de la normativa de la Unión Europea, España o tu legislación local.</p>
+</div>
+<div class="card">
+  <h2>6. Contacto y soporte</h2>
+  <p>Para atención al cliente, reportes de errores o consultas sobre estos Términos:</p>
+  <p><strong>Editor:</strong> AImagination Studio (Madrid, España)<br />
+  <strong>Correo de soporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Política de privacidad:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
     </section>
-
+    <section id="content-pt-BR" class="hidden">
+<p class="meta">Vigência: 26/11/2026 · Publicadora: AImagination Studio · Pacote: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Resumo</h2>
+  <p>O <strong>Orbit 400</strong> é um jogo narrativo offline de sobrevivência e caminhada para celulares Android e smartwatches Wear OS, publicado pela <strong>AImagination Studio</strong>. Ao baixar ou jogar o Orbit 400, você concorda com estes Termos de Serviço.</p>
+</div>
+<div class="card">
+  <h2>1. Licença Pessoal e Propriedade Intelectual</h2>
+  <p>A AImagination Studio concede a você uma licença pessoal, não exclusiva, intransferível e revogável para instalar e jogar o Orbit 400 em dispositivos Android e Wear OS compatíveis de sua propriedade ou sob seu controle, para entretenimento pessoal e não comercial.</p>
+  <p>Todo o código do jogo, roteiros narrativos, artes, interfaces, padrões sonoros/táteis e marcas pertencem exclusivamente à AImagination Studio. Incentivamos você a compartilhar capturas de tela, vídeos de gameplay e Cartões de Telemetria nas redes sociais.</p>
+</div>
+<div class="card">
+  <h2>2. Compras no App, Preços e Reembolsos</h2>
+  <ul>
+    <li><strong>Acesso Gratuito ao Ato 1:</strong> O Ato 1 do Orbit 400 pode ser jogado gratuitamente e sem anúncios.</li>
+    <li><strong>Desbloqueios Únicos Opcionais:</strong> Você pode adquirir opcionalmente desbloqueios digitais permanentes (como o <em>Desbloqueio Completo da Temporada 1</em> ou a <em>Edição Apoiador</em>) via <strong>Google Play Billing</strong>. Uma única compra libera o conteúdo elegível tanto no celular Android quanto no relógio Wear OS pareado com a mesma conta Google Play.</li>
+    <li><strong>Cobrança e Reembolsos:</strong> Todos os pagamentos, impostos, restaurações de compra e pedidos de reembolso são processados diretamente pelo Google Play, de acordo com os <a href="https://play.google.com/intl/pt-BR_br/about/play-terms/" target="_blank" rel="noopener">Termos de Serviço do Google Play</a> e as políticas legais de reembolso do consumidor.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Segurança ao Caminhar e Aviso Não Médico</h2>
+  <ul>
+    <li><strong>Fique Atento ao Ambiente:</strong> O Orbit 400 converte seus passos reais em energia no jogo. Nunca interaja com a tela do celular ou do relógio ao atravessar ruas, dirigir, pedalar ou enfrentar obstáculos. Respeite sempre as leis locais de trânsito e pedestres.</li>
+    <li><strong>Apenas Entretenimento (Não é um App Médico):</strong> O Orbit 400 é uma obra de ficção científica interativa. Ele não oferece orientação médica, clínica ou de condicionamento físico, e você pode pausar o jogo a qualquer momento com o recurso gratuito <em>Apagão</em>. Caminhe sempre dentro dos seus limites físicos.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Armazenamento Offline e Atualizações</h2>
+  <p>Como o Orbit 400 funciona offline sem contas na nuvem, seu progresso fica salvo localmente no(s) seu(s) dispositivo(s). Desinstalar o app ou limpar os dados sem um backup em dispositivo pareado pode apagar o progresso local da história, mas qualquer compra no Google Play pode ser restaurada a qualquer momento em <em>Restaurar Conexão</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Isenção de Garantias e Lei Aplicável</h2>
+  <p>O Orbit 400 é fornecido "no estado em que se encontra", na máxima extensão permitida pela lei aplicável, sem anular os direitos obrigatórios do consumidor previstos nas leis locais de proteção ao consumidor, da União Europeia ou da Espanha.</p>
+</div>
+<div class="card">
+  <h2>6. Contato e Suporte</h2>
+  <p>Para suporte, relatos de erro ou dúvidas sobre estes Termos:</p>
+  <p><strong>Publicadora:</strong> AImagination Studio (Madri, Espanha)<br />
+  <strong>E-mail de Suporte:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Política de Privacidade:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-de" class="hidden">
+<p class="meta">Stand: 26.11.2026 · Herausgeber: AImagination Studio · Paket: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Zusammenfassung</h2>
+  <p><strong>Orbit 400</strong> ist ein Offline-Survival-Spiel mit Geh-Mechanik für Android-Smartphones und Wear OS-Smartwatches, herausgegeben von <strong>AImagination Studio</strong>. Mit dem Herunterladen oder Spielen von Orbit 400 stimmen Sie diesen Nutzungsbedingungen zu.</p>
+</div>
+<div class="card">
+  <h2>1. Persönliche Lizenz &amp; geistiges Eigentum</h2>
+  <p>AImagination Studio gewährt Ihnen eine persönliche, nicht exklusive, nicht übertragbare, widerrufliche Lizenz, Orbit 400 auf kompatiblen Android- und Wear OS-Geräten, die Ihnen gehören oder von Ihnen kontrolliert werden, zur privaten, nicht-kommerziellen Unterhaltung zu installieren und zu spielen.</p>
+  <p>Der gesamte Spielcode, alle Skripte, Grafiken, UI-Designs, Audio-/Haptik-Muster und Marken bleiben ausschließliches Eigentum von AImagination Studio. Sie dürfen Gameplay-Screenshots, Videos und Telemetrie-Karten aus dem Spiel sehr gerne auf sozialen Plattformen teilen.</p>
+</div>
+<div class="card">
+  <h2>2. In-App-Käufe, Preise &amp; Rückerstattungen</h2>
+  <ul>
+    <li><strong>Kostenloser Zugang zu Akt 1:</strong> Akt 1 von Orbit 400 ist kostenlos und ohne Werbung spielbar.</li>
+    <li><strong>Optionale Einmalkäufe:</strong> Sie können optional dauerhafte digitale Freischaltungen (wie <em>Staffel 1 Vollversion</em> oder <em>Supporter-Edition</em>) über <strong>Google Play Billing</strong> erwerben. Ein Kauf schaltet die Inhalte sowohl auf Ihrem Android-Handy als auch auf einer gekoppelten Wear OS-Uhr frei, die mit demselben Google-Play-Konto angemeldet ist.</li>
+    <li><strong>Abrechnung &amp; Rückerstattung:</strong> Alle Zahlungen, Steuern/MwSt., Kaufwiederherstellungen und Rückerstattungsanfragen werden direkt über Google Play gemäß den <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play-Nutzungsbedingungen</a> und den gesetzlichen Verbraucherrechten (einschließlich EWR/UK) abgewickelt.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Sicherheit beim Gehen &amp; kein medizinischer Rat</h2>
+  <ul>
+    <li><strong>Achten Sie auf Ihre Umgebung:</strong> Orbit 400 wandelt Ihre echten Schritte in Spielenergie um. Bedienen Sie Ihr Handy oder Ihre Uhr niemals beim Überqueren von Straßen, Autofahren, Radfahren oder an Gefahrenstellen. Beachten Sie stets die örtlichen Verkehrsregeln.</li>
+    <li><strong>Nur Unterhaltung (keine Gesundheits-/Medizin-App):</strong> Orbit 400 ist ein Werk interaktiver Science-Fiction. Es bietet keine medizinische, klinische oder Fitnessberatung, und Sie können das Spiel jederzeit über die kostenlose Funktion <em>Funkstille</em> pausieren. Gehen Sie nur im Rahmen Ihrer eigenen körperlichen Belastbarkeit.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Offline-Speicherung &amp; Updates</h2>
+  <p>Da Orbit 400 offline ohne Cloud-Konten arbeitet, wird Ihr Spielfortschritt lokal auf Ihren Geräten gespeichert. Das Deinstallieren der App oder Löschen der Gerätedaten ohne Backup auf einem gekoppelten Gerät kann den lokalen Fortschritt zurücksetzen; Google Play-Käufe lassen sich jedoch jederzeit über <em>Uplink wiederherstellen</em> erneut aktivieren.</p>
+</div>
+<div class="card">
+  <h2>5. Gewährleistung &amp; anwendbares Recht</h2>
+  <p>Orbit 400 wird im gesetzlich zulässigen Umfang „wie besehen“ bereitgestellt, ohne zwingende gesetzliche Verbraucherrechte nach europäischem, spanischem oder lokalem Verbraucherschutzrecht einzuschränken.</p>
+</div>
+<div class="card">
+  <h2>6. Kontakt &amp; Support</h2>
+  <p>Für Kundensupport, Fehlerberichte oder Fragen zu diesen Bedingungen:</p>
+  <p><strong>Herausgeber:</strong> AImagination Studio (Madrid, Spanien)<br />
+  <strong>Support-E-Mail:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Datenschutzerklärung:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-fr" class="hidden">
+<p class="meta">Date d'effet : 26/11/2026 · Éditeur : AImagination Studio · Package : com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Résumé</h2>
+  <p><strong>Orbit 400</strong> est un jeu narratif de survie par la marche, hors ligne, pour smartphones Android et montres Wear OS, édité par <strong>AImagination Studio</strong>. En téléchargeant ou en jouant à Orbit 400, vous acceptez les présentes conditions d'utilisation.</p>
+</div>
+<div class="card">
+  <h2>1. Licence personnelle et propriété intellectuelle</h2>
+  <p>AImagination Studio vous accorde une licence personnelle, non exclusive, non transférable et révocable pour installer et jouer à Orbit 400 sur des appareils Android et Wear OS compatibles que vous possédez ou contrôlez, à des fins de divertissement personnel et non commercial.</p>
+  <p>L'ensemble du code, des textes narratifs, visuels, interfaces, motifs audio/haptiques et marques reste la propriété exclusive d'AImagination Studio. Vous êtes chaleureusement invité à partager des captures, vidéos et cartes de télémétrie sur les réseaux sociaux.</p>
+</div>
+<div class="card">
+  <h2>2. Achats intégrés, tarifs et remboursements</h2>
+  <ul>
+    <li><strong>Accès gratuit à l'Acte 1 :</strong> L'Acte 1 d'Orbit 400 est jouable gratuitement et sans publicité.</li>
+    <li><strong>Déblocages uniques optionnels :</strong> Vous pouvez acheter des accès numériques permanents (comme <em>Saison 1 complète</em> ou l'<em>Édition Supporter</em>) via <strong>Google Play Billing</strong>. Un seul achat débloque le contenu éligible sur votre téléphone Android et votre montre Wear OS associée connectés au même compte Google Play.</li>
+    <li><strong>Facturation et remboursements :</strong> Tous les paiements, taxes/TVA, restaurations d'achats et demandes de remboursement sont gérés directement par Google Play selon les <a href="https://play.google.com/intl/fr_fr/about/play-terms/" target="_blank" rel="noopener">Conditions d'utilisation de Google Play</a> et les politiques légales de remboursement applicables (dont les droits des consommateurs EEE/Royaume-Uni).</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Sécurité lors de la marche et avis non médical</h2>
+  <ul>
+    <li><strong>Restez attentif à votre environnement :</strong> Orbit 400 convertit vos pas réels en énergie de jeu. N'utilisez jamais l'écran de votre téléphone ou montre en traversant une rue, en conduisant, à vélo ou près d'un danger. Respectez toujours le code de la route.</li>
+    <li><strong>Divertissement uniquement (pas d'application médicale) :</strong> Orbit 400 est une œuvre de science-fiction interactive. Il ne fournit aucun conseil médical, clinique ou sportif, et vous pouvez mettre le jeu en pause gratuitement à tout moment avec <em>Silence radio</em>. Marchez uniquement dans le respect de vos limites physiques.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Stockage hors ligne et mises à jour</h2>
+  <p>Comme Orbit 400 fonctionne hors ligne sans compte cloud, votre progression est stockée localement sur vos appareils. Désinstaller l'application ou effacer ses données sans sauvegarde sur un appareil associé peut réinitialiser la progression locale, mais vos achats Google Play restent toujours restaurables via <em>Restaurer la liaison</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Exclusion de garantie et droit applicable</h2>
+  <p>Orbit 400 est fourni « en l'état » dans toute la mesure permise par la loi applicable, sans porter atteinte aux droits légaux impératifs dont vous bénéficiez en vertu du droit européen, espagnol ou local de la consommation.</p>
+</div>
+<div class="card">
+  <h2>6. Contact et assistance</h2>
+  <p>Pour toute demande d'assistance, signalement de bug ou question concernant ces conditions :</p>
+  <p><strong>Éditeur :</strong> AImagination Studio (Madrid, Espagne)<br />
+  <strong>E-mail d'assistance :</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Politique de confidentialité :</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-it" class="hidden">
+<p class="meta">Data di efficacia: 2026-11-26 · Editore: AImagination Studio · Pacchetto: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Riepilogo</h2>
+  <p><strong>Orbit 400</strong> è un gioco narrativo offline di sopravvivenza per smartphone Android e smartwatch Wear OS pubblicato da <strong>AImagination Studio</strong>. Scaricando o giocando a Orbit 400 accetti questi Termini di Servizio.</p>
+</div>
+<div class="card">
+  <h2>1. Licenza personale e proprietà intellettuale</h2>
+  <p>AImagination Studio ti concede una licenza personale, non esclusiva, non trasferibile e revocabile per installare e giocare a Orbit 400 su dispositivi Android e Wear OS compatibili di tua proprietà o controllo, per intrattenimento personale e non commerciale.</p>
+  <p>Codice, testi narrativi, grafica, interfaccia, schemi audio/aptici e marchi restano proprietà esclusiva di AImagination Studio. Puoi condividere liberamente screenshot, video di gioco e Schede Telemetriche sui social.</p>
+</div>
+<div class="card">
+  <h2>2. Acquisti in-app, prezzi e rimborsi</h2>
+  <ul>
+    <li><strong>Accesso gratuito all'Atto 1:</strong> l'Atto 1 di Orbit 400 è giocabile gratis e senza pubblicità.</li>
+    <li><strong>Sblocchi unici facoltativi:</strong> puoi acquistare sblocchi digitali permanenti (come <em>Stagione 1 Completa</em> o <em>Supporter Edition</em>) tramite <strong>Google Play Billing</strong>. Un singolo acquisto sblocca i contenuti idonei su telefono Android e smartwatch Wear OS abbinati allo stesso account Google Play.</li>
+    <li><strong>Fatturazione e rimborsi:</strong> pagamenti, imposte/IVA, ripristini e richieste di rimborso sono gestiti direttamente da Google Play secondo i <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Termini di servizio di Google Play</a> e le norme vigenti (inclusi i diritti dei consumatori SEE/UK).</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Sicurezza mentre cammini e assenza di consulenza medica</h2>
+  <ul>
+    <li><strong>Fai attenzione all'ambiente:</strong> Orbit 400 converte i tuoi passi reali in energia di gioco. Non usare mai lo schermo del telefono o dell'orologio mentre attraversi la strada, guidi, vai in bici o eviti ostacoli. Rispetta sempre il codice della strada.</li>
+    <li><strong>Solo intrattenimento (non è un'app medica):</strong> Orbit 400 è un'opera di fantascienza interattiva. Non fornisce consigli medici, clinici o di fitness e puoi mettere in pausa in qualsiasi momento con la funzione gratuita <em>Silenzio radio</em>. Cammina sempre entro i tuoi limiti.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Archiviazione offline e aggiornamenti</h2>
+  <p>Poiché Orbit 400 funziona offline senza account cloud, i progressi sono salvati in locale. Disinstallare l'app o cancellarne i dati senza un dispositivo abbinato può azzerare i progressi, ma gli acquisti Google Play sono sempre ripristinabili tramite <em>Ripristina Uplink</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Esclusione di garanzie e legge applicabile</h2>
+  <p>Orbit 400 è fornito "così com'è" nella misura massima consentita dalla legge, senza limitare i diritti inderogabili riconosciuti ai consumatori dalle norme dell'Unione Europea, spagnole o locali.</p>
+</div>
+<div class="card">
+  <h2>6. Contatti e supporto</h2>
+  <p>Per assistenza, segnalazione bug o domande su questi Termini:</p>
+  <p><strong>Editore:</strong> AImagination Studio (Madrid, Spagna)<br />
+  <strong>Email di supporto:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Informativa Privacy:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-ja" class="hidden">
+<p class="meta">発効日: 2026-11-26 · パブリッシャー: AImagination Studio · パッケージ: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>概要</h2>
+  <p><strong>Orbit 400</strong>は、<strong>AImagination Studio</strong>が公開するAndroidスマートフォンおよびWear OSスマートウォッチ向けのオフライン物語ウォーキング・サバイバルゲームです。Orbit 400をダウンロードまたはプレイすることにより、本利用規約に同意したものとみなされます。</p>
+</div>
+<div class="card">
+  <h2>1. 個人利用ライセンスと知的財産権</h2>
+  <p>AImagination Studioは、あなたが所有または管理する対応AndroidおよびWear OS端末において、個人的かつ非商業的な娯楽目的でOrbit 400をインストール・プレイするための、個人的・非独占的・譲渡不可・取消可能なライセンスを付与します。</p>
+  <p>すべてのゲームコード、物語脚本、アートワーク、UIデザイン、音声／触覚パターン、商標はAImagination Studioの独占的財産です。プレイのスクリーンショット、動画、ゲーム内テレメトリカードをSNSへ共有いただくことは大歓迎です。</p>
+</div>
+<div class="card">
+  <h2>2. アプリ内課金・価格・返金</h2>
+  <ul>
+    <li><strong>第1幕の無料プレイ：</strong>Orbit 400の第1幕は広告なしで無料プレイできます。</li>
+    <li><strong>任意の買い切りアンロック：</strong><strong>Google Play Billing</strong>を通じて、恒久的なデジタルアンロック（<em>シーズン1完全版アンロック</em>、<em>サポーター・エディション</em>など）を任意で購入できます。1回の購入で、同じGoogle PlayアカウントにサインインしているAndroidスマホとペアリング済みWear OSウォッチの両方で対象コンテンツが解放されます。</li>
+    <li><strong>決済と返金：</strong>すべての支払い、税金／付加価値税、購入の復元、返金申請は、<a href="https://play.google.com/intl/ja/about/play-terms/" target="_blank" rel="noopener">Google Play利用規約</a>およびGoogle Playの法定消費者返金ポリシー（EEA/UKの消費者権利を含む）に基づき、Google Playが直接処理します。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 現実での歩行安全および医療助言ではないこと</h2>
+  <ul>
+    <li><strong>周囲の安全確認：</strong>Orbit 400は現実の歩数をゲーム内エネルギーへ変換します。横断歩道の歩行中、運転中、自転車乗車中、その他危険のある場所での移動中は、決してスマホやウォッチの画面を操作しないでください。常に現地の交通法規に従ってください。</li>
+    <li><strong>娯楽専用（健康・医療アプリではありません）：</strong>Orbit 400はインタラクティブSF作品です。医療・臨床・フィットネス上の助言を提供するものではなく、ゲーム内の無料機能である<em>通信遮断</em>を使えばいつでも進行を一時停止できます。無理のない身体の範囲内で歩いてください。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. オフライン保存とアップデート</h2>
+  <p>Orbit 400はクラウドアカウントなしでオフライン動作するため、進行状況は端末内に保存されます。ペアリング端末のバックアップなしにアプリをアンインストールしたりデータを消去したりするとローカルの進行状況が失われる場合がありますが、Google Playでの購入履歴はいつでも<em>アップリンク復元</em>から復元できます。</p>
+</div>
+<div class="card">
+  <h2>5. 保証の否認および準拠法</h2>
+  <p>Orbit 400は適用法で許容される最大限の範囲において「現状有姿」で提供されます。ただし、欧州連合、スペイン、またはお住まいの地域の消費者保護法に基づきあなたが有する強行法規上の権利を排除するものではありません。</p>
+</div>
+<div class="card">
+  <h2>6. お問い合わせ・サポート</h2>
+  <p>サポート、不具合報告、本規約に関するご質問は以下までご連絡ください。</p>
+  <p><strong>パブリッシャー：</strong> AImagination Studio（スペイン・マドリード）<br />
+  <strong>サポートメール：</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>プライバシーポリシー：</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-ko" class="hidden">
+<p class="meta">시행일: 2026-11-26 · 퍼블리셔: AImagination Studio · 패키지: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>요약</h2>
+  <p><strong>Orbit 400</strong>은 <strong>AImagination Studio</strong>가 퍼블리싱하는 Android 스마트폰 및 Wear OS 스마트워치용 오프라인 내러티브 워킹 서바이벌 게임입니다. Orbit 400을 다운로드하거나 플레이하면 본 서비스 이용약관에 동의하게 됩니다.</p>
+</div>
+<div class="card">
+  <h2>1. 개인 라이선스 및 지식재산권</h2>
+  <p>AImagination Studio는 사용자가 소유하거나 관리하는 호환 Android 및 Wear OS 기기에서 개인적이고 비상업적인 오락 목적으로 Orbit 400을 설치하고 플레이할 수 있는 개인적, 비독점적, 양도 불가, 취소 가능한 라이선스를 부여합니다.</p>
+  <p>모든 게임 코드, 스토리 각본, 아트워크, UI 디자인, 오디오/햅틱 패턴 및 상표는 AImagination Studio의 독점 자산입니다. 소셜 플랫폼에 게임 스크린샷, 영상, 인게임 텔레메트리 카드를 공유하는 것은 언제든 환영합니다.</p>
+</div>
+<div class="card">
+  <h2>2. 인앱 구매, 가격 및 환불</h2>
+  <ul>
+    <li><strong>1막 무료 이용:</strong> Orbit 400의 1막은 광고 없이 무료로 플레이할 수 있습니다.</li>
+    <li><strong>선택적 1회성 잠금 해제:</strong> <strong>Google Play 결제</strong>를 통해 영구 디지털 잠금 해제(<em>시즌 1 전체 해제</em> 또는 <em>서포터 에디션</em> 등)를 선택 구매할 수 있습니다. 한 번 구매하면 동일한 Google Play 계정에 로그인된 Android 스마트폰과 페어링된 Wear OS 워치 모두에서 해제됩니다.</li>
+    <li><strong>결제 및 환불:</strong> 모든 결제, 세금/부가가치세, 구매 복원 및 환불 요청은 <a href="https://play.google.com/intl/ko/about/play-terms/" target="_blank" rel="noopener">Google Play 서비스 약관</a> 및 관련 법정 소비자 환불 정책(EEA/영국 소비자 권리 포함)에 따라 Google Play에서 직접 처리합니다.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 실제 보행 안전 및 의료 조언 아님</h2>
+  <ul>
+    <li><strong>주변 환경 주의:</strong> Orbit 400은 실제 걸음을 게임 에너지로 전환합니다. 횡단보도 횡단, 운전, 자전거 주행 또는 위험 구간 이동 중에는 절대 스마트폰이나 워치 화면을 조작하지 마세요. 항상 현지 보행 및 교통 법규를 준수하세요.</li>
+    <li><strong>오락 전용 (건강/의료 앱 아님):</strong> Orbit 400은 인터랙티브 SF 픽션입니다. 의료, 임상 또는 피트니스 조언을 제공하지 않으며, 게임 내 무료 <em>무선 침묵</em> 기능으로 언제든 플레이를 일시 정지할 수 있습니다. 본인의 무리 없는 신체 범위 내에서만 걸으세요.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. 오프라인 저장 및 업데이트</h2>
+  <p>Orbit 400은 클라우드 계정 없이 오프라인으로 작동하므로 게임 진행 상황은 기기에 로컬로 저장됩니다. 페어링된 기기 백업 없이 앱을 삭제하거나 기기 데이터를 초기화하면 로컬 스토리 진행이 초기화될 수 있습니다. 단, Google Play 구매 내역은 언제든 <em>업링크 복원</em>을 통해 복구할 수 있습니다.</p>
+</div>
+<div class="card">
+  <h2>5. 보증 부인 및 준거법</h2>
+  <p>Orbit 400은 관련 법률이 허용하는 최대 범위 내에서 "있는 그대로" 제공되며, 유럽연합, 스페인 또는 현지 소비자 보호법에 따른 강행 법규상 소비자 권리를 침해하지 않습니다.</p>
+</div>
+<div class="card">
+  <h2>6. 문의 및 개발자 지원</h2>
+  <p>고객 지원, 버그 제보 또는 본 약관에 관한 문의:</p>
+  <p><strong>퍼블리셔:</strong> AImagination Studio (Madrid, Spain)<br />
+  <strong>지원 이메일:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>개인정보 처리방침:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-zh-CN" class="hidden">
+<p class="meta">生效日期：2026-11-26 · 发行商：AImagination Studio · 包名：com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>概要</h2>
+  <p><strong>Orbit 400</strong> 是一款由 <strong>AImagination Studio</strong> 发行的离线叙事步行生存游戏，适用于 Android 手机与 Wear OS 智能手表。下载或游玩 Orbit 400 即表示你同意本服务条款。</p>
+</div>
+<div class="card">
+  <h2>1. 个人许可与知识产权</h2>
+  <p>AImagination Studio 授予你一项个人的、非排他性的、不可转让的、可撤销的许可，允许你在你拥有或控制的兼容 Android 与 Wear OS 设备上安装并游玩 Orbit 400，仅供个人非商业娱乐用途。</p>
+  <p>所有游戏代码、叙事剧本、美术素材、UI 设计、音频/触觉模式及商标均归 AImagination Studio 独家所有。我们热烈鼓励你在社交平台分享游戏截图、视频及游戏内遥测卡。</p>
+</div>
+<div class="card">
+  <h2>2. 应用内购买、定价与退款</h2>
+  <ul>
+    <li><strong>第一幕免费畅玩：</strong>Orbit 400 第一幕可免费游玩，且零广告。</li>
+    <li><strong>可选一次性解锁：</strong>你可通过 <strong>Google Play 结算</strong>选择购买永久数字解锁项（如<em>第一季完整解锁</em>或<em>支持者版</em>）。一次购买即可在登录同一 Google Play 账号的 Android 手机与配对 Wear OS 手表上解锁对应内容。</li>
+    <li><strong>结算与退款：</strong>所有付款、税费/增值税、购买恢复及退款申请均由 Google Play 依据 <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener">Google Play 服务条款</a>及法定消费者退款政策（含 EEA/UK 消费者权益）直接处理。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 现实行走安全与非医疗建议</h2>
+  <ul>
+    <li><strong>留意周围环境：</strong>Orbit 400 将你的现实脚步转化为游戏能量。切勿在过马路、驾驶、骑行或穿越危险区域时操作手机或手表屏幕。请始终遵守当地行人及交通法规。</li>
+    <li><strong>仅供娱乐（非健康/医疗应用）：</strong>Orbit 400 是一款互动科幻作品，不提供医疗、临床或健身建议。你可随时使用游戏内免费的<em>无线电静默</em>功能暂停游玩。请在自身舒适的体能范围内行走。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. 离线存储与更新</h2>
+  <p>由于 Orbit 400 采用无云端账号的离线运行模式，你的游戏进度存储在本地设备中。在无配对设备备份的情况下卸载应用或清除设备数据可能会重置本地剧情进度，但任何 Google Play 购买记录均可随时通过<em>恢复上行</em>找回。</p>
+</div>
+<div class="card">
+  <h2>5. 免责声明与适用法律</h2>
+  <p>在适用法律允许的最大范围内，Orbit 400 按“现状”提供，但不排除你依据欧盟、西班牙或当地消费者保护法享有的任何强制性法定权利。</p>
+</div>
+<div class="card">
+  <h2>6. 联系与开发者支持</h2>
+  <p>如需客户支持、提交错误报告或咨询本条款相关问题：</p>
+  <p><strong>发行商：</strong>AImagination Studio（西班牙马德里）<br />
+  <strong>支持邮箱：</strong><a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>隐私政策：</strong><a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
+    <section id="content-pl" class="hidden">
+<p class="meta">Data wejścia w życie: 2026-11-26 · Wydawca: AImagination Studio · Pakiet: com.aimagination.orbit400</p>
+<div class="card amber">
+  <h2>Podsumowanie</h2>
+  <p><strong>Orbit 400</strong> to działająca offline, narracyjna gra survivalowa oparta na chodzeniu dla telefonów Android i smartwatchy Wear OS, wydana przez <strong>AImagination Studio</strong>. Pobierając lub grając w Orbit 400, akceptujesz niniejszy Regulamin.</p>
+</div>
+<div class="card">
+  <h2>1. Licencja osobista i własność intelektualna</h2>
+  <p>AImagination Studio udziela ci osobistej, niewyłącznej, nieprzenoszalnej i odwołalnej licencji na instalację i grę w Orbit 400 na zgodnych urządzeniach Android i Wear OS, które posiadasz lub kontrolujesz, do celów osobistej, niekomercyjnej rozrywki.</p>
+  <p>Cały kod gry, scenariusze narracyjne, grafiki, projekty interfejsu, wzorce dźwiękowe/haptyczne oraz znaki towarowe pozostają wyłączną własnością AImagination Studio. Serdecznie zachęcamy do udostępniania zrzutów ekranu, filmów z rozgrywki oraz Kart Telemetrii w mediach społecznościowych.</p>
+</div>
+<div class="card">
+  <h2>2. Zakupy w aplikacji, ceny i zwroty</h2>
+  <ul>
+    <li><strong>Darmowy dostęp do Aktu 1:</strong> Akt 1 gry Orbit 400 jest dostępny za darmo i bez reklam.</li>
+    <li><strong>Opcjonalne jednorazowe odblokowania:</strong> Możesz opcjonalnie kupić stałe cyfrowe odblokowania (takie jak <em>Pełne odblokowanie 1. sezonu</em> lub <em>Edycja Wspierającego</em>) przez <strong>Google Play Billing</strong>. Jeden zakup odblokowuje zawartość zarówno na telefonie Android, jak i sparowanym zegarku Wear OS zalogowanym na to samo konto Google Play.</li>
+    <li><strong>Rozliczenia i zwroty:</strong> Wszystkie płatności, podatki/VAT, przywracanie zakupów i wnioski o zwrot są przetwarzane bezpośrednio przez Google Play zgodnie z <a href="https://play.google.com/intl/pl/about/play-terms/" target="_blank" rel="noopener">Warunkami korzystania z Google Play</a> oraz ustawowymi zasadami zwrotów Google Play (w tym prawami konsumentów EOG/UK).</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Bezpieczeństwo chodzenia i brak porad medycznych</h2>
+  <ul>
+    <li><strong>Zachowaj ostrożność w otoczeniu:</strong> Orbit 400 zamienia twoje prawdziwe kroki w energię w grze. Nigdy nie obsługuj ekranu telefonu ani zegarka podczas przechodzenia przez ulicę, prowadzenia pojazdu, jazdy na rowerze czy omijania przeszkód. Zawsze przestrzegaj lokalnych przepisów ruchu drogowego.</li>
+    <li><strong>Wyłącznie rozrywka (nie aplikacja medyczna):</strong> Orbit 400 to interaktywna fikcja naukowa. Nie udziela porad medycznych, klinicznych ani treningowych, a rozgrywkę można w każdej chwili wstrzymać za pomocą darmowej funkcji <em>Cisza radiowa</em>. Chodź wyłącznie w granicach własnego komfortu fizycznego.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>4. Zapis offline i aktualizacje</h2>
+  <p>Ponieważ Orbit 400 działa offline bez kont w chmurze, postępy gry zapisywane są lokalnie na urządzeniu (lub urządzeniach). Odinstalowanie aplikacji lub wyczyszczenie danych bez kopii na sparowanym urządzeniu może zresetować lokalny postęp fabularny, jednak zakupy Google Play można zawsze przywrócić przez opcję <em>Przywróć łącze</em>.</p>
+</div>
+<div class="card">
+  <h2>5. Wyłączenie gwarancji i prawo właściwe</h2>
+  <p>Orbit 400 jest dostarczana „w stanie takim, w jakim jest” w najszerszym zakresie dozwolonym przez obowiązujące prawo, bez naruszania jakichkolwiek bezwzględnie obowiązujących praw konsumenta wynikających z prawa Unii Europejskiej, Hiszpanii lub lokalnych przepisów ochrony konsumentów.</p>
+</div>
+<div class="card">
+  <h2>6. Kontakt i wsparcie twórcy</h2>
+  <p>W sprawach wsparcia, zgłoszeń błędów lub pytań dotyczących niniejszego Regulaminu:</p>
+  <p><strong>Wydawca:</strong> AImagination Studio (Madryt, Hiszpania)<br />
+  <strong>E-mail wsparcia:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a><br />
+  <strong>Polityka prywatności:</strong> <a href="privacy.html">https://aimaginationx.com/orbit400/privacy.html</a></p>
+</div>
+    </section>
     <footer>
-      <span><a href="index.html">&larr; Back to Orbit 400</a> · <a href="privacy.html">Privacy Policy</a></span>
+      <span><a href="index.html">&larr; <span id="lbl-back">Back to Orbit 400</span></a> · <a href="privacy.html" id="lbl-other">Privacy Policy</a></span>
       <span>100% OFFLINE · ZERO ADS · ZERO TRACKING</span>
     </footer>
   </main>
-
   <script>
+    const PAGE_TITLES = {"en": "Orbit 400 — Terms of Service", "es": "Orbit 400 — Términos de servicio", "pt-BR": "Orbit 400 — Termos de Serviço", "de": "Orbit 400 — Nutzungsbedingungen", "fr": "Orbit 400 — Conditions d'utilisation", "it": "Orbit 400 — Termini di Servizio", "ja": "Orbit 400 — 利用規約", "ko": "Orbit 400 — 서비스 이용약관", "zh-CN": "Orbit 400 — 服务条款", "pl": "Orbit 400 — Regulamin"};
+    const BACK_LABELS = {"en": "Back to Orbit 400", "es": "Volver a Orbit 400", "pt-BR": "Voltar ao Orbit 400", "de": "Zurück zu Orbit 400", "fr": "Retour à Orbit 400", "it": "Torna a Orbit 400", "ja": "Orbit 400へ戻る", "ko": "Orbit 400으로 돌아가기", "zh-CN": "返回 Orbit 400", "pl": "Wróć do Orbit 400"};
+    const OTHER_LABELS = {"en": "Privacy Policy", "es": "Política de privacidad", "pt-BR": "Política de Privacidade", "de": "Datenschutzerklärung", "fr": "Politique de confidentialité", "it": "Informativa Privacy", "ja": "プライバシーポリシー", "ko": "개인정보 처리방침", "zh-CN": "隐私政策", "pl": "Polityka prywatności"};
+    
+    const SUPPORTED_LANGS = ["en", "es", "pt-BR", "de", "fr", "it", "ja", "ko", "zh-CN", "pl"];
+    function detectLang() {
+      const saved = localStorage.getItem('orbit400_lang');
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+      const nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('pt')) return SUPPORTED_LANGS.includes('pt-BR') ? 'pt-BR' : 'en';
+      if (nav.startsWith('zh')) return SUPPORTED_LANGS.includes('zh-CN') ? 'zh-CN' : 'en';
+      const prefix = nav.split('-')[0];
+      return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
+    }
+
     function setLang(lang) {
-      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
-      document.getElementById('content-es').classList.toggle('hidden', lang !== 'es');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
+      SUPPORTED_LANGS.forEach(function (l) {
+        const sec = document.getElementById('content-' + l);
+        if (sec) sec.classList.toggle('hidden', l !== lang);
+      });
+      const t = PAGE_TITLES[lang] || PAGE_TITLES.en;
+      document.title = t;
+      const h1 = document.getElementById('page-h1');
+      if (h1) h1.textContent = t;
+      const b = document.getElementById('lbl-back');
+      if (b) b.textContent = BACK_LABELS[lang] || BACK_LABELS.en;
+      const o = document.getElementById('lbl-other');
+      if (o) o.textContent = OTHER_LABELS[lang] || OTHER_LABELS.en;
       document.documentElement.lang = lang;
+      const sel = document.getElementById('lang-select');
+      if (sel) sel.value = lang;
+      localStorage.setItem('orbit400_lang', lang);
     }
-    if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
-      setLang('es');
-    }
+    setLang(detectLang());
   </script>
 </body>
 </html>
