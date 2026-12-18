@@ -19,11 +19,11 @@
         "video_id": "V0upTco3UXY",
         "thumbnail": "https://img.youtube.com/vi/V0upTco3UXY/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLQrrcGc1BKY",
         "video_type": "numbers_4k_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Deutschlands Durchschnittsverdienst verbirgt 661 € im Monat",
@@ -211,6 +211,17 @@
             "playlist_id": "PLLQrrcGc1BKY",
             "video_type": "numbers_4k_de",
             "embed": "off"
+          },
+          {
+            "title": "Peru exportiert Agrargüter für 15 Mrd. $. 7 von 10 arbeiten informell",
+            "video_id": "V0upTco3UXY",
+            "thumbnail": "https://img.youtube.com/vi/V0upTco3UXY/hqdefault.jpg",
+            "published_at": "2026-12-18 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLQrrcGc1BKY",
+            "video_type": "numbers_4k_de",
+            "embed": "ok"
           }
         ]
       },
@@ -4478,11 +4489,11 @@
         "video_id": "h8bmWzqyPyE",
         "thumbnail": "https://img.youtube.com/vi/h8bmWzqyPyE/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #05",
@@ -10162,6 +10173,17 @@
             "video_id": "j8oILduLcyo",
             "thumbnail": "https://img.youtube.com/vi/j8oILduLcyo/hqdefault.jpg",
             "published_at": "2026-12-17 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #06",
+            "video_id": "h8bmWzqyPyE",
+            "thumbnail": "https://img.youtube.com/vi/h8bmWzqyPyE/hqdefault.jpg",
+            "published_at": "2026-12-18 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

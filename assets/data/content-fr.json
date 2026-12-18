@@ -19,11 +19,11 @@
         "video_id": "iqAlb54BU-c",
         "thumbnail": "https://img.youtube.com/vi/iqAlb54BU-c/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLBICBlOhF-bQ",
         "video_type": "numbers_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Le salaire moyen en Allemagne cache 661 € par mois",
@@ -211,6 +211,17 @@
             "playlist_id": "PLBICBlOhF-bQ",
             "video_type": "numbers_4k_fr",
             "embed": "off"
+          },
+          {
+            "title": "Pérou, 15 Md$ d’exportations agricoles et 7 emplois sur 10 informels",
+            "video_id": "iqAlb54BU-c",
+            "thumbnail": "https://img.youtube.com/vi/iqAlb54BU-c/hqdefault.jpg",
+            "published_at": "2026-12-18 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLBICBlOhF-bQ",
+            "video_type": "numbers_4k_fr",
+            "embed": "ok"
           }
         ]
       },
@@ -5194,11 +5205,11 @@
         "video_id": "cuUoX9PWJg0",
         "thumbnail": "https://img.youtube.com/vi/cuUoX9PWJg0/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #05",
@@ -10735,6 +10746,17 @@
             "video_id": "KF5qQ692nuY",
             "thumbnail": "https://img.youtube.com/vi/KF5qQ692nuY/hqdefault.jpg",
             "published_at": "2026-12-17 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #06",
+            "video_id": "cuUoX9PWJg0",
+            "thumbnail": "https://img.youtube.com/vi/cuUoX9PWJg0/hqdefault.jpg",
+            "published_at": "2026-12-18 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
