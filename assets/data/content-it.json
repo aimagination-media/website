@@ -9,22 +9,20 @@
         "video_id": "4ffTIsKIQDY",
         "thumbnail": "https://img.youtube.com/vi/4ffTIsKIQDY/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it",
-        "embed": "gone"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "La retribuzione media in Germania nasconde 661 € al mese",
         "video_id": "OhT6R6T744A",
         "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "published",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it",
-        "embed": "ok"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Debito nazionale USA, diviso per persona",
@@ -236,17 +234,6 @@
             "video_id": "rF_iuFkKTuo",
             "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
             "published_at": "2026-12-15 14:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLc965ixc7fnI",
-            "video_type": "numbers_short_it",
-            "embed": "ok"
-          },
-          {
-            "title": "La retribuzione media in Germania nasconde 661 € al mese",
-            "video_id": "OhT6R6T744A",
-            "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
-            "published_at": "2026-12-17 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
@@ -5462,7 +5449,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-23 17:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5472,7 +5459,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-23 14:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"

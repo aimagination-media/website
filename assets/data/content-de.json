@@ -9,22 +9,20 @@
         "video_id": "wYnM8UkCo2w",
         "thumbnail": "https://img.youtube.com/vi/wYnM8UkCo2w/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "SCHEDULED",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": "PLbozSavDCOpQ",
-        "video_type": "numbers_short_de",
-        "embed": "gone"
+        "video_type": "numbers_short_de"
       },
       {
         "title": "Deutschlands Durchschnittsverdienst verbirgt 661 € im Monat",
         "video_id": "ucWKypp3YOc",
         "thumbnail": "https://img.youtube.com/vi/ucWKypp3YOc/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "published",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": "PLbozSavDCOpQ",
-        "video_type": "numbers_short_de",
-        "embed": "ok"
+        "video_type": "numbers_short_de"
       },
       {
         "title": "US-Staatsverschuldung, geteilt pro Person",
@@ -236,17 +234,6 @@
             "video_id": "ZdYk1e01d1k",
             "thumbnail": "https://img.youtube.com/vi/ZdYk1e01d1k/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLbozSavDCOpQ",
-            "video_type": "numbers_short_de",
-            "embed": "ok"
-          },
-          {
-            "title": "Deutschlands Durchschnittsverdienst verbirgt 661 € im Monat",
-            "video_id": "ucWKypp3YOc",
-            "thumbnail": "https://img.youtube.com/vi/ucWKypp3YOc/hqdefault.jpg",
-            "published_at": "2026-12-17 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLbozSavDCOpQ",
@@ -4350,7 +4337,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-23 18:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"
@@ -4360,7 +4347,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-23 15:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"
