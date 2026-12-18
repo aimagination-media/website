@@ -37,11 +37,11 @@
         "video_id": "barus7GtbmE",
         "thumbnail": "https://img.youtube.com/vi/barus7GtbmE/hqdefault.jpg",
         "published_at": "2026-12-18 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLInuApFq9FRw",
         "video_type": "numbers_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "El salario promedio de Alemania oculta €661 al mes",
@@ -229,6 +229,17 @@
             "playlist_id": "PLInuApFq9FRw",
             "video_type": "numbers_4k_es",
             "embed": "off"
+          },
+          {
+            "title": "Perú exportó US$15 mil millones en agro. 7 de 10 empleos informales",
+            "video_id": "barus7GtbmE",
+            "thumbnail": "https://img.youtube.com/vi/barus7GtbmE/hqdefault.jpg",
+            "published_at": "2026-12-18 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLInuApFq9FRw",
+            "video_type": "numbers_4k_es",
+            "embed": "ok"
           }
         ]
       },
@@ -4727,7 +4738,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-24 22:00:00",
-        "state": "content_ready",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4737,7 +4748,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-24 19:00:00",
-        "state": "content_ready",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4877,11 +4888,11 @@
         "video_id": "qwNG8j3pr6Y",
         "thumbnail": "https://img.youtube.com/vi/qwNG8j3pr6Y/hqdefault.jpg",
         "published_at": "2026-12-18 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #05",
@@ -10742,6 +10753,17 @@
             "video_id": "LQI0ccdcnHo",
             "thumbnail": "https://img.youtube.com/vi/LQI0ccdcnHo/hqdefault.jpg",
             "published_at": "2026-12-17 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #06",
+            "video_id": "qwNG8j3pr6Y",
+            "thumbnail": "https://img.youtube.com/vi/qwNG8j3pr6Y/hqdefault.jpg",
+            "published_at": "2026-12-18 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
