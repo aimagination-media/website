@@ -33,6 +33,17 @@
         "video_type": "numbers_short_es"
       },
       {
+        "title": "Perú exportó US$15 mil millones en agro. 7 de 10 empleos informales",
+        "video_id": "barus7GtbmE",
+        "thumbnail": "https://img.youtube.com/vi/barus7GtbmE/hqdefault.jpg",
+        "published_at": "2026-12-18 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLInuApFq9FRw",
+        "video_type": "numbers_4k_es",
+        "embed": "gone"
+      },
+      {
         "title": "El salario promedio de Alemania oculta €661 al mes",
         "video_id": "kMKJh_EUB_U",
         "thumbnail": "https://img.youtube.com/vi/kMKJh_EUB_U/hqdefault.jpg",
@@ -1540,16 +1551,6 @@
         "video_type": "quiz_short_es"
       },
       {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #18",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
         "title": "Cultura General Quiz — 100 verdadero o falso: tu instinto MIENTE ⚡ | Short #15",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2351,16 +2352,6 @@
       },
       {
         "title": "Cultura General Quiz — 100 verdadero o falso: tu instinto MIENTE ⚡ | Short #21",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #19",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -4730,6 +4721,26 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_4k_es"
+      },
+      {
+        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #19",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-24 22:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
+      },
+      {
+        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #18",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-24 19:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #17",
