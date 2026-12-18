@@ -19,11 +19,11 @@
         "video_id": "gXAmA6rONog",
         "thumbnail": "https://img.youtube.com/vi/gXAmA6rONog/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLNaIe78G7ab4",
         "video_type": "numbers_4k_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "La retribuzione media in Germania nasconde 661 € al mese",
@@ -211,6 +211,17 @@
             "playlist_id": "PLNaIe78G7ab4",
             "video_type": "numbers_4k_it",
             "embed": "off"
+          },
+          {
+            "title": "Perù, 15 mld $ di export agricolo. 7 lavori su 10 informali",
+            "video_id": "gXAmA6rONog",
+            "thumbnail": "https://img.youtube.com/vi/gXAmA6rONog/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLNaIe78G7ab4",
+            "video_type": "numbers_4k_it",
+            "embed": "ok"
           }
         ]
       },
@@ -5590,11 +5601,11 @@
         "video_id": "7L9fbCZLSeA",
         "thumbnail": "https://img.youtube.com/vi/7L9fbCZLSeA/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #05",
@@ -10296,6 +10307,17 @@
             "video_id": "Y-qxRPPXa3U",
             "thumbnail": "https://img.youtube.com/vi/Y-qxRPPXa3U/hqdefault.jpg",
             "published_at": "2026-12-17 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #06",
+            "video_id": "7L9fbCZLSeA",
+            "thumbnail": "https://img.youtube.com/vi/7L9fbCZLSeA/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

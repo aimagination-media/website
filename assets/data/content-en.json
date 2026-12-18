@@ -9,22 +9,22 @@
         "video_id": "vRU8aSOGe3o",
         "thumbnail": "https://img.youtube.com/vi/vRU8aSOGe3o/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Peru Exported $15B in Farm Goods. 7 in 10 Workers Are Informal",
         "video_id": "Z5olL1vWc-k",
         "thumbnail": "https://img.youtube.com/vi/Z5olL1vWc-k/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdIOUkCMNFU8",
         "video_type": "numbers_4k_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Germany's Average Pay Hides €661 a Month",
@@ -213,6 +213,17 @@
             "playlist_id": "PLdIOUkCMNFU8",
             "video_type": "numbers_4k_en",
             "embed": "off"
+          },
+          {
+            "title": "Peru Exported $15B in Farm Goods. 7 in 10 Workers Are Informal",
+            "video_id": "Z5olL1vWc-k",
+            "thumbnail": "https://img.youtube.com/vi/Z5olL1vWc-k/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdIOUkCMNFU8",
+            "video_type": "numbers_4k_en",
+            "embed": "ok"
           }
         ]
       },
@@ -225,6 +236,17 @@
             "video_id": "dGwMX-fbhGQ",
             "thumbnail": "https://img.youtube.com/vi/dGwMX-fbhGQ/hqdefault.jpg",
             "published_at": "2026-12-17 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "US Household Wealth Averages $1 Million — The Middle Has Far Less",
+            "video_id": "vRU8aSOGe3o",
+            "thumbnail": "https://img.youtube.com/vi/vRU8aSOGe3o/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -5256,11 +5278,11 @@
         "video_id": "bpa21YpzcnY",
         "thumbnail": "https://img.youtube.com/vi/bpa21YpzcnY/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #05",
@@ -10936,6 +10958,17 @@
             "video_id": "yRUDXlgrDik",
             "thumbnail": "https://img.youtube.com/vi/yRUDXlgrDik/hqdefault.jpg",
             "published_at": "2026-12-17 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #06",
+            "video_id": "bpa21YpzcnY",
+            "thumbnail": "https://img.youtube.com/vi/bpa21YpzcnY/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
