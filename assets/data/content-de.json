@@ -4445,11 +4445,11 @@
         "video_id": "dHWud0REBUk",
         "thumbnail": "https://img.youtube.com/vi/dHWud0REBUk/hqdefault.jpg",
         "published_at": "2026-12-19T15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_4k_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #09",
@@ -4467,11 +4467,11 @@
         "video_id": "45ReNb7mWts",
         "thumbnail": "https://img.youtube.com/vi/45ReNb7mWts/hqdefault.jpg",
         "published_at": "2026-12-19 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #07",
@@ -10199,6 +10199,28 @@
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
             "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #08",
+            "video_id": "45ReNb7mWts",
+            "thumbnail": "https://img.youtube.com/vi/45ReNb7mWts/hqdefault.jpg",
+            "published_at": "2026-12-19 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen Quiz — 100 Wahr oder Falsch, die HÄLFTE rät nur noch 🪙",
+            "video_id": "dHWud0REBUk",
+            "thumbnail": "https://img.youtube.com/vi/dHWud0REBUk/hqdefault.jpg",
+            "published_at": "2026-12-19T15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_4k_de",
             "embed": "ok"
           }
         ]

@@ -5161,11 +5161,11 @@
         "video_id": "hAm2wIO3Eeg",
         "thumbnail": "https://img.youtube.com/vi/hAm2wIO3Eeg/hqdefault.jpg",
         "published_at": "2026-12-19T15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #09",
@@ -5183,11 +5183,11 @@
         "video_id": "oYw9tFeNGKY",
         "thumbnail": "https://img.youtube.com/vi/oYw9tFeNGKY/hqdefault.jpg",
         "published_at": "2026-12-19 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #07",
@@ -10772,6 +10772,28 @@
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
             "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #08",
+            "video_id": "oYw9tFeNGKY",
+            "thumbnail": "https://img.youtube.com/vi/oYw9tFeNGKY/hqdefault.jpg",
+            "published_at": "2026-12-19 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Culture générale — 100 vrai ou faux, votre INSTINCT craque au centième 🏁",
+            "video_id": "hAm2wIO3Eeg",
+            "thumbnail": "https://img.youtube.com/vi/hAm2wIO3Eeg/hqdefault.jpg",
+            "published_at": "2026-12-19T15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_4k_fr",
             "embed": "ok"
           }
         ]
