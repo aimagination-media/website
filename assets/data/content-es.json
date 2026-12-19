@@ -1422,16 +1422,6 @@
         "video_type": "quiz_short_es"
       },
       {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #21",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #31",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1907,16 +1897,6 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "BAD_VIDEO_DROP",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #20",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4732,6 +4712,26 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_4k_es"
+      },
+      {
+        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #21",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-25 22:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
+      },
+      {
+        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #20",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-25 19:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #19",
