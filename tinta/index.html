@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tinta — an ink puzzle game for Android</title>
+  <link rel="canonical" href="https://aimaginationx.com/tinta/" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="description" content="Tinta is an offline puzzle game for Android. Tap an arrow, watch the ink run until it hits something and split. Plan each stroke." />
+  <meta property="og:title" content="Tinta — an ink puzzle game" />
+  <meta property="og:description" content="Tap an arrow. The ink runs, hits, and splits. Plan each stroke." />
+  <meta property="og:image" content="https://aimaginationx.com/tinta/shot-light.png" />
+  <style>
+    :root {
+      --paper: #FFFFFF; --desk: #F2F3F7; --ink: #1751D0; --text: #1E2230; --muted: #5B6275; --line: #DADDE6;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #232836; --desk: #171A24; --ink: #49EDDF; --text: #E8EAF2; --muted: #A3A9BC; --line: #343A4D; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--desk); color: var(--text); font-family: var(--sans); line-height: 1.6; font-size: 17px; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.02em; }
+    .brand img { width: 36px; height: 36px; border-radius: 9px; }
+    .lang-select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--text); }
+    .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; margin-top: 36px; }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: 46px; line-height: 1.1; margin: 0 0 16px; }
+    h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; margin: 0 0 12px; }
+    .lead { font-size: 19px; color: var(--muted); margin: 0 0 24px; }
+    .status { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); font-weight: 600; }
+    .status::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--ink); margin-right: 9px; vertical-align: 1px; }
+    .phone { width: 100%; max-width: 320px; justify-self: center; border-radius: 28px; border: 8px solid var(--text); box-shadow: 0 18px 50px rgba(20, 30, 60, 0.18); display: block; }
+    .phone.shot-dark { display: none; }
+    @media (prefers-color-scheme: dark) { .phone.shot-light { display: none; } .phone.shot-dark { display: block; } }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 48px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .money { margin-top: 18px; }
+    a { color: var(--ink); }
+    footer { margin-top: 44px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+    .hidden { display: none; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; }
+      h1 { font-size: 36px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand"><img src="icon-256.png" alt="" /> Tinta</div>
+      <select id="lang-select" class="lang-select" aria-label="Language" onchange="setLang(this.value)">
+        <option value="en">EN · English</option>
+        <option value="es">ES · Español</option>
+      </select>
+    </header>
+
+    <section id="content-en">
+      <div class="hero">
+        <div>
+          <h1>Tap an arrow.<br />The ink runs, hits, and splits.</h1>
+          <p class="lead">Tinta is a calm puzzle game about planning strokes. Each line of ink travels until it meets an edge, a wall or earlier ink, then forks in two. Reach each sheet's goal in as few strokes as you can.</p>
+          <span class="status">Coming to Google Play · closed beta soon</span>
+        </div>
+        <img class="phone shot-light" src="shot-light.png" alt="A solved Tinta sheet: two strokes of ink, three stars earned." />
+        <img class="phone shot-dark" src="shot-dark.png" alt="The same sheet in the dark theme." />
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Plays offline</h3><p>No account and no connection needed to play. Your progress stays on your phone.</p></div>
+        <div class="card"><h3>No timers, free undo</h3><p>Think as long as you like. Undo and reset cost nothing.</p></div>
+        <div class="card"><h3>Stars for the shortest route</h3><p>Clear a sheet any way you like, then come back to find the minimum.</p></div>
+        <div class="card"><h3>Chapters that twist the rules</h3><p>Rings, walls, two inks and landing goals each change how you read a board.</p></div>
+        <div class="card"><h3>Easy on the eyes</h3><p>Light and dark themes, a colour-blind palette and a reduced-motion option.</p></div>
+        <div class="card"><h3>Learn by watching</h3><p>Each new rule is shown with a short wordless example. In English and Spanish.</p></div>
+      </div>
+      <div class="card money">
+        <h2>Free, with a one-time way out of ads</h2>
+        <p>Every puzzle is free. An occasional ad appears between sheets, never in your first session and never mid-puzzle. A single purchase removes ads for good.</p>
+      </div>
+      <footer>
+        <span>© 2026 AImagination Studio · Madrid</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:aimagination.media@gmail.com">Contact</a>
+      </footer>
+    </section>
+
+    <section id="content-es" class="hidden">
+      <div class="hero">
+        <div>
+          <h1>Toca una flecha.<br />La tinta corre, choca y se divide.</h1>
+          <p class="lead">Tinta es un juego de puzles tranquilo sobre planear trazos. Cada línea de tinta avanza hasta encontrar un borde, un muro o tinta anterior, y entonces se bifurca en dos. Cumple el objetivo de cada hoja con los menos trazos posibles.</p>
+          <span class="status">Próximamente en Google Play · beta cerrada pronto</span>
+        </div>
+        <img class="phone shot-light" src="shot-light.png" alt="Una hoja de Tinta resuelta: dos trazos de tinta, tres estrellas." />
+        <img class="phone shot-dark" src="shot-dark.png" alt="La misma hoja con el tema oscuro." />
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Sin conexión</h3><p>Sin cuenta y sin conexión para jugar. Tu progreso se queda en tu móvil.</p></div>
+        <div class="card"><h3>Sin prisas, deshacer gratis</h3><p>Piensa todo lo que quieras. Deshacer y reiniciar no cuestan nada.</p></div>
+        <div class="card"><h3>Estrellas por la ruta más corta</h3><p>Supera la hoja como quieras y vuelve después a buscar el mínimo.</p></div>
+        <div class="card"><h3>Capítulos que cambian las reglas</h3><p>Anillos, muros, dos tintas y aterrizajes cambian cómo lees cada tablero.</p></div>
+        <div class="card"><h3>Cómodo para la vista</h3><p>Temas claro y oscuro, paleta para daltonismo y opción de movimiento reducido.</p></div>
+        <div class="card"><h3>Aprende mirando</h3><p>Cada regla nueva se muestra con un ejemplo corto sin palabras. En español e inglés.</p></div>
+      </div>
+      <div class="card money">
+        <h2>Gratis, con una forma única de quitar anuncios</h2>
+        <p>Todos los puzles son gratis. De vez en cuando aparece un anuncio entre hojas, nunca en tu primera sesión ni a mitad de un puzle. Una sola compra los quita para siempre.</p>
+      </div>
+      <footer>
+        <span>© 2026 AImagination Studio · Madrid</span>
+        <a href="privacy.html">Política de privacidad</a>
+        <a href="terms.html">Términos de servicio</a>
+        <a href="mailto:aimagination.media@gmail.com">Contacto</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    const SUPPORTED_LANGS = ["en", "es"];
+    const TITLES = {"en": "Tinta — an ink puzzle game for Android", "es": "Tinta — un juego de puzles de tinta para Android"};
+    function detectLang() {
+      const saved = localStorage.getItem('tinta_lang');
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+      const prefix = (navigator.language || 'en').toLowerCase().split('-')[0];
+      return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
+    }
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
+      SUPPORTED_LANGS.forEach(function (l) {
+        document.getElementById('content-' + l).classList.toggle('hidden', l !== lang);
+      });
+      document.title = TITLES[lang];
+      document.documentElement.lang = lang;
+      document.getElementById('lang-select').value = lang;
+      localStorage.setItem('tinta_lang', lang);
+    }
+    setLang(detectLang());
+  </script>
+</body>
+</html>
