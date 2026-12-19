@@ -5108,7 +5108,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-25 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5118,7 +5118,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-25 14:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5234,11 +5234,11 @@
         "video_id": "VTD60rZjzOI",
         "thumbnail": "https://img.youtube.com/vi/VTD60rZjzOI/hqdefault.jpg",
         "published_at": "2026-12-19T14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_4k_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #09",
@@ -5256,11 +5256,11 @@
         "video_id": "IW8BsPWLrgU",
         "thumbnail": "https://img.youtube.com/vi/IW8BsPWLrgU/hqdefault.jpg",
         "published_at": "2026-12-19 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #07",
@@ -10984,6 +10984,28 @@
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #08",
+            "video_id": "IW8BsPWLrgU",
+            "thumbnail": "https://img.youtube.com/vi/IW8BsPWLrgU/hqdefault.jpg",
+            "published_at": "2026-12-19 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️",
+            "video_id": "VTD60rZjzOI",
+            "thumbnail": "https://img.youtube.com/vi/VTD60rZjzOI/hqdefault.jpg",
+            "published_at": "2026-12-19T14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_4k_en",
             "embed": "ok"
           }
         ]

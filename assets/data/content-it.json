@@ -5431,7 +5431,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-25 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5441,7 +5441,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-25 14:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5557,11 +5557,11 @@
         "video_id": "pLmVAZWVv24",
         "thumbnail": "https://img.youtube.com/vi/pLmVAZWVv24/hqdefault.jpg",
         "published_at": "2026-12-19T14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_4k_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #09",
@@ -5579,11 +5579,11 @@
         "video_id": "hChWHZuvbqk",
         "thumbnail": "https://img.youtube.com/vi/hChWHZuvbqk/hqdefault.jpg",
         "published_at": "2026-12-19 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #07",
@@ -10333,6 +10333,28 @@
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
             "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #08",
+            "video_id": "hChWHZuvbqk",
+            "thumbnail": "https://img.youtube.com/vi/hChWHZuvbqk/hqdefault.jpg",
+            "published_at": "2026-12-19 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — Vero o Falso: 100 frasi che suonano TROPPO sicure ⚖️",
+            "video_id": "pLmVAZWVv24",
+            "thumbnail": "https://img.youtube.com/vi/pLmVAZWVv24/hqdefault.jpg",
+            "published_at": "2026-12-19T14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_4k_it",
             "embed": "ok"
           }
         ]
