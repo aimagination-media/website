@@ -4844,11 +4844,11 @@
         "video_id": "OUTaJmixTa0",
         "thumbnail": "https://img.youtube.com/vi/OUTaJmixTa0/hqdefault.jpg",
         "published_at": "2026-12-19T19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #09",
@@ -4866,11 +4866,11 @@
         "video_id": "TES1SGJyMCE",
         "thumbnail": "https://img.youtube.com/vi/TES1SGJyMCE/hqdefault.jpg",
         "published_at": "2026-12-19 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #07",
@@ -10779,6 +10779,28 @@
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #08",
+            "video_id": "TES1SGJyMCE",
+            "thumbnail": "https://img.youtube.com/vi/TES1SGJyMCE/hqdefault.jpg",
+            "published_at": "2026-12-19 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General Quiz — 100 verdadero o falso: tu instinto MIENTE ⚡",
+            "video_id": "OUTaJmixTa0",
+            "thumbnail": "https://img.youtube.com/vi/OUTaJmixTa0/hqdefault.jpg",
+            "published_at": "2026-12-19T19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_4k_es",
             "embed": "ok"
           }
         ]
