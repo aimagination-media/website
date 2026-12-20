@@ -30,7 +30,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "gone"
       },
       {
         "title": "El fondo petrolero de Noruega, dividido por persona",
@@ -40,7 +41,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "gone"
       },
       {
         "title": "La riqueza de los hogares de EE. UU. promedia $1 millón — el hogar del medio tiene mucho menos",
@@ -127,7 +129,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "Cada noruego es millonario, sobre el papel",
@@ -137,7 +140,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLInuApFq9FRw",
-        "video_type": "numbers_4k_es"
+        "video_type": "numbers_4k_es",
+        "embed": "off"
       },
       {
         "title": "El beneficio de Saudi Aramco, dividido entre cada saudí",
@@ -147,7 +151,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "Gasto en salud de Estados Unidos, dividido entre cada estadounidense",
@@ -157,7 +162,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "Ingresos globales de las aerolíneas, divididos entre cada pasajero",
@@ -167,7 +173,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "La bóveda de oro de Alemania, dividida por persona",
@@ -177,7 +184,8 @@
         "state": "UPLOADED",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "El beneficio de Ferrari, dividido por auto",
@@ -187,7 +195,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "El valor de Nvidia, dividido por empleado",
@@ -197,7 +206,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
-        "video_type": "numbers_short_es"
+        "video_type": "numbers_short_es",
+        "embed": "off"
       },
       {
         "title": "Todo el presupuesto de la UE, dividido entre cada ciudadano de la UE",
@@ -235,7 +245,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "El beneficio de Ferrari, dividido por auto",
@@ -245,7 +256,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "Ingresos globales de las aerolíneas, divididos entre cada pasajero",
@@ -255,7 +267,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "Gasto en salud de Estados Unidos, dividido entre cada estadounidense",
@@ -265,7 +278,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "El beneficio de Saudi Aramco, dividido entre cada saudí",
@@ -275,7 +289,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "Deuda nacional de Estados Unidos, dividida por persona",
@@ -302,7 +317,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLInuApFq9FRw",
-            "video_type": "numbers_4k_es"
+            "video_type": "numbers_4k_es",
+            "embed": "off"
           },
           {
             "title": "Perú exportó US$15 mil millones en agro. 7 de 10 empleos informales",
@@ -329,7 +345,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXxoecGWR2RE",
-            "video_type": "numbers_short_es"
+            "video_type": "numbers_short_es",
+            "embed": "off"
           },
           {
             "title": "Los precios de la vivienda en EE. UU. se triplicaron desde 1995 — la mitad fue inflación",
@@ -3014,7 +3031,8 @@
         "state": "UPLOADED",
         "serie": "na",
         "playlist_id": "PLGNrXAAK160E",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #01",
@@ -4864,7 +4882,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #14",
@@ -4874,7 +4893,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #13",
@@ -4884,7 +4904,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #12",
@@ -4894,7 +4915,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #11",
@@ -4904,7 +4926,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #10",
@@ -4914,7 +4937,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General Quiz — 100 verdadero o falso: tu instinto MIENTE ⚡",
@@ -5085,7 +5109,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲",
@@ -5106,7 +5131,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
@@ -5116,7 +5142,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
@@ -5126,7 +5153,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #04",
@@ -5136,7 +5164,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #03",
@@ -5156,7 +5185,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #01",
@@ -5166,7 +5196,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #13",
@@ -5176,7 +5207,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #12",
@@ -5186,7 +5218,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #11",
@@ -5196,7 +5229,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #10",
@@ -5216,7 +5250,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #09",
@@ -5226,7 +5261,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #08",
@@ -5236,7 +5272,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #07",
@@ -5256,7 +5293,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLH9FZXkaO3Eg",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #06",
@@ -5266,7 +5304,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #05",
@@ -5286,7 +5325,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #03",
@@ -5296,7 +5336,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #02",
@@ -5306,7 +5347,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #01",
@@ -5316,7 +5358,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #13",
@@ -5326,7 +5369,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #12",
@@ -5336,7 +5380,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰",
@@ -5346,7 +5391,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #11",
@@ -5356,7 +5402,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #10",
@@ -5366,7 +5413,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #09",
@@ -5386,7 +5434,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #07",
@@ -5396,7 +5445,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #06",
@@ -5406,7 +5456,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál es más alto entre las ruinas? Stonehenge vs Machu Picchu, 42 rondas 🏛️",
@@ -5416,7 +5467,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #05",
@@ -5426,7 +5478,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #04",
@@ -5436,7 +5489,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #03",
@@ -5446,7 +5500,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Cultura general con truco — ¿Solo el 1% acierta las 35 preguntas? 🧠 | Short #06",
@@ -5466,7 +5521,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #02",
@@ -5476,7 +5532,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Banderas de Asia Quiz — ¿Eres del 1% que las clava? 🎌 | Short #02",
@@ -5486,7 +5543,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #01",
@@ -5496,7 +5554,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #06",
@@ -5506,7 +5565,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄",
@@ -5516,7 +5576,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #13",
@@ -5546,7 +5607,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál pesa más? 36 animales extintos: Oso de las cavernas vs Cuaga 🐻",
@@ -5556,7 +5618,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #10",
@@ -5576,7 +5639,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #08",
@@ -5586,7 +5650,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #07",
@@ -5606,7 +5671,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #05",
@@ -5616,7 +5682,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #04",
@@ -5626,7 +5693,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰",
@@ -5636,7 +5704,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #03",
@@ -5646,7 +5715,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #02",
@@ -5656,7 +5726,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #01",
@@ -5666,7 +5737,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #03",
@@ -5676,7 +5748,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #05",
@@ -5686,7 +5759,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #05",
@@ -5696,7 +5770,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Quiz Cultura General Imposible: 50 Preguntas, ¿te creías erudito? 📚",
@@ -5706,7 +5781,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLdhzEf53uryM",
-        "video_type": "quiz_4k_en"
+        "video_type": "quiz_4k_en",
+        "embed": "off"
       },
       {
         "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #04",
@@ -5716,7 +5792,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #04",
@@ -5726,7 +5803,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #12",
@@ -5736,7 +5814,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #01",
@@ -5746,7 +5825,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #11",
@@ -5756,7 +5836,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #02",
@@ -5766,7 +5847,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #10",
@@ -5776,7 +5858,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #09",
@@ -5786,7 +5869,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #09",
@@ -5796,7 +5880,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢",
@@ -5806,7 +5891,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #07",
@@ -5816,7 +5902,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #07",
@@ -5826,7 +5913,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #04",
@@ -5836,7 +5924,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #04",
@@ -5846,7 +5935,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #03",
@@ -5856,7 +5946,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Santa Sofía vs Taj Mahal: ¿Cuál es más alto? 15 edificios en 42 rondas 🏛️",
@@ -5866,7 +5957,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #03",
@@ -5876,7 +5968,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Biología humana: 35 preguntas que casi TODOS contestan de oídas 🦴 | Short #03",
@@ -5886,7 +5979,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #02",
@@ -5896,7 +5990,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #06",
@@ -5906,7 +6001,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Cultura general: ¿Se te CRUZAN 40 datos de cada día que das por ciertos? 🤯 | Short #08",
@@ -5937,7 +6033,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #08",
@@ -5947,7 +6044,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #01",
@@ -5957,7 +6055,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Qué cohete es más alto? Transbordador Espacial vs Electron, 42 rondas 🚀",
@@ -5967,7 +6066,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #06",
@@ -5977,7 +6077,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Cultura general quiz — ¿Te TRAGASTE los mitos de andar por casa? | 40 🏠 | Short #03",
@@ -6074,17 +6175,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
-      },
-      {
-        "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖",
-        "video_id": "1Kd4j92Bu4I",
-        "thumbnail": "https://img.youtube.com/vi/1Kd4j92Bu4I/hqdefault.jpg",
-        "published_at": "2026-10-28 19:00:00",
-        "state": "published",
-        "serie": "na",
-        "playlist_id": "PLIkK-2q_itRk",
-        "video_type": "versus_4k_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Cultura general con truco — ¿Solo el 1% acierta las 35 preguntas? 🧠 | Short #09",
@@ -6094,7 +6186,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #10",
@@ -6114,7 +6207,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #06",
@@ -6174,7 +6268,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "off"
       },
       {
         "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #03",
@@ -6354,7 +6449,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #02",
@@ -6364,7 +6460,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #02",
@@ -6374,7 +6471,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #01",
@@ -6384,7 +6482,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #01",
@@ -6394,7 +6493,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_short_es"
+        "video_type": "versus_short_es",
+        "embed": "off"
       },
       {
         "title": "Banderas de América Quiz — ¿Reconoces las 55 del continente? 🌎 | Short #04",
@@ -6404,7 +6504,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Funciones de los órganos: ¿te crees MÉDICO ante estas 35 preguntas? 🫀 | Short #05",
@@ -8887,16 +8988,6 @@
         "title": "OMNIA VS: Naturaleza",
         "videos": [
           {
-            "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖",
-            "video_id": "1Kd4j92Bu4I",
-            "thumbnail": "https://img.youtube.com/vi/1Kd4j92Bu4I/hqdefault.jpg",
-            "published_at": "2026-10-28 19:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_4k_es"
-          },
-          {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #01",
             "video_id": "4ptQanGwdxk",
             "thumbnail": "https://img.youtube.com/vi/4ptQanGwdxk/hqdefault.jpg",
@@ -8904,7 +8995,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #05",
@@ -8914,7 +9006,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento",
@@ -8935,7 +9028,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #02",
@@ -8945,7 +9039,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #03",
@@ -8955,7 +9050,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #04",
@@ -8965,7 +9061,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #07",
@@ -8975,7 +9072,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "🪐 Plutón vs Luna en el sistema solar: tamaño, distancia y descubrimiento | Short #09",
@@ -8985,7 +9083,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #02",
@@ -8995,7 +9094,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #01",
@@ -9005,7 +9105,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #04",
@@ -9015,7 +9116,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #05",
@@ -9025,7 +9127,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #03",
@@ -9035,7 +9138,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál pesa más? 36 animales extintos: Oso de las cavernas vs Cuaga 🐻",
@@ -9045,7 +9149,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIkK-2q_itRk",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           }
         ]
       },
@@ -9072,7 +9177,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #02",
@@ -9082,7 +9188,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #03",
@@ -9092,7 +9199,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #05",
@@ -9102,7 +9210,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #12",
@@ -9156,7 +9265,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_short_es"
+            "video_type": "versus_short_es",
+            "embed": "off"
           },
           {
             "title": "¿Qué cohete es más alto? Transbordador Espacial vs Electron, 42 rondas 🚀",
@@ -9166,7 +9276,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           },
           {
             "title": "Santa Sofía vs Taj Mahal: ¿Cuál es más alto? 15 edificios en 42 rondas 🏛️",
@@ -9176,7 +9287,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           },
           {
             "title": "¿Cuál es más alto entre las ruinas? Stonehenge vs Machu Picchu, 42 rondas 🏛️",
@@ -9186,7 +9298,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           }
         ]
       },
@@ -9202,7 +9315,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLH9FZXkaO3Eg",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           }
         ]
       },
@@ -9658,7 +9772,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #02",
@@ -9668,7 +9783,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Biología vegetal: ¿CUÁNTAS de estas 50 preguntas de plantas clavas? 🌱",
@@ -9678,7 +9794,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "🧬 Biología de secundaria: ¿Solo el 1% aprueba las 50 preguntas? | Short #07",
@@ -9721,7 +9838,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           }
         ]
       },
@@ -10585,7 +10703,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Cultura general con truco — ¿Solo el 1% acierta las 35 preguntas? 🧠 | Short #10",
@@ -10595,7 +10714,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰",
@@ -10605,7 +10725,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒",
@@ -10615,7 +10736,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #01",
@@ -10625,7 +10747,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #02",
@@ -10635,7 +10758,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #04",
@@ -10645,7 +10769,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #05",
@@ -10655,7 +10780,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #06",
@@ -10665,7 +10791,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲",
@@ -10686,7 +10813,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #08",
@@ -10696,7 +10824,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Monumentos famosos: ¿la CIUDAD o nada más que la foto? 40 preguntas 🏰 | Short #13",
@@ -11092,7 +11221,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #01",
@@ -11102,7 +11232,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #02",
@@ -11112,7 +11243,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #03",
@@ -11122,7 +11254,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰",
@@ -11132,7 +11265,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #04",
@@ -11142,7 +11276,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #05",
@@ -11152,7 +11287,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #06",
@@ -11162,7 +11298,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #08",
@@ -11172,7 +11309,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #09",
@@ -11182,7 +11320,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Comida callejera por país: ¿Puedes nombrar los 40 puestos del mundo? 🍢 | Short #11",
@@ -11192,7 +11331,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄",
@@ -11202,7 +11342,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #01",
@@ -11212,7 +11353,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #02",
@@ -11222,7 +11364,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #03",
@@ -11232,7 +11375,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #04",
@@ -11242,7 +11386,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #05",
@@ -11252,7 +11397,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #06",
@@ -11262,7 +11408,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #07",
@@ -11272,7 +11419,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #08",
@@ -11282,7 +11430,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #10",
@@ -11292,7 +11441,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #11",
@@ -11302,7 +11452,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #12",
@@ -11312,7 +11463,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #13",
@@ -11322,7 +11474,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #01",
@@ -11332,7 +11485,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #02",
@@ -11342,7 +11496,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #03",
@@ -11352,7 +11507,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #04",
@@ -11362,7 +11518,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #06",
@@ -11372,7 +11529,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #08",
@@ -11382,7 +11540,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #09",
@@ -11392,7 +11551,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #11",
@@ -11402,7 +11562,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #12",
@@ -11412,7 +11573,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #13",
@@ -11422,7 +11584,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           }
         ]
       },
@@ -11768,7 +11931,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #04",
@@ -11778,7 +11942,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #05",
@@ -11788,7 +11953,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #06",
@@ -11798,7 +11964,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de Asia Quiz — ¿Eres del 1% que las clava? 🎌 | Short #02",
@@ -11808,7 +11975,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de América Quiz — ¿Reconoces las 55 del continente? 🌎 | Short #11",
@@ -11818,7 +11986,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           }
         ]
       },
@@ -11944,7 +12113,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #03",
@@ -11954,7 +12124,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #04",
@@ -11964,7 +12135,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #07",
@@ -11974,7 +12146,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #09",
@@ -11984,7 +12157,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #10",
@@ -11994,7 +12168,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #11",
@@ -12004,7 +12179,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "⚽ Quiz Banderas Mundial 2026 – ¿Conoces las 48 Selecciones? | Short #12",
@@ -12014,7 +12190,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz9qtKUoidt9gLd-ebx5Kobh",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           }
         ]
       },
@@ -12218,7 +12395,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdhzEf53uryM",
-            "video_type": "quiz_4k_en"
+            "video_type": "quiz_4k_en",
+            "embed": "off"
           }
         ]
       },
