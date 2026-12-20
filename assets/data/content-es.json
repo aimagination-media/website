@@ -38,11 +38,11 @@
         "video_id": "6nNe4Bs7PTY",
         "thumbnail": "https://img.youtube.com/vi/6nNe4Bs7PTY/hqdefault.jpg",
         "published_at": "2026-12-20 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLFGzkrWU0YwY",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "La riqueza de los hogares de EE. UU. promedia $1 millón — el hogar del medio tiene mucho menos",
@@ -297,6 +297,17 @@
             "video_id": "aozOPxSad5U",
             "thumbnail": "https://img.youtube.com/vi/aozOPxSad5U/hqdefault.jpg",
             "published_at": "2026-12-16 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLFGzkrWU0YwY",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "El fondo petrolero de Noruega, dividido por persona",
+            "video_id": "6nNe4Bs7PTY",
+            "thumbnail": "https://img.youtube.com/vi/6nNe4Bs7PTY/hqdefault.jpg",
+            "published_at": "2026-12-20 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFGzkrWU0YwY",
@@ -4934,11 +4945,11 @@
         "video_id": "t5ElXdVjWsg",
         "thumbnail": "https://img.youtube.com/vi/t5ElXdVjWsg/hqdefault.jpg",
         "published_at": "2026-12-20 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General Quiz — 100 verdadero o falso: tu instinto MIENTE ⚡",
@@ -10946,6 +10957,17 @@
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_4k_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #10",
+            "video_id": "t5ElXdVjWsg",
+            "thumbnail": "https://img.youtube.com/vi/t5ElXdVjWsg/hqdefault.jpg",
+            "published_at": "2026-12-20 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
             "embed": "ok"
           }
         ]

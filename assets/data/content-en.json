@@ -5344,11 +5344,11 @@
         "video_id": "9ucGacZbh1c",
         "thumbnail": "https://img.youtube.com/vi/9ucGacZbh1c/hqdefault.jpg",
         "published_at": "2026-12-20 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #10",
@@ -11195,6 +11195,17 @@
             "video_id": "FDQHIx615nc",
             "thumbnail": "https://img.youtube.com/vi/FDQHIx615nc/hqdefault.jpg",
             "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #11",
+            "video_id": "9ucGacZbh1c",
+            "thumbnail": "https://img.youtube.com/vi/9ucGacZbh1c/hqdefault.jpg",
+            "published_at": "2026-12-20 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
