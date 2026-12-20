@@ -3488,7 +3488,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
-        "state": "QA1_IN_PROGRESS",
+        "state": "BAD_VIDEO_DROP",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_4k_en"

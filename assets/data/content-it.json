@@ -9,10 +9,11 @@
         "video_id": "4ffTIsKIQDY",
         "thumbnail": "https://img.youtube.com/vi/4ffTIsKIQDY/hqdefault.jpg",
         "published_at": "2026-12-18 14:00:00",
-        "state": "PRODUCED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it"
+        "video_type": "numbers_short_it",
+        "embed": "ok"
       },
       {
         "title": "Perù, 15 mld $ di export agricolo. 7 lavori su 10 informali",
@@ -30,10 +31,11 @@
         "video_id": "OhT6R6T744A",
         "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
         "published_at": "2026-12-17 14:00:00",
-        "state": "PRODUCED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it"
+        "video_type": "numbers_short_it",
+        "embed": "ok"
       },
       {
         "title": "Debito nazionale USA, diviso per persona",
@@ -256,6 +258,28 @@
             "video_id": "rF_iuFkKTuo",
             "thumbnail": "https://img.youtube.com/vi/rF_iuFkKTuo/hqdefault.jpg",
             "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "La retribuzione media in Germania nasconde 661 € al mese",
+            "video_id": "OhT6R6T744A",
+            "thumbnail": "https://img.youtube.com/vi/OhT6R6T744A/hqdefault.jpg",
+            "published_at": "2026-12-17 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "La ricchezza media delle famiglie USA è 1 milione di dollari — il centro ha molto meno",
+            "video_id": "4ffTIsKIQDY",
+            "thumbnail": "https://img.youtube.com/vi/4ffTIsKIQDY/hqdefault.jpg",
+            "published_at": "2026-12-18 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",

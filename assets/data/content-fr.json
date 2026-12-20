@@ -9,10 +9,11 @@
         "video_id": "KbaoFxyknxQ",
         "thumbnail": "https://img.youtube.com/vi/KbaoFxyknxQ/hqdefault.jpg",
         "published_at": "2026-12-18 15:00:00",
-        "state": "PRODUCED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
-        "video_type": "numbers_short_fr"
+        "video_type": "numbers_short_fr",
+        "embed": "ok"
       },
       {
         "title": "Pérou, 15 Md$ d’exportations agricoles et 7 emplois sur 10 informels",
@@ -30,10 +31,11 @@
         "video_id": "d1T1JzcEwJI",
         "thumbnail": "https://img.youtube.com/vi/d1T1JzcEwJI/hqdefault.jpg",
         "published_at": "2026-12-17 15:00:00",
-        "state": "PRODUCED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
-        "video_type": "numbers_short_fr"
+        "video_type": "numbers_short_fr",
+        "embed": "ok"
       },
       {
         "title": "Dette nationale des États-Unis, divisée par personne",
@@ -256,6 +258,28 @@
             "video_id": "BL5CkCUVVJg",
             "thumbnail": "https://img.youtube.com/vi/BL5CkCUVVJg/hqdefault.jpg",
             "published_at": "2026-12-15 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Le salaire moyen en Allemagne cache 661 € par mois",
+            "video_id": "d1T1JzcEwJI",
+            "thumbnail": "https://img.youtube.com/vi/d1T1JzcEwJI/hqdefault.jpg",
+            "published_at": "2026-12-17 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "La richesse des ménages américains s'élève en moyenne à 1 million $ — le milieu en a bien moins",
+            "video_id": "KbaoFxyknxQ",
+            "thumbnail": "https://img.youtube.com/vi/KbaoFxyknxQ/hqdefault.jpg",
+            "published_at": "2026-12-18 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcxoEFenvano",
