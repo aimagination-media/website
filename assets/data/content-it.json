@@ -1670,16 +1670,6 @@
         "video_type": "quiz_short_it"
       },
       {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #22",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
         "title": "Cultura Generale Quiz: 40 miti da sfatare che a casa credevi veri 🏠 | Short #02",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1775,16 +1765,6 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #23",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -5446,6 +5426,26 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "BAD_VIDEO_DROP",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #23",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-26 17:00:00",
+        "state": "RENDERING",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #22",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-26 14:00:00",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"

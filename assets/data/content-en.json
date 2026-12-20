@@ -1834,16 +1834,6 @@
         "video_type": "quiz_short_en"
       },
       {
-        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #22",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
-      },
-      {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #05",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2405,16 +2395,6 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #08",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
-      },
-      {
-        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #23",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5102,6 +5082,26 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_4k_en"
+      },
+      {
+        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #23",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-26 17:00:00",
+        "state": "RENDERING",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #22",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-26 14:00:00",
+        "state": "RENDERING",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #21",
