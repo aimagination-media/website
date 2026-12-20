@@ -4722,7 +4722,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-26 22:00:00",
-        "state": "FAILED",
+        "state": "RENDERING",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -4732,7 +4732,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-26 19:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
