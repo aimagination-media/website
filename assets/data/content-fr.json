@@ -5,6 +5,16 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "L'inflation des courses en zone euro a ralenti — Le panier n'a jamais baissé",
+        "video_id": "eqplVU_M6wk",
+        "thumbnail": "https://img.youtube.com/vi/eqplVU_M6wk/hqdefault.jpg",
+        "published_at": "2026-12-21 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLcxoEFenvano",
+        "video_type": "numbers_short_fr"
+      },
+      {
         "title": "Le fonds pétrolier de la Norvège, divisé par habitant",
         "video_id": "dWdQSoU8yzU",
         "thumbnail": "https://img.youtube.com/vi/dWdQSoU8yzU/hqdefault.jpg",
@@ -12,8 +22,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "La richesse des ménages américains s'élève en moyenne à 1 million $ — le milieu en a bien moins",
@@ -97,11 +106,10 @@
         "video_id": "uDZDxgE1G0w",
         "thumbnail": "https://img.youtube.com/vi/uDZDxgE1G0w/hqdefault.jpg",
         "published_at": "2026-12-12 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "Chaque Norvégien est millionnaire, sur le papier",
@@ -111,74 +119,67 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLBICBlOhF-bQ",
-        "video_type": "numbers_4k_fr",
-        "embed": "off"
+        "video_type": "numbers_4k_fr"
       },
       {
         "title": "Le bénéfice de Saudi Aramco, divisé par chaque Saoudien",
         "video_id": "-cjLOyqQw1M",
         "thumbnail": "https://img.youtube.com/vi/-cjLOyqQw1M/hqdefault.jpg",
         "published_at": "2026-12-11 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "Dépenses de santé des États-Unis, divisées par chaque Américain",
         "video_id": "elmkOkrVg-A",
         "thumbnail": "https://img.youtube.com/vi/elmkOkrVg-A/hqdefault.jpg",
         "published_at": "2026-12-10 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "Recettes mondiales des compagnies aériennes, divisées par chaque passager",
         "video_id": "4cwcuw31DgI",
         "thumbnail": "https://img.youtube.com/vi/4cwcuw31DgI/hqdefault.jpg",
         "published_at": "2026-12-09 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "La chambre forte d'or de l'Allemagne, divisée par personne",
         "video_id": "uflhf_1ZHKY",
         "thumbnail": "https://img.youtube.com/vi/uflhf_1ZHKY/hqdefault.jpg",
         "published_at": "2026-12-08 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "Le bénéfice de Ferrari, divisé par voiture",
         "video_id": "YcBxLg8SfAM",
         "thumbnail": "https://img.youtube.com/vi/YcBxLg8SfAM/hqdefault.jpg",
         "published_at": "2026-12-07 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "La valeur de Nvidia, divisée par employé",
         "video_id": "z4QAnUJJdD8",
         "thumbnail": "https://img.youtube.com/vi/z4QAnUJJdD8/hqdefault.jpg",
         "published_at": "2026-12-06 15:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLCKgp-kVhvCM",
-        "video_type": "numbers_short_fr",
-        "embed": "off"
+        "video_type": "numbers_short_fr"
       },
       {
         "title": "Le budget entier de l'UE, divisé par chaque citoyen de l'UE",
@@ -197,6 +198,66 @@
         "id": "PLCKgp-kVhvCM",
         "title": "Divisé par tous",
         "videos": [
+          {
+            "title": "La valeur de Nvidia, divisée par employé",
+            "video_id": "z4QAnUJJdD8",
+            "thumbnail": "https://img.youtube.com/vi/z4QAnUJJdD8/hqdefault.jpg",
+            "published_at": "2026-12-06 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
+          {
+            "title": "Le bénéfice de Ferrari, divisé par voiture",
+            "video_id": "YcBxLg8SfAM",
+            "thumbnail": "https://img.youtube.com/vi/YcBxLg8SfAM/hqdefault.jpg",
+            "published_at": "2026-12-07 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
+          {
+            "title": "La chambre forte d'or de l'Allemagne, divisée par personne",
+            "video_id": "uflhf_1ZHKY",
+            "thumbnail": "https://img.youtube.com/vi/uflhf_1ZHKY/hqdefault.jpg",
+            "published_at": "2026-12-08 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
+          {
+            "title": "Recettes mondiales des compagnies aériennes, divisées par chaque passager",
+            "video_id": "4cwcuw31DgI",
+            "thumbnail": "https://img.youtube.com/vi/4cwcuw31DgI/hqdefault.jpg",
+            "published_at": "2026-12-09 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
+          {
+            "title": "Dépenses de santé des États-Unis, divisées par chaque Américain",
+            "video_id": "elmkOkrVg-A",
+            "thumbnail": "https://img.youtube.com/vi/elmkOkrVg-A/hqdefault.jpg",
+            "published_at": "2026-12-10 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
+          {
+            "title": "Le bénéfice de Saudi Aramco, divisé par chaque Saoudien",
+            "video_id": "-cjLOyqQw1M",
+            "thumbnail": "https://img.youtube.com/vi/-cjLOyqQw1M/hqdefault.jpg",
+            "published_at": "2026-12-11 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLCKgp-kVhvCM",
+            "video_type": "numbers_short_fr"
+          },
           {
             "title": "Dette nationale des États-Unis, divisée par personne",
             "video_id": "vcm0QAzbcY8",
@@ -222,8 +283,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLBICBlOhF-bQ",
-            "video_type": "numbers_4k_fr",
-            "embed": "off"
+            "video_type": "numbers_4k_fr"
           },
           {
             "title": "Pérou, 15 Md$ d’exportations agricoles et 7 emplois sur 10 informels",
@@ -242,6 +302,16 @@
         "id": "PLcxoEFenvano",
         "title": "Redessiné",
         "videos": [
+          {
+            "title": "Le total des exportations de la Chine éclipse celui de l'Allemagne — jusqu'à la division par habitant",
+            "video_id": "uDZDxgE1G0w",
+            "thumbnail": "https://img.youtube.com/vi/uDZDxgE1G0w/hqdefault.jpg",
+            "published_at": "2026-12-12 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr"
+          },
           {
             "title": "Les prix des maisons aux États-Unis ont triplé depuis 1995 — la moitié relevait de l'inflation",
             "video_id": "NucXglSS3VA",
@@ -1068,17 +1138,6 @@
         "video_type": "quiz_short_fr"
       },
       {
-        "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short",
-        "video_id": "9T2Mp6kN22Q",
-        "thumbnail": "https://img.youtube.com/vi/9T2Mp6kN22Q/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLY_wtGicSjH4",
-        "video_type": "quiz_short_fr",
-        "embed": "ok"
-      },
-      {
         "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short #12",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1418,17 +1477,6 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
-      },
-      {
-        "title": "🩺 Mythes Médicaux : Vrai ou Faux ? Seuls les Médecins Réussissent à 100% | Short #09",
-        "video_id": "AtjGPg4L2MY",
-        "thumbnail": "https://img.youtube.com/vi/AtjGPg4L2MY/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLDNBSGVJHbIc",
-        "video_type": "quiz_short_fr",
-        "embed": "ok"
       },
       {
         "title": "🧠 Corps Humain : Seuls 2% Réussissent ce Quiz de 50 Faits Incroyables ! | Short #13",
@@ -3392,17 +3440,6 @@
         "video_type": "quiz_4k_fr"
       },
       {
-        "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #15",
-        "video_id": "9wHaacyOX8A",
-        "thumbnail": "https://img.youtube.com/vi/9wHaacyOX8A/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "ok"
-      },
-      {
         "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #30",
         "video_id": "NrC00o-Y9pg",
         "thumbnail": "https://img.youtube.com/vi/NrC00o-Y9pg/hqdefault.jpg",
@@ -3421,19 +3458,7 @@
         "state": "UPLOADED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
-      },
-      {
-        "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #14",
-        "video_id": "RhTS652Oc_E",
-        "thumbnail": "https://img.youtube.com/vi/RhTS652Oc_E/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "ok"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #23",
@@ -5133,8 +5158,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #14",
@@ -5144,8 +5168,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #13",
@@ -5155,8 +5178,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #12",
@@ -5166,8 +5188,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #11",
@@ -5177,8 +5198,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #10",
@@ -5188,8 +5208,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Culture générale — 100 vrai ou faux, votre INSTINCT craque au centième 🏁",
@@ -5360,8 +5379,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲",
@@ -5382,8 +5400,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #06",
@@ -5393,8 +5410,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #05",
@@ -5404,8 +5420,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #04",
@@ -5415,8 +5430,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #03",
@@ -5426,8 +5440,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #02",
@@ -5437,8 +5450,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #01",
@@ -5448,8 +5460,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #13",
@@ -5459,8 +5470,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #12",
@@ -5470,8 +5480,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #11",
@@ -5481,8 +5490,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #10",
@@ -5502,8 +5510,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #09",
@@ -5513,8 +5520,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #08",
@@ -5524,8 +5530,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quel jeu vidéo a vendu le plus ? Wii Sports vs Call of Duty, 42 duels 🎮",
@@ -5535,8 +5540,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLb5xyF9KSjew",
-        "video_type": "versus_4k_fr",
-        "embed": "off"
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #07",
@@ -5556,8 +5560,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #05",
@@ -5577,8 +5580,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #03",
@@ -5588,8 +5590,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #02",
@@ -5599,8 +5600,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #01",
@@ -5610,8 +5610,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #13",
@@ -5621,8 +5620,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #12",
@@ -5632,8 +5630,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️",
@@ -5643,8 +5640,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #11",
@@ -5654,8 +5650,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #10",
@@ -5665,8 +5660,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #09",
@@ -5686,8 +5680,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #07",
@@ -5697,8 +5690,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #06",
@@ -5708,8 +5700,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Lequel est le plus haut ? 42 monuments antiques, Stonehenge ou Machu Picchu 🏛️",
@@ -5719,8 +5710,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_4k_fr",
-        "embed": "off"
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #05",
@@ -5730,8 +5720,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #04",
@@ -5741,8 +5730,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #03",
@@ -5752,8 +5740,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Éclipses solaires — Moins de 8 % réussissent les 50 questions 🌑 | Short #05",
@@ -5763,8 +5750,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXrrpaYU2HwQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #13",
@@ -5784,8 +5770,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #01",
@@ -5795,8 +5780,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #10",
@@ -5816,8 +5800,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #09",
@@ -5847,8 +5830,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Plus lourd ou plus léger ? 36 animaux disparus dont l'ours des cavernes 🦴",
@@ -5858,8 +5840,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_4k_fr",
-        "embed": "off"
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #06",
@@ -5869,8 +5850,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #05",
@@ -5890,8 +5870,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #04",
@@ -5901,8 +5880,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #03",
@@ -5912,8 +5890,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #02",
@@ -5923,8 +5900,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #01",
@@ -5934,8 +5910,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #03",
@@ -5945,8 +5920,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #15",
@@ -5956,8 +5930,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : tu te crois vraiment INCOLLABLE ? 🧠",
@@ -5967,8 +5940,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIX8SR-QYOp4",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #05",
@@ -5978,8 +5950,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Elon Musk — 75 Questions pour les vrais fans 🚀 | Short #02",
@@ -5989,8 +5960,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLLomiHX_HYH8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #02",
@@ -6011,8 +5981,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #12",
@@ -6022,8 +5991,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #01",
@@ -6033,8 +6001,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #09",
@@ -6044,8 +6011,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #02",
@@ -6055,8 +6021,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #08",
@@ -6066,8 +6031,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #09",
@@ -6077,8 +6041,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #06",
@@ -6088,8 +6051,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮",
@@ -6099,8 +6061,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #07",
@@ -6110,8 +6071,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #05",
@@ -6121,8 +6081,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #04",
@@ -6132,8 +6091,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #03",
@@ -6143,8 +6101,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Sainte-Sophie ou Taj Mahal : quel bâtiment est le plus haut ? 42 duels 🏛️",
@@ -6154,8 +6111,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_4k_fr",
-        "embed": "off"
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #01",
@@ -6165,8 +6121,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #11",
@@ -6176,8 +6131,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLA18WKJBm9e8",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #02",
@@ -6187,8 +6141,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #06",
@@ -6198,8 +6151,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Quiz culture générale : tu CONFONDS encore ces 40 faits du quotidien ? 🔀 | Short #08",
@@ -6230,8 +6182,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Quiz culture générale : QUI GOBE ces 40 idées reçues du quotidien ? 🏠 | Short #12",
@@ -6251,8 +6202,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLddJLQLt5hQQ",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Quelle fusée est la plus haute ? Navette spatiale ou Electron, 42 duels 🚀",
@@ -6262,8 +6212,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_4k_fr",
-        "embed": "off"
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #06",
@@ -6273,8 +6222,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Quiz culture générale : QUI GOBE ces 40 idées reçues du quotidien ? 🏠 | Short #03",
@@ -6371,8 +6319,17 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕",
+        "video_id": "wJIHYfSVzqM",
+        "thumbnail": "https://img.youtube.com/vi/wJIHYfSVzqM/hqdefault.jpg",
+        "published_at": "2026-10-28 15:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLddJLQLt5hQQ",
+        "video_type": "versus_4k_fr"
       },
       {
         "title": "Culture générale : 35 questions faciles que presque personne ne réussit 🔥 | Short #09",
@@ -6382,8 +6339,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #10",
@@ -6403,8 +6359,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #06",
@@ -6464,8 +6419,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLa8TtmnkqmJw",
-        "video_type": "quiz_4k_fr",
-        "embed": "off"
+        "video_type": "quiz_4k_fr"
       },
       {
         "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #03",
@@ -6645,8 +6599,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #02",
@@ -6656,8 +6609,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLa8TtmnkqmJw",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #02",
@@ -6667,8 +6619,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #01",
@@ -6678,8 +6629,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLa8TtmnkqmJw",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #01",
@@ -6689,8 +6639,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLR3AVUjUzAfk",
-        "video_type": "versus_short_fr",
-        "embed": "off"
+        "video_type": "versus_short_fr"
       },
       {
         "title": "Drapeaux d'Amérique — Seuls les experts cartonnent vraiment les 55 🌎 | Short #04",
@@ -6700,8 +6649,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLbLJrSReExug",
-        "video_type": "quiz_short_fr",
-        "embed": "off"
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Organes du corps : sauras-TU relier chaque fonction ? 35 questions 🫀 | Short #05",
@@ -6878,6 +6826,16 @@
         "playlist_id": "PLa8TtmnkqmJw",
         "video_type": "quiz_short_fr",
         "embed": "ok"
+      },
+      {
+        "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #12",
+        "video_id": "zFwxZn4aqag",
+        "thumbnail": "https://img.youtube.com/vi/zFwxZn4aqag/hqdefault.jpg",
+        "published_at": "2026-10-06T12:35:11.783+02:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLa8TtmnkqmJw",
+        "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale : tu CONFONDS encore ces 40 faits du quotidien ? 🔀 | Short #06",
@@ -7679,6 +7637,17 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLW2IAwagcUEQ",
+        "video_type": "quiz_short_fr",
+        "embed": "ok"
+      },
+      {
+        "title": "🩺 Mythes Médicaux : Vrai ou Faux ? Seuls les Médecins Réussissent à 100% | Short #09",
+        "video_id": "AtjGPg4L2MY",
+        "thumbnail": "https://img.youtube.com/vi/AtjGPg4L2MY/hqdefault.jpg",
+        "published_at": "2026-08-18 18:27:12",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLDNBSGVJHbIc",
         "video_type": "quiz_short_fr",
         "embed": "ok"
       },
@@ -8497,6 +8466,17 @@
         "embed": "ok"
       },
       {
+        "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #14",
+        "video_id": "RhTS652Oc_E",
+        "thumbnail": "https://img.youtube.com/vi/RhTS652Oc_E/hqdefault.jpg",
+        "published_at": "2026-07-11 13:22:51",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "ok"
+      },
+      {
         "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short #03",
         "video_id": "C8gK8fyACPg",
         "thumbnail": "https://img.youtube.com/vi/C8gK8fyACPg/hqdefault.jpg",
@@ -8659,6 +8639,17 @@
         "embed": "ok"
       },
       {
+        "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #15",
+        "video_id": "9wHaacyOX8A",
+        "thumbnail": "https://img.youtube.com/vi/9wHaacyOX8A/hqdefault.jpg",
+        "published_at": "2026-07-05 16:47:08",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "ok"
+      },
+      {
         "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short",
         "video_id": "3zjisjCtw_E",
         "thumbnail": "https://img.youtube.com/vi/3zjisjCtw_E/hqdefault.jpg",
@@ -8666,6 +8657,17 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLaifP9xoswT8",
+        "video_type": "quiz_short_fr",
+        "embed": "ok"
+      },
+      {
+        "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short",
+        "video_id": "9T2Mp6kN22Q",
+        "thumbnail": "https://img.youtube.com/vi/9T2Mp6kN22Q/hqdefault.jpg",
+        "published_at": "2026-07-03 18:20:35",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLY_wtGicSjH4",
         "video_type": "quiz_short_fr",
         "embed": "ok"
       },
@@ -8976,8 +8978,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #02",
@@ -8987,8 +8988,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #03",
@@ -8998,8 +8998,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #05",
@@ -9009,8 +9008,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Monuments du monde : plus haut ou plus bas, qui allonge sa série ? 🏛️ | Short #12",
@@ -9064,8 +9062,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Quelle fusée est la plus haute ? Navette spatiale ou Electron, 42 duels 🚀",
@@ -9075,8 +9072,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_4k_fr",
-            "embed": "off"
+            "video_type": "versus_4k_fr"
           },
           {
             "title": "Sainte-Sophie ou Taj Mahal : quel bâtiment est le plus haut ? 42 duels 🏛️",
@@ -9086,8 +9082,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_4k_fr",
-            "embed": "off"
+            "video_type": "versus_4k_fr"
           },
           {
             "title": "Lequel est le plus haut ? 42 monuments antiques, Stonehenge ou Machu Picchu 🏛️",
@@ -9097,8 +9092,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLR3AVUjUzAfk",
-            "video_type": "versus_4k_fr",
-            "embed": "off"
+            "video_type": "versus_4k_fr"
           }
         ]
       },
@@ -9107,6 +9101,16 @@
         "title": "OMNIA VS: Nature",
         "videos": [
           {
+            "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕",
+            "video_id": "wJIHYfSVzqM",
+            "thumbnail": "https://img.youtube.com/vi/wJIHYfSVzqM/hqdefault.jpg",
+            "published_at": "2026-10-28 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLddJLQLt5hQQ",
+            "video_type": "versus_4k_fr"
+          },
+          {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #01",
             "video_id": "v2aQQBnSihQ",
             "thumbnail": "https://img.youtube.com/vi/v2aQQBnSihQ/hqdefault.jpg",
@@ -9114,8 +9118,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #05",
@@ -9125,8 +9128,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐",
@@ -9147,8 +9149,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #02",
@@ -9158,8 +9159,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #03",
@@ -9169,8 +9169,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #04",
@@ -9180,8 +9179,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #07",
@@ -9191,8 +9189,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Pluton vs la Lune : quel astre a le plus grand diamètre ? 42 duels 🪐 | Short #09",
@@ -9202,8 +9199,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #02",
@@ -9213,8 +9209,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #01",
@@ -9224,8 +9219,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #04",
@@ -9235,8 +9229,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #05",
@@ -9246,8 +9239,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Lequel est le plus long ? 42 dinosaures, Vélociraptor vs Ptéranodon 🦕 | Short #03",
@@ -9257,8 +9249,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_short_fr",
-            "embed": "off"
+            "video_type": "versus_short_fr"
           },
           {
             "title": "Plus lourd ou plus léger ? 36 animaux disparus dont l'ours des cavernes 🦴",
@@ -9268,8 +9259,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLddJLQLt5hQQ",
-            "video_type": "versus_4k_fr",
-            "embed": "off"
+            "video_type": "versus_4k_fr"
           }
         ]
       },
@@ -9285,8 +9275,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLb5xyF9KSjew",
-            "video_type": "versus_4k_fr",
-            "embed": "off"
+            "video_type": "versus_4k_fr"
           }
         ]
       },
@@ -9504,6 +9493,16 @@
             "embed": "ok"
           },
           {
+            "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #12",
+            "video_id": "zFwxZn4aqag",
+            "thumbnail": "https://img.youtube.com/vi/zFwxZn4aqag/hqdefault.jpg",
+            "published_at": "2026-10-06T12:35:11.783+02:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLa8TtmnkqmJw",
+            "video_type": "quiz_short_fr"
+          },
+          {
             "title": "Organes du corps : sauras-TU relier chaque fonction ? 35 questions 🫀 | Short #04",
             "video_id": "tL9o7PIgofE",
             "thumbnail": "https://img.youtube.com/vi/tL9o7PIgofE/hqdefault.jpg",
@@ -9621,8 +9620,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLa8TtmnkqmJw",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #02",
@@ -9632,8 +9630,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLa8TtmnkqmJw",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Biologie des plantes : 50 questions pour voir si tu photosynthétises 🌿",
@@ -9643,8 +9640,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLa8TtmnkqmJw",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #07",
@@ -9814,8 +9810,24 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLomiHX_HYH8",
+            "video_type": "quiz_short_fr"
+          }
+        ]
+      },
+      "PLY_wtGicSjH4": {
+        "id": "PLY_wtGicSjH4",
+        "title": "A Quel Point Connaissez-Vous Cette Personne?",
+        "videos": [
+          {
+            "title": "Lionel Messi — 40 Questions pour les vrais fans ⚽ | Short",
+            "video_id": "9T2Mp6kN22Q",
+            "thumbnail": "https://img.youtube.com/vi/9T2Mp6kN22Q/hqdefault.jpg",
+            "published_at": "2026-07-03 18:20:35",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLY_wtGicSjH4",
             "video_type": "quiz_short_fr",
-            "embed": "off"
+            "embed": "ok"
           }
         ]
       },
@@ -10056,6 +10068,17 @@
             "embed": "ok"
           },
           {
+            "title": "🩺 Mythes Médicaux : Vrai ou Faux ? Seuls les Médecins Réussissent à 100% | Short #09",
+            "video_id": "AtjGPg4L2MY",
+            "thumbnail": "https://img.youtube.com/vi/AtjGPg4L2MY/hqdefault.jpg",
+            "published_at": "2026-08-18 18:27:12",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLDNBSGVJHbIc",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
             "title": "🩺 Mythes Médicaux : Vrai ou Faux ? Seuls les Médecins Réussissent à 100% | Short #06",
             "video_id": "nJoP1EGA8cU",
             "thumbnail": "https://img.youtube.com/vi/nJoP1EGA8cU/hqdefault.jpg",
@@ -10121,6 +10144,28 @@
             "video_id": "Nnq8he04_3o",
             "thumbnail": "https://img.youtube.com/vi/Nnq8he04_3o/hqdefault.jpg",
             "published_at": "2026-07-01 10:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #15",
+            "video_id": "9wHaacyOX8A",
+            "thumbnail": "https://img.youtube.com/vi/9wHaacyOX8A/hqdefault.jpg",
+            "published_at": "2026-07-05 16:47:08",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Marathon Culture Générale 100 Questions 🔥 Seul 1% Y Arrive ! | Short #14",
+            "video_id": "RhTS652Oc_E",
+            "thumbnail": "https://img.youtube.com/vi/RhTS652Oc_E/hqdefault.jpg",
+            "published_at": "2026-07-11 13:22:51",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
@@ -10586,8 +10631,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Culture générale : 35 questions faciles que presque personne ne réussit 🔥 | Short #10",
@@ -10597,8 +10641,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️",
@@ -10608,8 +10651,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒",
@@ -10619,8 +10661,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #01",
@@ -10630,8 +10671,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #02",
@@ -10641,8 +10681,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #03",
@@ -10652,8 +10691,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #04",
@@ -10663,8 +10701,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #05",
@@ -10674,8 +10711,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #06",
@@ -10685,8 +10721,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲",
@@ -10707,8 +10742,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #08",
@@ -10718,8 +10752,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Quiz monuments célèbres — 40 questions : la carte postale ne SUFFIT pas 🏛️ | Short #13",
@@ -11071,8 +11104,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #01",
@@ -11082,8 +11114,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #02",
@@ -11093,8 +11124,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #03",
@@ -11104,8 +11134,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #04",
@@ -11115,8 +11144,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰",
@@ -11126,8 +11154,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #06",
@@ -11137,8 +11164,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Cuisine de rue quiz — 40 pays à l'étal : tu te crois INCOLLABLE ? 🌮 | Short #07",
@@ -11148,8 +11174,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄",
@@ -11159,8 +11184,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #01",
@@ -11170,8 +11194,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #02",
@@ -11181,8 +11204,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #03",
@@ -11192,8 +11214,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #04",
@@ -11203,8 +11224,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #05",
@@ -11214,8 +11234,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #06",
@@ -11225,8 +11244,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #07",
@@ -11236,8 +11254,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #08",
@@ -11247,8 +11264,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #10",
@@ -11258,8 +11274,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #11",
@@ -11269,8 +11284,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #12",
@@ -11280,8 +11294,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts du monde quiz — 40 questions plus TRAÎTRES qu'une vitrine à 19 h 🍰 | Short #13",
@@ -11291,8 +11304,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #01",
@@ -11302,8 +11314,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #02",
@@ -11313,8 +11324,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #03",
@@ -11324,8 +11334,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #04",
@@ -11335,8 +11344,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #06",
@@ -11346,8 +11354,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #08",
@@ -11357,8 +11364,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #09",
@@ -11368,8 +11374,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #11",
@@ -11379,8 +11384,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #12",
@@ -11390,8 +11394,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "Desserts de Noël par pays — PERSONNE ne s'en sort sur 40 questions 🎄 | Short #13",
@@ -11401,8 +11404,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLW2IAwagcUEQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           }
         ]
       },
@@ -11693,8 +11695,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLbLJrSReExug",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           }
         ]
       },
@@ -11776,8 +11777,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #01",
@@ -11787,8 +11787,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #05",
@@ -11798,8 +11797,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #06",
@@ -11809,8 +11807,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #08",
@@ -11820,8 +11817,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #09",
@@ -11831,8 +11827,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #12",
@@ -11842,8 +11837,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           },
           {
             "title": "⚽ Test Drapeaux Coupe du Monde 2026 – Connais-tu les 48 équipes ? | Short #02",
@@ -11864,8 +11858,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLA18WKJBm9e8",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           }
         ]
       },
@@ -11969,8 +11962,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIX8SR-QYOp4",
-            "video_type": "quiz_4k_fr",
-            "embed": "off"
+            "video_type": "quiz_4k_fr"
           }
         ]
       },
@@ -12218,8 +12210,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXrrpaYU2HwQ",
-            "video_type": "quiz_short_fr",
-            "embed": "off"
+            "video_type": "quiz_short_fr"
           }
         ]
       },

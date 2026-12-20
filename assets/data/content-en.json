@@ -12,19 +12,17 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
-        "video_type": "numbers_short_en",
-        "embed": "gone"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Norway's Oil Fund, Divided Per Person",
         "video_id": "zgdk3YjNiLM",
         "thumbnail": "https://img.youtube.com/vi/zgdk3YjNiLM/hqdefault.jpg",
         "published_at": "2026-12-20 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "gone"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "US Household Wealth Averages $1 Million — The Middle Has Far Less",
@@ -75,44 +73,40 @@
         "video_id": "2ykZNTIC_PM",
         "thumbnail": "https://img.youtube.com/vi/2ykZNTIC_PM/hqdefault.jpg",
         "published_at": "2026-12-15 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "France vs. Germany Tax Burden Shrinks on a Zero-Based Axis",
         "video_id": "_wZgtDETqqA",
         "thumbnail": "https://img.youtube.com/vi/_wZgtDETqqA/hqdefault.jpg",
         "published_at": "2026-12-14 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "US Home Prices Tripled Since 1995 — Half Was Inflation",
         "video_id": "PXIENTnmpWU",
         "thumbnail": "https://img.youtube.com/vi/PXIENTnmpWU/hqdefault.jpg",
         "published_at": "2026-12-13 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "China's Export Total Dwarfs Germany's — Until Divided by People",
         "video_id": "i7meNaeIeK8",
         "thumbnail": "https://img.youtube.com/vi/i7meNaeIeK8/hqdefault.jpg",
         "published_at": "2026-12-12 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Every Norwegian Is a Millionaire, on Paper",
@@ -122,63 +116,57 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLdIOUkCMNFU8",
-        "video_type": "numbers_4k_en",
-        "embed": "off"
+        "video_type": "numbers_4k_en"
       },
       {
         "title": "Saudi Aramco's Profit, Divided by Every Saudi",
         "video_id": "CutDX1j85Jo",
         "thumbnail": "https://img.youtube.com/vi/CutDX1j85Jo/hqdefault.jpg",
         "published_at": "2026-12-11 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "US Healthcare Spending, Divided by Every American",
         "video_id": "xfL3laJbczQ",
         "thumbnail": "https://img.youtube.com/vi/xfL3laJbczQ/hqdefault.jpg",
         "published_at": "2026-12-10 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Global Airline Revenue, Divided by Every Passenger",
         "video_id": "dGHCipLlKx4",
         "thumbnail": "https://img.youtube.com/vi/dGHCipLlKx4/hqdefault.jpg",
         "published_at": "2026-12-09 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Germany's Gold Vault, Divided Per Person",
         "video_id": "HwHC-RpBt74",
         "thumbnail": "https://img.youtube.com/vi/HwHC-RpBt74/hqdefault.jpg",
         "published_at": "2026-12-08 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Ferrari's Profit, Divided Per Car",
         "video_id": "6hsv4MHji2k",
         "thumbnail": "https://img.youtube.com/vi/6hsv4MHji2k/hqdefault.jpg",
         "published_at": "2026-12-07 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "Nvidia's Value, Divided Per Employee",
@@ -188,19 +176,17 @@
         "state": "UPLOADED",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       },
       {
         "title": "The Entire EU Budget, Divided by Every EU Citizen",
         "video_id": "VXrY_GC9GS4",
         "thumbnail": "https://img.youtube.com/vi/VXrY_GC9GS4/hqdefault.jpg",
         "published_at": "2026-12-05 16:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en",
-        "embed": "off"
+        "video_type": "numbers_short_en"
       }
     ],
     "playlists": {
@@ -208,6 +194,66 @@
         "id": "PLXiKd84OJdBk",
         "title": "Divided",
         "videos": [
+          {
+            "title": "The Entire EU Budget, Divided by Every EU Citizen",
+            "video_id": "VXrY_GC9GS4",
+            "thumbnail": "https://img.youtube.com/vi/VXrY_GC9GS4/hqdefault.jpg",
+            "published_at": "2026-12-05 16:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "Ferrari's Profit, Divided Per Car",
+            "video_id": "6hsv4MHji2k",
+            "thumbnail": "https://img.youtube.com/vi/6hsv4MHji2k/hqdefault.jpg",
+            "published_at": "2026-12-07 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "Germany's Gold Vault, Divided Per Person",
+            "video_id": "HwHC-RpBt74",
+            "thumbnail": "https://img.youtube.com/vi/HwHC-RpBt74/hqdefault.jpg",
+            "published_at": "2026-12-08 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "Global Airline Revenue, Divided by Every Passenger",
+            "video_id": "dGHCipLlKx4",
+            "thumbnail": "https://img.youtube.com/vi/dGHCipLlKx4/hqdefault.jpg",
+            "published_at": "2026-12-09 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "US Healthcare Spending, Divided by Every American",
+            "video_id": "xfL3laJbczQ",
+            "thumbnail": "https://img.youtube.com/vi/xfL3laJbczQ/hqdefault.jpg",
+            "published_at": "2026-12-10 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "Saudi Aramco's Profit, Divided by Every Saudi",
+            "video_id": "CutDX1j85Jo",
+            "thumbnail": "https://img.youtube.com/vi/CutDX1j85Jo/hqdefault.jpg",
+            "published_at": "2026-12-11 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
+          },
           {
             "title": "US National Debt, Divided Per Person",
             "video_id": "h0pGjjsC7NI",
@@ -218,6 +264,16 @@
             "playlist_id": "PLXiKd84OJdBk",
             "video_type": "numbers_short_en",
             "embed": "ok"
+          },
+          {
+            "title": "Norway's Oil Fund, Divided Per Person",
+            "video_id": "zgdk3YjNiLM",
+            "thumbnail": "https://img.youtube.com/vi/zgdk3YjNiLM/hqdefault.jpg",
+            "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en"
           }
         ]
       },
@@ -233,8 +289,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdIOUkCMNFU8",
-            "video_type": "numbers_4k_en",
-            "embed": "off"
+            "video_type": "numbers_4k_en"
           },
           {
             "title": "Peru Exported $15B in Farm Goods. 7 in 10 Workers Are Informal",
@@ -253,6 +308,46 @@
         "id": "PLO76rw3rLeL4",
         "title": "The Redraw",
         "videos": [
+          {
+            "title": "China's Export Total Dwarfs Germany's — Until Divided by People",
+            "video_id": "i7meNaeIeK8",
+            "thumbnail": "https://img.youtube.com/vi/i7meNaeIeK8/hqdefault.jpg",
+            "published_at": "2026-12-12 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "US Home Prices Tripled Since 1995 — Half Was Inflation",
+            "video_id": "PXIENTnmpWU",
+            "thumbnail": "https://img.youtube.com/vi/PXIENTnmpWU/hqdefault.jpg",
+            "published_at": "2026-12-13 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "France vs. Germany Tax Burden Shrinks on a Zero-Based Axis",
+            "video_id": "_wZgtDETqqA",
+            "thumbnail": "https://img.youtube.com/vi/_wZgtDETqqA/hqdefault.jpg",
+            "published_at": "2026-12-14 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en"
+          },
+          {
+            "title": "Italian Wages Grew 53% Since 2000 — In Real Euros, They Shrank",
+            "video_id": "2ykZNTIC_PM",
+            "thumbnail": "https://img.youtube.com/vi/2ykZNTIC_PM/hqdefault.jpg",
+            "published_at": "2026-12-15 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en"
+          },
           {
             "title": "Germany's Average Pay Hides €661 a Month",
             "video_id": "dGwMX-fbhGQ",
@@ -1523,17 +1618,6 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
-      },
-      {
-        "title": "Brain IQ Quiz — Fewer Than 5% Survive All 40 With a Genius Score 🧠",
-        "video_id": "wuPeWlTvMlQ",
-        "thumbnail": "https://img.youtube.com/vi/wuPeWlTvMlQ/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLW_DUbPUBHj4",
-        "video_type": "quiz_4k_en",
-        "embed": "ok"
       },
       {
         "title": "Everyday Tricky Questions Quiz — Only the Top 1% Outsmart All 35 Traps 🧠 | Short #07",
@@ -5193,8 +5277,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #14",
@@ -5204,8 +5287,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #13",
@@ -5215,8 +5297,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #12",
@@ -5226,8 +5307,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #11",
@@ -5237,19 +5317,17 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #10",
         "video_id": "FDQHIx615nc",
         "thumbnail": "https://img.youtube.com/vi/FDQHIx615nc/hqdefault.jpg",
         "published_at": "2026-12-20 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️",
@@ -5431,8 +5509,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #07",
@@ -5442,8 +5519,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #06",
@@ -5453,8 +5529,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #05",
@@ -5464,8 +5539,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #04",
@@ -5475,8 +5549,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #03",
@@ -5486,8 +5559,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #02",
@@ -5497,8 +5569,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #01",
@@ -5508,8 +5579,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #13",
@@ -5519,8 +5589,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #12",
@@ -5530,8 +5599,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #11",
@@ -5541,8 +5609,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #10",
@@ -5562,8 +5629,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #09",
@@ -5573,8 +5639,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #08",
@@ -5584,8 +5649,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Wii Sports vs Call of Duty: Which Game Sold More Copies? 42 Rounds 🎮",
@@ -5595,8 +5659,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf840Gpd3h6o",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #07",
@@ -5616,8 +5679,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #05",
@@ -5637,8 +5699,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #03",
@@ -5648,8 +5709,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #02",
@@ -5659,8 +5719,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #01",
@@ -5670,8 +5729,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #13",
@@ -5681,8 +5739,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #12",
@@ -5692,8 +5749,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛",
@@ -5703,8 +5759,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #11",
@@ -5714,8 +5769,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #10",
@@ -5725,8 +5779,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #09",
@@ -5746,8 +5799,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #07",
@@ -5757,8 +5809,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #06",
@@ -5768,8 +5819,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Stonehenge vs Machu Picchu: Taller or Shorter? 42 Monument Rounds 🏛️",
@@ -5779,8 +5829,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #05",
@@ -5790,8 +5839,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #04",
@@ -5801,8 +5849,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #03",
@@ -5812,8 +5859,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "African Flags Quiz — Only 1% Can Name All 60 Flags 🌍 | Short #09",
@@ -5823,8 +5869,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLdlkZOMgGlPc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #13",
@@ -5844,8 +5889,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #01",
@@ -5855,8 +5899,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #10",
@@ -5876,8 +5919,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #09",
@@ -5907,8 +5949,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Which Extinct Animal Is Heavier? Higher or Lower Weight, 36 Rounds 🦴",
@@ -5918,8 +5959,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #06",
@@ -5929,8 +5969,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #05",
@@ -5950,8 +5989,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #04",
@@ -5961,8 +5999,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #03",
@@ -5972,8 +6009,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #02",
@@ -5983,8 +6019,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #01",
@@ -5994,8 +6029,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #06",
@@ -6005,8 +6039,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #15",
@@ -6016,8 +6049,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Ancient Egypt Pharaohs Quiz — Fewer Than 8% Ace All 50 Questions 👑",
@@ -6038,8 +6070,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "African Flags Quiz — Only 1% Can Name All 60 Flags 🌍 | Short #07",
@@ -6049,8 +6080,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLdlkZOMgGlPc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #03",
@@ -6071,8 +6101,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #10",
@@ -6082,8 +6111,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #03",
@@ -6093,8 +6121,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #09",
@@ -6104,8 +6131,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #02",
@@ -6115,8 +6141,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #08",
@@ -6126,8 +6151,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #01",
@@ -6137,8 +6161,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #07",
@@ -6148,8 +6171,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮",
@@ -6159,8 +6181,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #12",
@@ -6170,8 +6191,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #04",
@@ -6181,8 +6201,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #09",
@@ -6192,8 +6211,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #07",
@@ -6203,8 +6221,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Hagia Sophia vs Taj Mahal: Which Building Is Taller? Higher or Lower 🏛️",
@@ -6214,8 +6231,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #02",
@@ -6225,8 +6241,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Human Biology Quiz — 35 Questions. Still Trust Those BODY MYTHS? 🦴 | Short #03",
@@ -6236,8 +6251,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLaE3B99WdzDc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #02",
@@ -6247,8 +6261,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #06",
@@ -6258,8 +6271,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Everyday Mix-Ups Quiz — Can YOU Untangle These 40 Swapped Facts? 🤯 | Short #08",
@@ -6279,15 +6291,14 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #06",
         "video_id": "m6JruhHmeX0",
         "thumbnail": "https://img.youtube.com/vi/m6JruhHmeX0/hqdefault.jpg",
         "published_at": "2026-11-01 17:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
         "video_type": "quiz_short_en",
@@ -6301,8 +6312,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Which Rocket Is Taller? 42 Rounds of Height, Space Shuttle vs Electron 🚀",
@@ -6312,8 +6322,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "Daily Life Quiz — Most Households Still FAIL These 40 Everyday Questions 🏠 | Short #11",
@@ -6333,8 +6342,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "Daily Life Quiz — Most Households Still FAIL These 40 Everyday Questions 🏠 | Short #03",
@@ -6431,8 +6439,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #01",
@@ -6452,8 +6459,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #10",
@@ -6473,8 +6479,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #06",
@@ -6534,8 +6539,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLaE3B99WdzDc",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #03",
@@ -6715,8 +6719,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #02",
@@ -6726,8 +6729,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLaE3B99WdzDc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #02",
@@ -6737,8 +6739,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #01",
@@ -6748,8 +6749,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLaE3B99WdzDc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #05",
@@ -6759,8 +6759,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf5kOrMmgQlE",
-        "video_type": "versus_short_en",
-        "embed": "off"
+        "video_type": "versus_short_en"
       },
       {
         "title": "American Flags Quiz — Can YOU Name Flags Coast to Coast? 🌎 | Short #04",
@@ -6770,8 +6769,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLdlkZOMgGlPc",
-        "video_type": "quiz_short_en",
-        "embed": "off"
+        "video_type": "quiz_short_en"
       },
       {
         "title": "Everyday Mix-Ups Quiz — Can YOU Untangle These 40 Swapped Facts? 🤯 | Short #01",
@@ -6802,8 +6800,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_4k_en",
-        "embed": "off"
+        "video_type": "versus_4k_en"
       },
       {
         "title": "Speed Trivia Marathon — 100 Questions Most Brains Just Can't Finish ⚡ | Short #26",
@@ -6963,7 +6960,7 @@
         "video_id": "fkw6yGLQcIE",
         "thumbnail": "https://img.youtube.com/vi/fkw6yGLQcIE/hqdefault.jpg",
         "published_at": "2026-10-08T18:23:49.390+02:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLaE3B99WdzDc",
         "video_type": "quiz_short_en",
@@ -7582,6 +7579,17 @@
         "serie": "na",
         "playlist_id": "PLdlkZOMgGlPc",
         "video_type": "quiz_short_en",
+        "embed": "ok"
+      },
+      {
+        "title": "Brain IQ Quiz — Fewer Than 5% Survive All 40 With a Genius Score 🧠",
+        "video_id": "wuPeWlTvMlQ",
+        "thumbnail": "https://img.youtube.com/vi/wuPeWlTvMlQ/hqdefault.jpg",
+        "published_at": "2026-09-02 13:25:15",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLW_DUbPUBHj4",
+        "video_type": "quiz_4k_en",
         "embed": "ok"
       },
       {
@@ -9187,8 +9195,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #02",
@@ -9198,8 +9205,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #03",
@@ -9209,8 +9215,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #06",
@@ -9220,8 +9225,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "World Monuments Higher or Lower: How Long Can Your Streak Last? 🏛️ | Short #04",
@@ -9264,8 +9268,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           },
           {
             "title": "Hagia Sophia vs Taj Mahal: Which Building Is Taller? Higher or Lower 🏛️",
@@ -9275,8 +9278,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           },
           {
             "title": "Stonehenge vs Machu Picchu: Taller or Shorter? 42 Monument Rounds 🏛️",
@@ -9286,8 +9288,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf5kOrMmgQlE",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           }
         ]
       },
@@ -9303,8 +9304,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕",
@@ -9314,8 +9314,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #03",
@@ -9325,8 +9324,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #04",
@@ -9336,8 +9334,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #05",
@@ -9347,8 +9344,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #06",
@@ -9358,8 +9354,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #02",
@@ -9369,8 +9364,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #07",
@@ -9380,8 +9374,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #09",
@@ -9391,8 +9384,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #12",
@@ -9402,8 +9394,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #01",
@@ -9413,8 +9404,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #02",
@@ -9424,8 +9414,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #03",
@@ -9435,8 +9424,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #04",
@@ -9446,8 +9434,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #05",
@@ -9457,8 +9444,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Higher or Lower: 42 Dinosaur Rounds of Length, Age and Year Named 🦕 | Short #06",
@@ -9468,8 +9454,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en",
-            "embed": "off"
+            "video_type": "versus_short_en"
           },
           {
             "title": "Which Extinct Animal Is Heavier? Higher or Lower Weight, 36 Rounds 🦴",
@@ -9479,8 +9464,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           }
         ]
       },
@@ -9496,8 +9480,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf840Gpd3h6o",
-            "video_type": "versus_4k_en",
-            "embed": "off"
+            "video_type": "versus_4k_en"
           }
         ]
       },
@@ -9803,6 +9786,17 @@
             "embed": "ok"
           },
           {
+            "title": "Human Biology Quiz — 35 Questions. Still Trust Those BODY MYTHS? 🦴 | Short #01",
+            "video_id": "fkw6yGLQcIE",
+            "thumbnail": "https://img.youtube.com/vi/fkw6yGLQcIE/hqdefault.jpg",
+            "published_at": "2026-10-08T18:23:49.390+02:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLaE3B99WdzDc",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
             "title": "Human Biology Quiz — 35 Questions. Still Trust Those BODY MYTHS? 🦴 | Short #08",
             "video_id": "Oz1NmieTTa4",
             "thumbnail": "https://img.youtube.com/vi/Oz1NmieTTa4/hqdefault.jpg",
@@ -9909,8 +9903,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLaE3B99WdzDc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #02",
@@ -9920,8 +9913,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLaE3B99WdzDc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Plant Biology Quiz — ONLY 1% Can Explain Where a Tree's Mass Comes From 🌿",
@@ -9931,8 +9923,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLaE3B99WdzDc",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "🧬 High School Biology Quiz — Most Adults Fail All 50 | Short #07",
@@ -9975,8 +9966,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLaE3B99WdzDc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           }
         ]
       },
@@ -10318,6 +10308,23 @@
             "serie": "na",
             "playlist_id": "PLHDcgYsRCkVg",
             "video_type": "quiz_short_en",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLW_DUbPUBHj4": {
+        "id": "PLW_DUbPUBHj4",
+        "title": "Check Your IQ in 15 Minutes",
+        "videos": [
+          {
+            "title": "Brain IQ Quiz — Fewer Than 5% Survive All 40 With a Genius Score 🧠",
+            "video_id": "wuPeWlTvMlQ",
+            "thumbnail": "https://img.youtube.com/vi/wuPeWlTvMlQ/hqdefault.jpg",
+            "published_at": "2026-09-02 13:25:15",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLW_DUbPUBHj4",
+            "video_type": "quiz_4k_en",
             "embed": "ok"
           }
         ]
@@ -10785,8 +10792,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "🔥 Everyday Knowledge Quiz — Can YOU Nail All 35 Twists? | Short #09",
@@ -10807,8 +10813,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒",
@@ -10818,8 +10823,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #01",
@@ -10829,8 +10833,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #02",
@@ -10840,8 +10843,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #03",
@@ -10851,8 +10853,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #04",
@@ -10862,8 +10863,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #05",
@@ -10873,8 +10873,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #06",
@@ -10884,8 +10883,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #07",
@@ -10895,8 +10893,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "World Landmarks Quiz — Fewer Than 8% Know the City Hiding Behind All 40 🏛 | Short #08",
@@ -10906,8 +10903,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲",
@@ -11040,6 +11036,16 @@
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_4k_en",
             "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #10",
+            "video_id": "FDQHIx615nc",
+            "thumbnail": "https://img.youtube.com/vi/FDQHIx615nc/hqdefault.jpg",
+            "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en"
           }
         ]
       },
@@ -11286,8 +11292,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #01",
@@ -11297,8 +11302,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #02",
@@ -11308,8 +11312,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #03",
@@ -11319,8 +11322,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #04",
@@ -11330,8 +11332,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰",
@@ -11341,8 +11342,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #06",
@@ -11352,8 +11352,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Street Food Quiz — Fewer Than 8% Can Name All 40 Dishes by Country 🌮 | Short #07",
@@ -11363,8 +11362,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄",
@@ -11374,8 +11372,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #01",
@@ -11385,8 +11382,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #02",
@@ -11396,8 +11392,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #03",
@@ -11407,8 +11402,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #04",
@@ -11418,8 +11412,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #05",
@@ -11429,8 +11422,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #06",
@@ -11440,8 +11432,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #07",
@@ -11451,8 +11442,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #08",
@@ -11462,8 +11452,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #10",
@@ -11473,8 +11462,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #11",
@@ -11484,8 +11472,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #12",
@@ -11495,8 +11482,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #13",
@@ -11506,8 +11492,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #01",
@@ -11517,8 +11502,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #02",
@@ -11528,8 +11512,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #03",
@@ -11539,8 +11522,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #04",
@@ -11550,8 +11532,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #06",
@@ -11561,8 +11542,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #08",
@@ -11572,8 +11552,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #09",
@@ -11583,8 +11562,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #11",
@@ -11594,8 +11572,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #12",
@@ -11605,8 +11582,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "Christmas Desserts by Country Quiz — Your AUNT Still Misnames All 40 🎄 | Short #13",
@@ -11616,8 +11592,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           }
         ]
       },
@@ -11963,8 +11938,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdlkZOMgGlPc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "African Flags Quiz — Only 1% Can Name All 60 Flags 🌍 | Short #07",
@@ -11974,8 +11948,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdlkZOMgGlPc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "African Flags Quiz — Only 1% Can Name All 60 Flags 🌍 | Short #09",
@@ -11985,8 +11958,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdlkZOMgGlPc",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           }
         ]
       },
@@ -12083,6 +12055,17 @@
             "embed": "ok"
           },
           {
+            "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #06",
+            "video_id": "m6JruhHmeX0",
+            "thumbnail": "https://img.youtube.com/vi/m6JruhHmeX0/hqdefault.jpg",
+            "published_at": "2026-11-01 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #02",
             "video_id": "Qvr9uwCjAJo",
             "thumbnail": "https://img.youtube.com/vi/Qvr9uwCjAJo/hqdefault.jpg",
@@ -12090,8 +12073,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #04",
@@ -12101,8 +12083,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #07",
@@ -12112,8 +12093,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #08",
@@ -12123,8 +12103,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #09",
@@ -12134,8 +12113,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #10",
@@ -12145,8 +12123,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           },
           {
             "title": "⚽ World Cup 2026 Flags Quiz – Can You Name All 48 Teams? | Short #03",
@@ -12167,8 +12144,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQM9Fj_GXKevtH1j2VkjgRX",
-            "video_type": "quiz_short_en",
-            "embed": "off"
+            "video_type": "quiz_short_en"
           }
         ]
       },

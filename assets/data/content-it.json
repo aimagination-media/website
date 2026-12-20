@@ -12,8 +12,17 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it",
-        "embed": "gone"
+        "video_type": "numbers_short_it"
+      },
+      {
+        "title": "Il fondo petrolifero della Norvegia, diviso per persona",
+        "video_id": "wQF0hUj2InM",
+        "thumbnail": "https://img.youtube.com/vi/wQF0hUj2InM/hqdefault.jpg",
+        "published_at": "2026-12-20 14:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLdNvvci3mHBY",
+        "video_type": "numbers_short_it"
       },
       {
         "title": "La ricchezza media delle famiglie USA è 1 milione di dollari — il centro ha molto meno",
@@ -97,11 +106,10 @@
         "video_id": "oukHHkn0EMs",
         "thumbnail": "https://img.youtube.com/vi/oukHHkn0EMs/hqdefault.jpg",
         "published_at": "2026-12-12 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Ogni norvegese è milionario, sulla carta",
@@ -111,81 +119,74 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLNaIe78G7ab4",
-        "video_type": "numbers_4k_it",
-        "embed": "off"
+        "video_type": "numbers_4k_it"
       },
       {
         "title": "L'utile di Saudi Aramco, diviso per ogni saudita",
         "video_id": "HpulFR-S9g8",
         "thumbnail": "https://img.youtube.com/vi/HpulFR-S9g8/hqdefault.jpg",
         "published_at": "2026-12-11 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Spesa sanitaria degli Stati Uniti, divisa per ogni americano",
         "video_id": "siIjopm4S-4",
         "thumbnail": "https://img.youtube.com/vi/siIjopm4S-4/hqdefault.jpg",
         "published_at": "2026-12-10 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Ricavi globali delle compagnie aeree, divisi per ogni passeggero",
         "video_id": "vb5VjjCFTKc",
         "thumbnail": "https://img.youtube.com/vi/vb5VjjCFTKc/hqdefault.jpg",
         "published_at": "2026-12-09 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Il caveau d'oro della Germania, diviso per persona",
         "video_id": "MhyHC6pNNBI",
         "thumbnail": "https://img.youtube.com/vi/MhyHC6pNNBI/hqdefault.jpg",
         "published_at": "2026-12-08 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "L'utile di Ferrari, diviso per auto",
         "video_id": "i9LTzoVt1Ho",
         "thumbnail": "https://img.youtube.com/vi/i9LTzoVt1Ho/hqdefault.jpg",
         "published_at": "2026-12-07 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "Il valore di Nvidia, diviso per dipendente",
         "video_id": "Krp2bmsVFW4",
         "thumbnail": "https://img.youtube.com/vi/Krp2bmsVFW4/hqdefault.jpg",
         "published_at": "2026-12-06 14:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
-        "video_type": "numbers_short_it",
-        "embed": "off"
+        "video_type": "numbers_short_it"
       },
       {
         "title": "L'intero bilancio dell'UE, diviso per ogni cittadino dell'UE",
         "video_id": "v9ZaajrjMcc",
         "thumbnail": "https://img.youtube.com/vi/v9ZaajrjMcc/hqdefault.jpg",
         "published_at": "2026-12-05 08:00:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdNvvci3mHBY",
         "video_type": "numbers_short_it",
@@ -198,6 +199,77 @@
         "title": "Diviso per tutti",
         "videos": [
           {
+            "title": "L'intero bilancio dell'UE, diviso per ogni cittadino dell'UE",
+            "video_id": "v9ZaajrjMcc",
+            "thumbnail": "https://img.youtube.com/vi/v9ZaajrjMcc/hqdefault.jpg",
+            "published_at": "2026-12-05 08:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Il valore di Nvidia, diviso per dipendente",
+            "video_id": "Krp2bmsVFW4",
+            "thumbnail": "https://img.youtube.com/vi/Krp2bmsVFW4/hqdefault.jpg",
+            "published_at": "2026-12-06 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
+            "title": "L'utile di Ferrari, diviso per auto",
+            "video_id": "i9LTzoVt1Ho",
+            "thumbnail": "https://img.youtube.com/vi/i9LTzoVt1Ho/hqdefault.jpg",
+            "published_at": "2026-12-07 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
+            "title": "Il caveau d'oro della Germania, diviso per persona",
+            "video_id": "MhyHC6pNNBI",
+            "thumbnail": "https://img.youtube.com/vi/MhyHC6pNNBI/hqdefault.jpg",
+            "published_at": "2026-12-08 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
+            "title": "Ricavi globali delle compagnie aeree, divisi per ogni passeggero",
+            "video_id": "vb5VjjCFTKc",
+            "thumbnail": "https://img.youtube.com/vi/vb5VjjCFTKc/hqdefault.jpg",
+            "published_at": "2026-12-09 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
+            "title": "Spesa sanitaria degli Stati Uniti, divisa per ogni americano",
+            "video_id": "siIjopm4S-4",
+            "thumbnail": "https://img.youtube.com/vi/siIjopm4S-4/hqdefault.jpg",
+            "published_at": "2026-12-10 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
+            "title": "L'utile di Saudi Aramco, diviso per ogni saudita",
+            "video_id": "HpulFR-S9g8",
+            "thumbnail": "https://img.youtube.com/vi/HpulFR-S9g8/hqdefault.jpg",
+            "published_at": "2026-12-11 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
+          },
+          {
             "title": "Debito nazionale USA, diviso per persona",
             "video_id": "uBfEKIoZncA",
             "thumbnail": "https://img.youtube.com/vi/uBfEKIoZncA/hqdefault.jpg",
@@ -207,6 +279,16 @@
             "playlist_id": "PLdNvvci3mHBY",
             "video_type": "numbers_short_it",
             "embed": "ok"
+          },
+          {
+            "title": "Il fondo petrolifero della Norvegia, diviso per persona",
+            "video_id": "wQF0hUj2InM",
+            "thumbnail": "https://img.youtube.com/vi/wQF0hUj2InM/hqdefault.jpg",
+            "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdNvvci3mHBY",
+            "video_type": "numbers_short_it"
           }
         ]
       },
@@ -222,8 +304,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLNaIe78G7ab4",
-            "video_type": "numbers_4k_it",
-            "embed": "off"
+            "video_type": "numbers_4k_it"
           },
           {
             "title": "Perù, 15 mld $ di export agricolo. 7 lavori su 10 informali",
@@ -242,6 +323,16 @@
         "id": "PLc965ixc7fnI",
         "title": "Ridisegnato",
         "videos": [
+          {
+            "title": "L'export totale della Cina sovrasta quello della Germania — finché non si divide per le persone",
+            "video_id": "oukHHkn0EMs",
+            "thumbnail": "https://img.youtube.com/vi/oukHHkn0EMs/hqdefault.jpg",
+            "published_at": "2026-12-12 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it"
+          },
           {
             "title": "I prezzi delle case USA sono triplicati dal 1995 — metà era inflazione",
             "video_id": "FqUBG5-FusQ",
@@ -887,17 +978,6 @@
         "video_type": "versus_short_it"
       },
       {
-        "title": "Biologia Umana Quiz — la maggior parte CI CASCA sui miti, 35 Domande 🧠",
-        "video_id": "BDxh8kx3d0I",
-        "thumbnail": "https://img.youtube.com/vi/BDxh8kx3d0I/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_4k_it",
-        "embed": "ok"
-      },
-      {
         "title": "Funzioni degli Organi: Ce la fai a indovinarle tutte? — 35 Domande 🫀 | Short #06",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1299,17 +1379,6 @@
         "video_type": "quiz_short_it"
       },
       {
-        "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #02",
-        "video_id": "T_gVhMUqHQQ",
-        "thumbnail": "https://img.youtube.com/vi/T_gVhMUqHQQ/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLYc7xd8qJWPM",
-        "video_type": "quiz_short_it",
-        "embed": "ok"
-      },
-      {
         "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #14",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1318,17 +1387,6 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
-      },
-      {
-        "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #08",
-        "video_id": "ruomg4uHwxw",
-        "thumbnail": "https://img.youtube.com/vi/ruomg4uHwxw/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLYc7xd8qJWPM",
-        "video_type": "quiz_short_it",
-        "embed": "ok"
       },
       {
         "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #03",
@@ -2829,17 +2887,6 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
-      },
-      {
-        "title": "🍝 Indovina il Piatto dal Paese — Solo il 2% Ci Riesce! 50 Domande | Short #09",
-        "video_id": "hNHpdwikNI4",
-        "thumbnail": "https://img.youtube.com/vi/hNHpdwikNI4/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "UPLOADED",
-        "serie": "na",
-        "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "ok"
       },
       {
         "title": "🍝 Indovina il Piatto dal Paese — Solo il 2% Ci Riesce! 50 Domande | Short #16",
@@ -5529,8 +5576,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #14",
@@ -5540,8 +5586,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #13",
@@ -5551,8 +5596,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #12",
@@ -5562,8 +5606,7 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #11",
@@ -5573,19 +5616,17 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #10",
         "video_id": "aZ-KUY94CRE",
         "thumbnail": "https://img.youtube.com/vi/aZ-KUY94CRE/hqdefault.jpg",
         "published_at": "2026-12-20 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "gone"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — Vero o Falso: 100 frasi che suonano TROPPO sicure ⚖️",
@@ -5756,8 +5797,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲",
@@ -5778,8 +5818,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
@@ -5789,8 +5828,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #05",
@@ -5800,8 +5838,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #04",
@@ -5811,8 +5848,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #03",
@@ -5822,8 +5858,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #02",
@@ -5843,8 +5878,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #13",
@@ -5854,8 +5888,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #12",
@@ -5865,8 +5898,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #11",
@@ -5876,8 +5908,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #10",
@@ -5897,8 +5928,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #09",
@@ -5908,8 +5938,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #08",
@@ -5919,8 +5948,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Call of Duty vs Wii Sports: quale videogioco ha venduto di più? 42 duelli 🎮",
@@ -5930,8 +5958,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLLf7y3GIoH6A",
-        "video_type": "versus_4k_it",
-        "embed": "off"
+        "video_type": "versus_4k_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #07",
@@ -5951,8 +5978,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #05",
@@ -5972,8 +5998,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #03",
@@ -5983,8 +6008,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #02",
@@ -5994,8 +6018,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #01",
@@ -6005,8 +6028,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #13",
@@ -6016,8 +6038,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #12",
@@ -6027,8 +6048,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️",
@@ -6038,8 +6058,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #11",
@@ -6049,8 +6068,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #10",
@@ -6060,8 +6078,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #09",
@@ -6081,8 +6098,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #07",
@@ -6092,8 +6108,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #06",
@@ -6103,8 +6118,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Stonehenge vs Machu Picchu: quale monumento è più alto? 42 duelli 🏛️",
@@ -6114,8 +6128,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_4k_it",
-        "embed": "off"
+        "video_type": "versus_4k_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #05",
@@ -6125,8 +6138,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #04",
@@ -6136,8 +6148,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #03",
@@ -6147,8 +6158,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "🔥 Cultura generale: 35 domande di ogni giorno col twist diabolico | Short #06",
@@ -6168,8 +6178,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #02",
@@ -6179,8 +6188,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Bandiere asiatiche Test — riconosci ogni vessillo del continente? 🏯 | Short #02",
@@ -6190,8 +6198,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #01",
@@ -6201,8 +6208,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #07",
@@ -6212,8 +6218,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄",
@@ -6223,8 +6228,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #13",
@@ -6254,8 +6258,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Chi pesa di più fra gli animali estinti? 36 duelli di massa corporea 🦴",
@@ -6265,8 +6268,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_4k_it",
-        "embed": "off"
+        "video_type": "versus_4k_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #10",
@@ -6286,8 +6288,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #08",
@@ -6329,8 +6330,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰",
@@ -6340,8 +6340,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #04",
@@ -6351,8 +6350,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #03",
@@ -6362,8 +6360,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #02",
@@ -6373,8 +6370,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #01",
@@ -6384,8 +6380,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #03",
@@ -6395,8 +6390,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #06",
@@ -6406,8 +6400,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #05",
@@ -6417,8 +6410,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Quiz cultura generale IMPOSSIBILE: 50 domande, pochi restano in piedi 🔥",
@@ -6428,8 +6420,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLH5igGF9nwm0",
-        "video_type": "quiz_4k_en",
-        "embed": "off"
+        "video_type": "quiz_4k_en"
       },
       {
         "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #01",
@@ -6439,8 +6430,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #05",
@@ -6461,8 +6451,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #01",
@@ -6472,8 +6461,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #15",
@@ -6483,8 +6471,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #02",
@@ -6494,8 +6481,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #12",
@@ -6505,8 +6491,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #09",
@@ -6516,8 +6501,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #09",
@@ -6527,8 +6511,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮",
@@ -6538,8 +6521,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #07",
@@ -6549,8 +6531,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #06",
@@ -6560,8 +6541,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #04",
@@ -6571,8 +6551,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #04",
@@ -6582,8 +6561,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #03",
@@ -6593,8 +6571,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Qual è più alto tra gli edifici? Santa Sofia vs Taj Mahal, 42 duelli 🏛️",
@@ -6604,8 +6581,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_4k_it",
-        "embed": "off"
+        "video_type": "versus_4k_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #02",
@@ -6615,8 +6591,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #11",
@@ -6626,8 +6601,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #02",
@@ -6637,8 +6611,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #06",
@@ -6648,8 +6621,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Quiz cultura generale: 40 fatti quotidiani che MESCOLI senza accorgertene 🤯 | Short #08",
@@ -6680,8 +6652,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #07",
@@ -6691,8 +6662,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #01",
@@ -6702,8 +6672,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Più alto o più basso? 42 razzi spaziali, Space Shuttle contro Electron 🚀",
@@ -6713,8 +6682,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_4k_it",
-        "embed": "off"
+        "video_type": "versus_4k_it"
       },
       {
         "title": "Cultura Generale Quiz: 40 miti da sfatare che a casa credevi veri 🏠 | Short #11",
@@ -6734,8 +6702,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Cultura Generale Quiz: 40 miti da sfatare che a casa credevi veri 🏠 | Short #03",
@@ -6832,8 +6799,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "🔥 Cultura generale: 35 domande di ogni giorno col twist diabolico | Short #09",
@@ -6845,6 +6811,16 @@
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
         "embed": "ok"
+      },
+      {
+        "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖",
+        "video_id": "oO5AHo-8oR0",
+        "thumbnail": "https://img.youtube.com/vi/oO5AHo-8oR0/hqdefault.jpg",
+        "published_at": "2026-10-28 14:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLFIdosRM_0ns",
+        "video_type": "versus_4k_it"
       },
       {
         "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #10",
@@ -6864,8 +6840,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #06",
@@ -6925,8 +6900,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYc7xd8qJWPM",
-        "video_type": "quiz_4k_it",
-        "embed": "off"
+        "video_type": "quiz_4k_it"
       },
       {
         "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #03",
@@ -7106,8 +7080,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #02",
@@ -7117,8 +7090,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYc7xd8qJWPM",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #02",
@@ -7128,8 +7100,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #01",
@@ -7139,8 +7110,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYc7xd8qJWPM",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #01",
@@ -7150,8 +7120,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLWYvHc36zC4o",
-        "video_type": "versus_short_it",
-        "embed": "off"
+        "video_type": "versus_short_it"
       },
       {
         "title": "Bandiere delle Americhe Test — 55 domande, solo l'1% le indovina 🌎 | Short #04",
@@ -7161,8 +7130,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it",
-        "embed": "off"
+        "video_type": "quiz_short_it"
       },
       {
         "title": "Biologia Umana Quiz — la maggior parte CI CASCA sui miti, 35 Domande 🧠 | Short #11",
@@ -7312,7 +7280,7 @@
         "video_id": "Rp-UjWo-UE0",
         "thumbnail": "https://img.youtube.com/vi/Rp-UjWo-UE0/hqdefault.jpg",
         "published_at": "2026-10-08T18:43:17.718+02:00",
-        "state": "UPLOADED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLYc7xd8qJWPM",
         "video_type": "quiz_short_it",
@@ -7327,6 +7295,17 @@
         "serie": "na",
         "playlist_id": "PLCR8Pcv11Dc4",
         "video_type": "quiz_short_it",
+        "embed": "ok"
+      },
+      {
+        "title": "Biologia Umana Quiz — la maggior parte CI CASCA sui miti, 35 Domande 🧠",
+        "video_id": "BDxh8kx3d0I",
+        "thumbnail": "https://img.youtube.com/vi/BDxh8kx3d0I/hqdefault.jpg",
+        "published_at": "2026-10-07 16:56:09",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_4k_it",
         "embed": "ok"
       },
       {
@@ -8430,6 +8409,17 @@
         "embed": "ok"
       },
       {
+        "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #08",
+        "video_id": "ruomg4uHwxw",
+        "thumbnail": "https://img.youtube.com/vi/ruomg4uHwxw/hqdefault.jpg",
+        "published_at": "2026-07-23 20:09:58",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLYc7xd8qJWPM",
+        "video_type": "quiz_short_it",
+        "embed": "ok"
+      },
+      {
         "title": "🍝 Indovina il Piatto dal Paese — Solo il 2% Ci Riesce! 50 Domande | Short #05",
         "video_id": "8guAG24vQO8",
         "thumbnail": "https://img.youtube.com/vi/8guAG24vQO8/hqdefault.jpg",
@@ -8449,6 +8439,17 @@
         "serie": "na",
         "playlist_id": "PLYc7xd8qJWPM",
         "video_type": "quiz_4k_it",
+        "embed": "ok"
+      },
+      {
+        "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #02",
+        "video_id": "T_gVhMUqHQQ",
+        "thumbnail": "https://img.youtube.com/vi/T_gVhMUqHQQ/hqdefault.jpg",
+        "published_at": "2026-07-22 15:42:10",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLYc7xd8qJWPM",
+        "video_type": "quiz_short_it",
         "embed": "ok"
       },
       {
@@ -8492,6 +8493,17 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLZyBTK6HQ1YY",
+        "video_type": "quiz_short_it",
+        "embed": "ok"
+      },
+      {
+        "title": "🍝 Indovina il Piatto dal Paese — Solo il 2% Ci Riesce! 50 Domande | Short #09",
+        "video_id": "hNHpdwikNI4",
+        "thumbnail": "https://img.youtube.com/vi/hNHpdwikNI4/hqdefault.jpg",
+        "published_at": "2026-07-19 12:49:03",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLFrWThmJW8HI",
         "video_type": "quiz_short_it",
         "embed": "ok"
       },
@@ -8917,8 +8929,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLf7y3GIoH6A",
-            "video_type": "versus_4k_it",
-            "embed": "off"
+            "video_type": "versus_4k_it"
           }
         ]
       },
@@ -8945,8 +8956,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #02",
@@ -8956,8 +8966,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #03",
@@ -8967,8 +8976,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #05",
@@ -8978,8 +8986,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Monumenti del mondo: più alto o più basso, fin dove arriva la tua serie? 🏛️ | Short #12",
@@ -9033,8 +9040,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Più alto o più basso? 42 razzi spaziali, Space Shuttle contro Electron 🚀",
@@ -9044,8 +9050,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_4k_it",
-            "embed": "off"
+            "video_type": "versus_4k_it"
           },
           {
             "title": "Qual è più alto tra gli edifici? Santa Sofia vs Taj Mahal, 42 duelli 🏛️",
@@ -9055,8 +9060,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_4k_it",
-            "embed": "off"
+            "video_type": "versus_4k_it"
           },
           {
             "title": "Stonehenge vs Machu Picchu: quale monumento è più alto? 42 duelli 🏛️",
@@ -9066,8 +9070,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWYvHc36zC4o",
-            "video_type": "versus_4k_it",
-            "embed": "off"
+            "video_type": "versus_4k_it"
           }
         ]
       },
@@ -9076,6 +9079,16 @@
         "title": "OMNIA VS: Natura",
         "videos": [
           {
+            "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖",
+            "video_id": "oO5AHo-8oR0",
+            "thumbnail": "https://img.youtube.com/vi/oO5AHo-8oR0/hqdefault.jpg",
+            "published_at": "2026-10-28 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLFIdosRM_0ns",
+            "video_type": "versus_4k_it"
+          },
+          {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #01",
             "video_id": "DXojg4LlXHk",
             "thumbnail": "https://img.youtube.com/vi/DXojg4LlXHk/hqdefault.jpg",
@@ -9083,8 +9096,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #05",
@@ -9094,8 +9106,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐",
@@ -9116,8 +9127,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #02",
@@ -9127,8 +9137,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #03",
@@ -9138,8 +9147,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #04",
@@ -9149,8 +9157,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #07",
@@ -9160,8 +9167,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #09",
@@ -9171,8 +9177,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #02",
@@ -9182,8 +9187,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #01",
@@ -9193,8 +9197,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #04",
@@ -9204,8 +9207,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #05",
@@ -9215,8 +9217,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Qual è il dinosauro più lungo? Velociraptor vs Pteranodonte, 42 duelli 🦖 | Short #03",
@@ -9226,8 +9227,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it",
-            "embed": "off"
+            "video_type": "versus_short_it"
           },
           {
             "title": "Chi pesa di più fra gli animali estinti? 36 duelli di massa corporea 🦴",
@@ -9237,8 +9237,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_4k_it",
-            "embed": "off"
+            "video_type": "versus_4k_it"
           }
         ]
       },
@@ -9246,6 +9245,17 @@
         "id": "PLYc7xd8qJWPM",
         "title": "Biologia & Il Mondo Naturale",
         "videos": [
+          {
+            "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #02",
+            "video_id": "T_gVhMUqHQQ",
+            "thumbnail": "https://img.youtube.com/vi/T_gVhMUqHQQ/hqdefault.jpg",
+            "published_at": "2026-07-22 15:42:10",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLYc7xd8qJWPM",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
           {
             "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande",
             "video_id": "FsyVD61aey4",
@@ -9255,6 +9265,17 @@
             "serie": "na",
             "playlist_id": "PLYc7xd8qJWPM",
             "video_type": "quiz_4k_it",
+            "embed": "ok"
+          },
+          {
+            "title": "🦁 Riconosci gli Animali? Solo 1% Supera il Test di 50 Domande | Short #08",
+            "video_id": "ruomg4uHwxw",
+            "thumbnail": "https://img.youtube.com/vi/ruomg4uHwxw/hqdefault.jpg",
+            "published_at": "2026-07-23 20:09:58",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLYc7xd8qJWPM",
+            "video_type": "quiz_short_it",
             "embed": "ok"
           },
           {
@@ -9379,6 +9400,17 @@
             "embed": "ok"
           },
           {
+            "title": "Biologia Umana Quiz — la maggior parte CI CASCA sui miti, 35 Domande 🧠 | Short #01",
+            "video_id": "Rp-UjWo-UE0",
+            "thumbnail": "https://img.youtube.com/vi/Rp-UjWo-UE0/hqdefault.jpg",
+            "published_at": "2026-10-08T18:43:17.718+02:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLYc7xd8qJWPM",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
             "title": "Biologia Umana Quiz — la maggior parte CI CASCA sui miti, 35 Domande 🧠 | Short #04",
             "video_id": "4gGl323Cex0",
             "thumbnail": "https://img.youtube.com/vi/4gGl323Cex0/hqdefault.jpg",
@@ -9474,8 +9506,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYc7xd8qJWPM",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #02",
@@ -9485,8 +9516,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYc7xd8qJWPM",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Biologia Vegetale Quiz — 50 Domande che PUNGONO più di un cactus 🌵",
@@ -9496,8 +9526,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYc7xd8qJWPM",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Biologia Superiori: Solo l'1% Prende 50/50 🧬 | Short #07",
@@ -10169,8 +10198,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️",
@@ -10180,8 +10208,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒",
@@ -10191,8 +10218,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #01",
@@ -10202,8 +10228,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #03",
@@ -10213,8 +10238,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #04",
@@ -10224,8 +10248,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #05",
@@ -10235,8 +10258,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #06",
@@ -10246,8 +10268,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲",
@@ -10268,8 +10289,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #08",
@@ -10279,8 +10299,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Monumenti del Mondo Quiz — SOLO il 4% riconosce tutte e 40 le città 🏛️ | Short #13",
@@ -10402,6 +10421,16 @@
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
             "video_type": "quiz_4k_it",
             "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #10",
+            "video_id": "aZ-KUY94CRE",
+            "thumbnail": "https://img.youtube.com/vi/aZ-KUY94CRE/hqdefault.jpg",
+            "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it"
           }
         ]
       },
@@ -10425,6 +10454,17 @@
             "video_id": "Gpq_KAgvyvA",
             "thumbnail": "https://img.youtube.com/vi/Gpq_KAgvyvA/hqdefault.jpg",
             "published_at": "2026-07-18T13:30:57.829Z",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLFrWThmJW8HI",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "🍝 Indovina il Piatto dal Paese — Solo il 2% Ci Riesce! 50 Domande | Short #09",
+            "video_id": "hNHpdwikNI4",
+            "thumbnail": "https://img.youtube.com/vi/hNHpdwikNI4/hqdefault.jpg",
+            "published_at": "2026-07-19 12:49:03",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
@@ -10670,8 +10710,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #01",
@@ -10681,8 +10720,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #02",
@@ -10692,8 +10730,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #03",
@@ -10703,8 +10740,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #04",
@@ -10714,8 +10750,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰",
@@ -10725,8 +10760,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #06",
@@ -10736,8 +10770,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #05",
@@ -10769,8 +10802,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Cibo di Strada per Paese — 40 Piatti: sai da dove arrivano TUTTI? 🌮 | Short #11",
@@ -10780,8 +10812,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄",
@@ -10791,8 +10822,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_4k_it",
-            "embed": "off"
+            "video_type": "quiz_4k_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #01",
@@ -10802,8 +10832,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #02",
@@ -10813,8 +10842,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #03",
@@ -10824,8 +10852,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #04",
@@ -10835,8 +10862,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #05",
@@ -10846,8 +10872,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #06",
@@ -10857,8 +10882,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #07",
@@ -10868,8 +10892,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #08",
@@ -10879,8 +10902,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #10",
@@ -10890,8 +10912,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #11",
@@ -10901,8 +10922,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #12",
@@ -10912,8 +10932,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #13",
@@ -10923,8 +10942,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #01",
@@ -10934,8 +10952,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #02",
@@ -10945,8 +10962,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #03",
@@ -10956,8 +10972,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #04",
@@ -10967,8 +10982,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #06",
@@ -10978,8 +10992,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #08",
@@ -10989,8 +11002,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #09",
@@ -11000,8 +11012,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #11",
@@ -11011,8 +11022,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #12",
@@ -11022,8 +11032,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Dolci di Natale Quiz — 40 Paesi: sei davvero l'ORACOLO della vigilia? 🎄 | Short #13",
@@ -11033,8 +11042,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           }
         ]
       },
@@ -11237,8 +11245,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #01",
@@ -11248,8 +11255,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #06",
@@ -11259,8 +11265,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍 | Short #07",
@@ -11270,8 +11275,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Bandiere asiatiche Test — riconosci ogni vessillo del continente? 🏯 | Short #02",
@@ -11281,8 +11285,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "Bandiere delle Americhe Test — 55 domande, solo l'1% le indovina 🌎 | Short #11",
@@ -11292,8 +11295,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           }
         ]
       },
@@ -11364,8 +11366,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #11",
@@ -11375,8 +11376,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #02",
@@ -11386,8 +11386,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #04",
@@ -11397,8 +11396,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #06",
@@ -11408,8 +11406,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #09",
@@ -11419,8 +11416,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #12",
@@ -11430,8 +11426,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           },
           {
             "title": "⚽ Test Bandiere Mondiali 2026 – Riconosci tutte le 48 Squadre? | Short #15",
@@ -11441,8 +11436,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSuy8I6pdxRZ5xF44LWQTrmF",
-            "video_type": "quiz_short_it",
-            "embed": "off"
+            "video_type": "quiz_short_it"
           }
         ]
       },
@@ -11602,8 +11596,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLH5igGF9nwm0",
-            "video_type": "quiz_4k_en",
-            "embed": "off"
+            "video_type": "quiz_4k_en"
           }
         ]
       },
