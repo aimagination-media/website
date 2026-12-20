@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "El fondo petrolero de Noruega, dividido por persona",
+        "video_id": "6nNe4Bs7PTY",
+        "thumbnail": "https://img.youtube.com/vi/6nNe4Bs7PTY/hqdefault.jpg",
+        "published_at": "2026-12-20 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLFGzkrWU0YwY",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "La riqueza de los hogares de EE. UU. promedia $1 millón — el hogar del medio tiene mucho menos",
         "video_id": "cjxFkncCji0",
         "thumbnail": "https://img.youtube.com/vi/cjxFkncCji0/hqdefault.jpg",
