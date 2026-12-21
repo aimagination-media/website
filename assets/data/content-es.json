@@ -27,11 +27,11 @@
         "video_id": "TT0u9CFJ2X8",
         "thumbnail": "https://img.youtube.com/vi/TT0u9CFJ2X8/hqdefault.jpg",
         "published_at": "2026-12-21 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXxoecGWR2RE",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "El fondo petrolero de Noruega, dividido por persona",
@@ -408,6 +408,17 @@
             "video_id": "cjxFkncCji0",
             "thumbnail": "https://img.youtube.com/vi/cjxFkncCji0/hqdefault.jpg",
             "published_at": "2026-12-18 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXxoecGWR2RE",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "La inflación de la compra en la eurozona se frenó — la cesta nunca bajó",
+            "video_id": "TT0u9CFJ2X8",
+            "thumbnail": "https://img.youtube.com/vi/TT0u9CFJ2X8/hqdefault.jpg",
+            "published_at": "2026-12-21 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXxoecGWR2RE",
@@ -4925,11 +4936,11 @@
         "video_id": "EUa57zN8tzA",
         "thumbnail": "https://img.youtube.com/vi/EUa57zN8tzA/hqdefault.jpg",
         "published_at": "2026-12-21 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #11",
@@ -10977,6 +10988,17 @@
             "video_id": "DAIlSPQRy3s",
             "thumbnail": "https://img.youtube.com/vi/DAIlSPQRy3s/hqdefault.jpg",
             "published_at": "2026-12-20 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #12",
+            "video_id": "EUa57zN8tzA",
+            "thumbnail": "https://img.youtube.com/vi/EUa57zN8tzA/hqdefault.jpg",
+            "published_at": "2026-12-21 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
