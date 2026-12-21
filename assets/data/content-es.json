@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "España y los 345.000 € que ocultan la mediana",
+        "video_id": "DzP5eZQIebM",
+        "thumbnail": "https://img.youtube.com/vi/DzP5eZQIebM/hqdefault.jpg",
+        "published_at": "2026-12-22 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "La inflación de la compra en la eurozona se frenó — la cesta nunca bajó",
         "video_id": "TT0u9CFJ2X8",
         "thumbnail": "https://img.youtube.com/vi/TT0u9CFJ2X8/hqdefault.jpg",
@@ -4925,11 +4936,11 @@
         "video_id": "YUXxzZFN8sE",
         "thumbnail": "https://img.youtube.com/vi/YUXxzZFN8sE/hqdefault.jpg",
         "published_at": "2026-12-21 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #12",
@@ -10999,6 +11010,17 @@
             "video_id": "EUa57zN8tzA",
             "thumbnail": "https://img.youtube.com/vi/EUa57zN8tzA/hqdefault.jpg",
             "published_at": "2026-12-21 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #13",
+            "video_id": "YUXxzZFN8sE",
+            "thumbnail": "https://img.youtube.com/vi/YUXxzZFN8sE/hqdefault.jpg",
+            "published_at": "2026-12-21 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",

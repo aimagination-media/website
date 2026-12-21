@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Espagne, ce que cache la moyenne de 345 000 €",
+        "video_id": "Yd38phEc0EM",
+        "thumbnail": "https://img.youtube.com/vi/Yd38phEc0EM/hqdefault.jpg",
+        "published_at": "2026-12-22 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
         "title": "L'inflation des courses en zone euro a ralenti — Le panier n'a jamais baissé",
         "video_id": "eqplVU_M6wk",
         "thumbnail": "https://img.youtube.com/vi/eqplVU_M6wk/hqdefault.jpg",
