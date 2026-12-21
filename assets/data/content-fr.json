@@ -9,11 +9,11 @@
         "video_id": "eqplVU_M6wk",
         "thumbnail": "https://img.youtube.com/vi/eqplVU_M6wk/hqdefault.jpg",
         "published_at": "2026-12-21 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLcxoEFenvano",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Le fonds pétrolier de la Norvège, divisé par habitant",
@@ -390,6 +390,17 @@
             "video_id": "KbaoFxyknxQ",
             "thumbnail": "https://img.youtube.com/vi/KbaoFxyknxQ/hqdefault.jpg",
             "published_at": "2026-12-18 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "L'inflation des courses en zone euro a ralenti — Le panier n'a jamais baissé",
+            "video_id": "eqplVU_M6wk",
+            "thumbnail": "https://img.youtube.com/vi/eqplVU_M6wk/hqdefault.jpg",
+            "published_at": "2026-12-21 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcxoEFenvano",
@@ -5162,13 +5173,14 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #17",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "iefR-iuR99A",
+        "thumbnail": "https://img.youtube.com/vi/iefR-iuR99A/hqdefault.jpg",
         "published_at": "2026-12-23 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #16",
@@ -5219,11 +5231,11 @@
         "video_id": "kLLyEM-RcsE",
         "thumbnail": "https://img.youtube.com/vi/kLLyEM-RcsE/hqdefault.jpg",
         "published_at": "2026-12-21 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #11",
@@ -11008,6 +11020,17 @@
             "video_id": "AT3bQuBiju0",
             "thumbnail": "https://img.youtube.com/vi/AT3bQuBiju0/hqdefault.jpg",
             "published_at": "2026-12-20 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #12",
+            "video_id": "kLLyEM-RcsE",
+            "thumbnail": "https://img.youtube.com/vi/kLLyEM-RcsE/hqdefault.jpg",
+            "published_at": "2026-12-21 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
