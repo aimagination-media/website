@@ -9,11 +9,11 @@
         "video_id": "v8r6qnLHeGg",
         "thumbnail": "https://img.youtube.com/vi/v8r6qnLHeGg/hqdefault.jpg",
         "published_at": "2026-12-21 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLc965ixc7fnI",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Il fondo petrolifero della Norvegia, diviso per persona",
@@ -401,6 +401,17 @@
             "video_id": "4ffTIsKIQDY",
             "thumbnail": "https://img.youtube.com/vi/4ffTIsKIQDY/hqdefault.jpg",
             "published_at": "2026-12-18 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "L'inflazione della spesa nella zona euro è rallentata — il carrello non è mai sceso",
+            "video_id": "v8r6qnLHeGg",
+            "thumbnail": "https://img.youtube.com/vi/v8r6qnLHeGg/hqdefault.jpg",
+            "published_at": "2026-12-21 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
@@ -5626,11 +5637,11 @@
         "video_id": "yA_s9svGhN8",
         "thumbnail": "https://img.youtube.com/vi/yA_s9svGhN8/hqdefault.jpg",
         "published_at": "2026-12-21 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #11",
@@ -10563,6 +10574,17 @@
             "video_id": "n_PSSeJOtDA",
             "thumbnail": "https://img.youtube.com/vi/n_PSSeJOtDA/hqdefault.jpg",
             "published_at": "2026-12-20 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #12",
+            "video_id": "yA_s9svGhN8",
+            "thumbnail": "https://img.youtube.com/vi/yA_s9svGhN8/hqdefault.jpg",
+            "published_at": "2026-12-21 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

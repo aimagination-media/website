@@ -9,11 +9,11 @@
         "video_id": "KTmKI751BhQ",
         "thumbnail": "https://img.youtube.com/vi/KTmKI751BhQ/hqdefault.jpg",
         "published_at": "2026-12-21 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Norway's Oil Fund, Divided Per Person",
@@ -390,6 +390,17 @@
             "video_id": "vRU8aSOGe3o",
             "thumbnail": "https://img.youtube.com/vi/vRU8aSOGe3o/hqdefault.jpg",
             "published_at": "2026-12-18 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Eurozone Grocery Inflation Slowed — The Basket Never Dropped",
+            "video_id": "KTmKI751BhQ",
+            "thumbnail": "https://img.youtube.com/vi/KTmKI751BhQ/hqdefault.jpg",
+            "published_at": "2026-12-21 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -5334,11 +5345,11 @@
         "video_id": "Y7vf3N0nTLM",
         "thumbnail": "https://img.youtube.com/vi/Y7vf3N0nTLM/hqdefault.jpg",
         "published_at": "2026-12-21 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #11",
@@ -11207,6 +11218,17 @@
             "video_id": "9ucGacZbh1c",
             "thumbnail": "https://img.youtube.com/vi/9ucGacZbh1c/hqdefault.jpg",
             "published_at": "2026-12-20 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #12",
+            "video_id": "Y7vf3N0nTLM",
+            "thumbnail": "https://img.youtube.com/vi/Y7vf3N0nTLM/hqdefault.jpg",
+            "published_at": "2026-12-21 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
