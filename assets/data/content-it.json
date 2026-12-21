@@ -6660,7 +6660,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFIdosRM_0ns",
-        "video_type": "versus_short_it"
+        "video_type": "versus_short_it",
+        "embed": "off"
       },
       {
         "title": "Qual è più alto tra gli edifici? Santa Sofia vs Taj Mahal, 42 duelli 🏛️",
@@ -9248,7 +9249,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFIdosRM_0ns",
-            "video_type": "versus_short_it"
+            "video_type": "versus_short_it",
+            "embed": "off"
           },
           {
             "title": "Plutone vs Luna: più grande o più piccolo? 15 corpi celesti, 42 duelli 🪐 | Short #04",
