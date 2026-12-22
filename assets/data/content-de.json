@@ -9,11 +9,11 @@
         "video_id": "O5jMLOXnQeQ",
         "thumbnail": "https://img.youtube.com/vi/O5jMLOXnQeQ/hqdefault.jpg",
         "published_at": "2026-12-22 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Lebensmittelinflation der Eurozone gebremst — der Warenkorb fiel nie",
@@ -415,6 +415,23 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLbozSavDCOpQ",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLJFaUmwLPzpc": {
+        "id": "PLJFaUmwLPzpc",
+        "title": "The Redraw",
+        "videos": [
+          {
+            "title": "Spanien und der trügerische Schnitt von 345.000 €",
+            "video_id": "O5jMLOXnQeQ",
+            "thumbnail": "https://img.youtube.com/vi/O5jMLOXnQeQ/hqdefault.jpg",
+            "published_at": "2026-12-22 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
             "video_type": "numbers_short_de",
             "embed": "ok"
           }
@@ -4872,11 +4889,11 @@
         "video_id": "cL0HBh4SLCk",
         "thumbnail": "https://img.youtube.com/vi/cL0HBh4SLCk/hqdefault.jpg",
         "published_at": "2026-12-22 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #13",
@@ -10787,6 +10804,17 @@
             "video_id": "JzIr1Zhb9us",
             "thumbnail": "https://img.youtube.com/vi/JzIr1Zhb9us/hqdefault.jpg",
             "published_at": "2026-12-21 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #14",
+            "video_id": "cL0HBh4SLCk",
+            "thumbnail": "https://img.youtube.com/vi/cL0HBh4SLCk/hqdefault.jpg",
+            "published_at": "2026-12-22 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
