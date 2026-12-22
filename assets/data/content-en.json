@@ -9,11 +9,11 @@
         "video_id": "YsajQydZXoE",
         "thumbnail": "https://img.youtube.com/vi/YsajQydZXoE/hqdefault.jpg",
         "published_at": "2026-12-22 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Eurozone Grocery Inflation Slowed — The Basket Never Dropped",
@@ -412,6 +412,17 @@
             "video_id": "KTmKI751BhQ",
             "thumbnail": "https://img.youtube.com/vi/KTmKI751BhQ/hqdefault.jpg",
             "published_at": "2026-12-21 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Spain’s €345K average hides the middle household",
+            "video_id": "YsajQydZXoE",
+            "thumbnail": "https://img.youtube.com/vi/YsajQydZXoE/hqdefault.jpg",
+            "published_at": "2026-12-22 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -1818,6 +1829,16 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #20",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Everyday Tricky Questions Quiz — Only the Top 1% Outsmart All 35 Traps 🧠 | Short #06",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -1888,7 +1909,27 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #09",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #11",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #21",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -1919,6 +1960,16 @@
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #06",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #16",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -1959,6 +2010,36 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #31",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #26",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #02",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #06",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2029,6 +2110,16 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #03",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #27",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2178,6 +2269,26 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #10",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #01",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Daily Life Quiz — Most Households Still FAIL These 40 Everyday Questions 🏠 | Short #12",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2209,6 +2320,36 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #18",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #14",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #17",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #28",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2253,6 +2394,16 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "PRODUCED",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #31",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -2308,7 +2459,27 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #08",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #23",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #29",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2323,6 +2494,16 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #18",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -2368,6 +2549,16 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #11",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #30",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2379,6 +2570,16 @@
       },
       {
         "title": "Everyday Tricky Questions Quiz — Only the Top 1% Outsmart All 35 Traps 🧠 | Short #03",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #30",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2408,6 +2609,16 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #15",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "🔥 Everyday Knowledge Quiz — Can YOU Nail All 35 Twists? | Short #07",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2419,6 +2630,16 @@
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #02",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #13",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2449,6 +2670,16 @@
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #04",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #23",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2493,6 +2724,16 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #32",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -2548,6 +2789,36 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #04",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #22",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #25",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Daily Life Quiz — Most Households Still FAIL These 40 Everyday Questions 🏠 | Short #08",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2579,6 +2850,26 @@
       },
       {
         "title": "General Knowledge Quiz — 100 True or False. Think You're Unshakeable? ⚖️ | Short #12",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #12",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #24",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2678,6 +2969,16 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #33",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #29",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2758,6 +3059,16 @@
         "video_type": "quiz_short_en"
       },
       {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #05",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #14",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2769,6 +3080,26 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #06",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #03",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #19",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -2829,6 +3160,16 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #04",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_en"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚 | Short #07",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5222,7 +5563,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-27 17:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5232,7 +5573,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-27 14:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5242,7 +5583,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-26 17:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5252,50 +5593,54 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-26 14:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #21",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "1mf84Wq4WYQ",
+        "thumbnail": "https://img.youtube.com/vi/1mf84Wq4WYQ/hqdefault.jpg",
         "published_at": "2026-12-25 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #20",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "gm0DthczshY",
+        "thumbnail": "https://img.youtube.com/vi/gm0DthczshY/hqdefault.jpg",
         "published_at": "2026-12-25 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #19",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "YKQIOMh53Ww",
+        "thumbnail": "https://img.youtube.com/vi/YKQIOMh53Ww/hqdefault.jpg",
         "published_at": "2026-12-24 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #18",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "LzvKt59D4iU",
+        "thumbnail": "https://img.youtube.com/vi/LzvKt59D4iU/hqdefault.jpg",
         "published_at": "2026-12-24 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #17",
@@ -5324,17 +5669,6 @@
         "video_id": "leGL1VXV9EI",
         "thumbnail": "https://img.youtube.com/vi/leGL1VXV9EI/hqdefault.jpg",
         "published_at": "2026-12-22 17:00:00",
-        "state": "SCHEDULED",
-        "serie": "na",
-        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en",
-        "embed": "gone"
-      },
-      {
-        "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #14",
-        "video_id": "o4rC4cJOLZk",
-        "thumbnail": "https://img.youtube.com/vi/o4rC4cJOLZk/hqdefault.jpg",
-        "published_at": "2026-12-22 14:00:00",
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
