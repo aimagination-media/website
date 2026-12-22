@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Apple macht 2,87 Mio. Dollar Umsatz pro Stelle",
+        "video_id": "3Kip6ZtwPXo",
+        "thumbnail": "https://img.youtube.com/vi/3Kip6ZtwPXo/hqdefault.jpg",
+        "published_at": "2026-12-23 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLVGuLCj6rueY",
+        "video_type": "numbers_short_de",
+        "embed": "gone"
+      },
+      {
         "title": "Spanien und der trügerische Schnitt von 345.000 €",
         "video_id": "O5jMLOXnQeQ",
         "thumbnail": "https://img.youtube.com/vi/O5jMLOXnQeQ/hqdefault.jpg",
