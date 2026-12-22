@@ -5561,11 +5561,11 @@
         "video_id": "h8WjWqICPX8",
         "thumbnail": "https://img.youtube.com/vi/h8WjWqICPX8/hqdefault.jpg",
         "published_at": "2026-12-22 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #14",
@@ -11416,6 +11416,17 @@
             "video_id": "61FJN8SqA5Y",
             "thumbnail": "https://img.youtube.com/vi/61FJN8SqA5Y/hqdefault.jpg",
             "published_at": "2026-12-22 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #15",
+            "video_id": "h8WjWqICPX8",
+            "thumbnail": "https://img.youtube.com/vi/h8WjWqICPX8/hqdefault.jpg",
+            "published_at": "2026-12-22 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
