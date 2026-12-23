@@ -5977,11 +5977,11 @@
         "video_id": "XEJi8PlLfSg",
         "thumbnail": "https://img.youtube.com/vi/XEJi8PlLfSg/hqdefault.jpg",
         "published_at": "2026-12-23 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #16",
@@ -11024,6 +11024,17 @@
             "video_id": "uSpYcwH5eLI",
             "thumbnail": "https://img.youtube.com/vi/uSpYcwH5eLI/hqdefault.jpg",
             "published_at": "2026-12-23 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #17",
+            "video_id": "XEJi8PlLfSg",
+            "thumbnail": "https://img.youtube.com/vi/XEJi8PlLfSg/hqdefault.jpg",
+            "published_at": "2026-12-23 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
