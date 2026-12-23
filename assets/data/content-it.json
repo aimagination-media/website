@@ -2608,16 +2608,6 @@
         "video_type": "quiz_short_it"
       },
       {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #28",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #31",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2959,16 +2949,6 @@
       },
       {
         "title": "Cultura Generale: QUASI NESSUNO azzecca queste 35 bufale in salotto 🧠 | Short #06",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
-        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #29",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5848,6 +5828,26 @@
         "video_type": "quiz_short_it"
       },
       {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #29",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-29 17:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #28",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-29 14:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #27",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -5869,23 +5869,25 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #25",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "eU9VEMn7ktU",
+        "thumbnail": "https://img.youtube.com/vi/eU9VEMn7ktU/hqdefault.jpg",
         "published_at": "2026-12-27 17:00:00",
-        "state": "READY_FOR_UPLOAD",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #24",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "XGy_vkn-Wgo",
+        "thumbnail": "https://img.youtube.com/vi/XGy_vkn-Wgo/hqdefault.jpg",
         "published_at": "2026-12-27 14:00:00",
-        "state": "READY_FOR_UPLOAD",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #23",
