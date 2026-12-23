@@ -27,11 +27,11 @@
         "video_id": "uxk7fMjpur4",
         "thumbnail": "https://img.youtube.com/vi/uxk7fMjpur4/hqdefault.jpg",
         "published_at": "2026-12-23 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLWpIgHZ-W-Vc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "España y los 345.000 € que ocultan la mediana",
@@ -444,6 +444,23 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXxoecGWR2RE",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLWpIgHZ-W-Vc": {
+        "id": "PLWpIgHZ-W-Vc",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple factura 2,87 millones por empleado y retiene menos",
+            "video_id": "uxk7fMjpur4",
+            "thumbnail": "https://img.youtube.com/vi/uxk7fMjpur4/hqdefault.jpg",
+            "published_at": "2026-12-23 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLWpIgHZ-W-Vc",
             "video_type": "numbers_short_es",
             "embed": "ok"
           }
@@ -5269,11 +5286,11 @@
         "video_id": "6GB5-LvDXz4",
         "thumbnail": "https://img.youtube.com/vi/6GB5-LvDXz4/hqdefault.jpg",
         "published_at": "2026-12-23 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #15",
@@ -11409,6 +11426,17 @@
             "video_id": "MxcHqw3UlY4",
             "thumbnail": "https://img.youtube.com/vi/MxcHqw3UlY4/hqdefault.jpg",
             "published_at": "2026-12-22 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #16",
+            "video_id": "6GB5-LvDXz4",
+            "thumbnail": "https://img.youtube.com/vi/6GB5-LvDXz4/hqdefault.jpg",
+            "published_at": "2026-12-23 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
