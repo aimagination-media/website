@@ -9,11 +9,11 @@
         "video_id": "kw5PM_CEfr8",
         "thumbnail": "https://img.youtube.com/vi/kw5PM_CEfr8/hqdefault.jpg",
         "published_at": "2026-12-23 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLZBLORGrUdoY",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Espagne, ce que cache la moyenne de 345 000 €",
@@ -426,6 +426,23 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcxoEFenvano",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLZBLORGrUdoY": {
+        "id": "PLZBLORGrUdoY",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple vend pour 2,87 millions de dollars par salarié",
+            "video_id": "kw5PM_CEfr8",
+            "thumbnail": "https://img.youtube.com/vi/kw5PM_CEfr8/hqdefault.jpg",
+            "published_at": "2026-12-23 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLZBLORGrUdoY",
             "video_type": "numbers_short_fr",
             "embed": "ok"
           }
@@ -5564,11 +5581,11 @@
         "video_id": "QrQYsmC8k0Q",
         "thumbnail": "https://img.youtube.com/vi/QrQYsmC8k0Q/hqdefault.jpg",
         "published_at": "2026-12-23 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #15",
@@ -11441,6 +11458,17 @@
             "video_id": "h8WjWqICPX8",
             "thumbnail": "https://img.youtube.com/vi/h8WjWqICPX8/hqdefault.jpg",
             "published_at": "2026-12-22 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #16",
+            "video_id": "QrQYsmC8k0Q",
+            "thumbnail": "https://img.youtube.com/vi/QrQYsmC8k0Q/hqdefault.jpg",
+            "published_at": "2026-12-23 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
