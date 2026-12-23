@@ -9,11 +9,11 @@
         "video_id": "wdyic224KL0",
         "thumbnail": "https://img.youtube.com/vi/wdyic224KL0/hqdefault.jpg",
         "published_at": "2026-12-23 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Spain’s €345K average hides the middle household",
@@ -312,6 +312,17 @@
             "video_id": "zgdk3YjNiLM",
             "thumbnail": "https://img.youtube.com/vi/zgdk3YjNiLM/hqdefault.jpg",
             "published_at": "2026-12-20 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Apple’s $2.87M per employee shrinks after costs",
+            "video_id": "wdyic224KL0",
+            "thumbnail": "https://img.youtube.com/vi/wdyic224KL0/hqdefault.jpg",
+            "published_at": "2026-12-23 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXiKd84OJdBk",
@@ -5672,11 +5683,11 @@
         "video_id": "rlOh1Lp8sm0",
         "thumbnail": "https://img.youtube.com/vi/rlOh1Lp8sm0/hqdefault.jpg",
         "published_at": "2026-12-23 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #15",
@@ -11633,6 +11644,17 @@
             "video_id": "leGL1VXV9EI",
             "thumbnail": "https://img.youtube.com/vi/leGL1VXV9EI/hqdefault.jpg",
             "published_at": "2026-12-22 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #16",
+            "video_id": "rlOh1Lp8sm0",
+            "thumbnail": "https://img.youtube.com/vi/rlOh1Lp8sm0/hqdefault.jpg",
+            "published_at": "2026-12-23 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

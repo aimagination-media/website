@@ -9,11 +9,11 @@
         "video_id": "CwmpKo7cY7A",
         "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
         "published_at": "2026-12-23 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLRUcFlQUBwhw",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Spagna, cosa nasconde la media di 345.000 €",
@@ -437,6 +437,23 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLc965ixc7fnI",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLRUcFlQUBwhw": {
+        "id": "PLRUcFlQUBwhw",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple vende 2,87 milioni di dollari per addetto",
+            "video_id": "CwmpKo7cY7A",
+            "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
+            "published_at": "2026-12-23 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLRUcFlQUBwhw",
             "video_type": "numbers_short_it",
             "embed": "ok"
           }
@@ -5971,11 +5988,11 @@
         "video_id": "uSpYcwH5eLI",
         "thumbnail": "https://img.youtube.com/vi/uSpYcwH5eLI/hqdefault.jpg",
         "published_at": "2026-12-23 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #15",
@@ -10996,6 +11013,17 @@
             "video_id": "mYO0UE8B88Y",
             "thumbnail": "https://img.youtube.com/vi/mYO0UE8B88Y/hqdefault.jpg",
             "published_at": "2026-12-22 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #16",
+            "video_id": "uSpYcwH5eLI",
+            "thumbnail": "https://img.youtube.com/vi/uSpYcwH5eLI/hqdefault.jpg",
+            "published_at": "2026-12-23 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
