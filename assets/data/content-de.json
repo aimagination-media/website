@@ -9,11 +9,11 @@
         "video_id": "zGaeJ1HHJ7k",
         "thumbnail": "https://img.youtube.com/vi/zGaeJ1HHJ7k/hqdefault.jpg",
         "published_at": "2026-12-24 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVGuLCj6rueY",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Apple macht 2,87 Mio. Dollar Umsatz pro Stelle",
@@ -451,6 +451,17 @@
             "video_id": "3Kip6ZtwPXo",
             "thumbnail": "https://img.youtube.com/vi/3Kip6ZtwPXo/hqdefault.jpg",
             "published_at": "2026-12-23 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVGuLCj6rueY",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Italiens Schulden pro Kopf und 1.480 Euro Zinsen",
+            "video_id": "zGaeJ1HHJ7k",
+            "thumbnail": "https://img.youtube.com/vi/zGaeJ1HHJ7k/hqdefault.jpg",
+            "published_at": "2026-12-24 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVGuLCj6rueY",
@@ -4887,11 +4898,11 @@
         "video_id": "HF-GUZZHbdQ",
         "thumbnail": "https://img.youtube.com/vi/HF-GUZZHbdQ/hqdefault.jpg",
         "published_at": "2026-12-24 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #17",
@@ -10890,6 +10901,17 @@
             "video_id": "mEyUPdFmH1o",
             "thumbnail": "https://img.youtube.com/vi/mEyUPdFmH1o/hqdefault.jpg",
             "published_at": "2026-12-23 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #18",
+            "video_id": "HF-GUZZHbdQ",
+            "thumbnail": "https://img.youtube.com/vi/HF-GUZZHbdQ/hqdefault.jpg",
+            "published_at": "2026-12-24 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
