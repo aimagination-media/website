@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italia, 52.576 euro di debito e 1.480 di interessi a testa",
+        "video_id": "0By4KElUCwo",
+        "thumbnail": "https://img.youtube.com/vi/0By4KElUCwo/hqdefault.jpg",
+        "published_at": "2026-12-24 14:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLRUcFlQUBwhw",
+        "video_type": "numbers_short_it",
+        "embed": "ok"
+      },
+      {
         "title": "Apple vende 2,87 milioni di dollari per addetto",
         "video_id": "CwmpKo7cY7A",
         "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
@@ -451,6 +462,17 @@
             "video_id": "CwmpKo7cY7A",
             "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
             "published_at": "2026-12-23 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLRUcFlQUBwhw",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Italia, 52.576 euro di debito e 1.480 di interessi a testa",
+            "video_id": "0By4KElUCwo",
+            "thumbnail": "https://img.youtube.com/vi/0By4KElUCwo/hqdefault.jpg",
+            "published_at": "2026-12-24 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRUcFlQUBwhw",
@@ -5966,11 +5988,11 @@
         "video_id": "O5HDgtrozIE",
         "thumbnail": "https://img.youtube.com/vi/O5HDgtrozIE/hqdefault.jpg",
         "published_at": "2026-12-24 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #17",
@@ -11035,6 +11057,17 @@
             "video_id": "XEJi8PlLfSg",
             "thumbnail": "https://img.youtube.com/vi/XEJi8PlLfSg/hqdefault.jpg",
             "published_at": "2026-12-23 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #18",
+            "video_id": "O5HDgtrozIE",
+            "thumbnail": "https://img.youtube.com/vi/O5HDgtrozIE/hqdefault.jpg",
+            "published_at": "2026-12-24 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

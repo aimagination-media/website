@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italy’s debt per person and €1,480 in annual interest",
+        "video_id": "9mcZ9Sh9Urc",
+        "thumbnail": "https://img.youtube.com/vi/9mcZ9Sh9Urc/hqdefault.jpg",
+        "published_at": "2026-12-24 14:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLXiKd84OJdBk",
+        "video_type": "numbers_short_en",
+        "embed": "ok"
+      },
+      {
         "title": "Apple’s $2.87M per employee shrinks after costs",
         "video_id": "wdyic224KL0",
         "thumbnail": "https://img.youtube.com/vi/wdyic224KL0/hqdefault.jpg",
@@ -323,6 +334,17 @@
             "video_id": "wdyic224KL0",
             "thumbnail": "https://img.youtube.com/vi/wdyic224KL0/hqdefault.jpg",
             "published_at": "2026-12-23 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Italy’s debt per person and €1,480 in annual interest",
+            "video_id": "9mcZ9Sh9Urc",
+            "thumbnail": "https://img.youtube.com/vi/9mcZ9Sh9Urc/hqdefault.jpg",
+            "published_at": "2026-12-24 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXiKd84OJdBk",
@@ -5661,11 +5683,11 @@
         "video_id": "LzvKt59D4iU",
         "thumbnail": "https://img.youtube.com/vi/LzvKt59D4iU/hqdefault.jpg",
         "published_at": "2026-12-24 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #17",
@@ -11666,6 +11688,17 @@
             "video_id": "HpRMvnU5OJA",
             "thumbnail": "https://img.youtube.com/vi/HpRMvnU5OJA/hqdefault.jpg",
             "published_at": "2026-12-23 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #18",
+            "video_id": "LzvKt59D4iU",
+            "thumbnail": "https://img.youtube.com/vi/LzvKt59D4iU/hqdefault.jpg",
+            "published_at": "2026-12-24 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
