@@ -2065,16 +2065,6 @@
         "video_type": "quiz_short_fr"
       },
       {
-        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #30",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
         "title": "Culture générale — 100 questions, même l'adulte MOYEN décroche net 🧠 | Short #26",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2196,16 +2186,6 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #33",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
-        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #31",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5433,6 +5413,26 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #31",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-30 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #30",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-30 15:00:00",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
