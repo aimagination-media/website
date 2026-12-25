@@ -9,11 +9,11 @@
         "video_id": "rG--jRnXQLA",
         "thumbnail": "https://img.youtube.com/vi/rG--jRnXQLA/hqdefault.jpg",
         "published_at": "2026-12-25 16:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Switzerland’s CHF 118.4 Billion Export Hides in Plain Sight",
@@ -500,6 +500,17 @@
             "video_id": "YsajQydZXoE",
             "thumbnail": "https://img.youtube.com/vi/YsajQydZXoE/hqdefault.jpg",
             "published_at": "2026-12-22 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Switzerland 2025 · Watches vs. Pharmaceuticals",
+            "video_id": "rG--jRnXQLA",
+            "thumbnail": "https://img.youtube.com/vi/rG--jRnXQLA/hqdefault.jpg",
+            "published_at": "2026-12-25 16:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",

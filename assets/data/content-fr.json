@@ -20,11 +20,11 @@
         "video_id": "0opuEQRRnqA",
         "thumbnail": "https://img.youtube.com/vi/0opuEQRRnqA/hqdefault.jpg",
         "published_at": "2026-12-25 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLBICBlOhF-bQ",
         "video_type": "numbers_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italie, 52 576 € de dette et 1 480 € d’intérêts par tête",
@@ -373,6 +373,17 @@
             "video_id": "iqAlb54BU-c",
             "thumbnail": "https://img.youtube.com/vi/iqAlb54BU-c/hqdefault.jpg",
             "published_at": "2026-12-18 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLBICBlOhF-bQ",
+            "video_type": "numbers_4k_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "L'export suisse de CHF 118,4 milliards se cache à la vue de tous",
+            "video_id": "0opuEQRRnqA",
+            "thumbnail": "https://img.youtube.com/vi/0opuEQRRnqA/hqdefault.jpg",
+            "published_at": "2026-12-25 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLBICBlOhF-bQ",
@@ -5581,11 +5592,11 @@
         "video_id": "1e7rpixLK_8",
         "thumbnail": "https://img.youtube.com/vi/1e7rpixLK_8/hqdefault.jpg",
         "published_at": "2026-12-25 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #19",
@@ -11546,6 +11557,17 @@
             "video_id": "13XHk-se-Ss",
             "thumbnail": "https://img.youtube.com/vi/13XHk-se-Ss/hqdefault.jpg",
             "published_at": "2026-12-24 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #20",
+            "video_id": "1e7rpixLK_8",
+            "thumbnail": "https://img.youtube.com/vi/1e7rpixLK_8/hqdefault.jpg",
+            "published_at": "2026-12-25 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

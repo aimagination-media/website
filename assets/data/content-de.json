@@ -20,11 +20,11 @@
         "video_id": "0Htyr98egik",
         "thumbnail": "https://img.youtube.com/vi/0Htyr98egik/hqdefault.jpg",
         "published_at": "2026-12-25 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLQrrcGc1BKY",
         "video_type": "numbers_4k_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italiens Schulden pro Kopf und 1.480 Euro Zinsen",
@@ -373,6 +373,17 @@
             "video_id": "V0upTco3UXY",
             "thumbnail": "https://img.youtube.com/vi/V0upTco3UXY/hqdefault.jpg",
             "published_at": "2026-12-18 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLQrrcGc1BKY",
+            "video_type": "numbers_4k_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Der Export der Schweiz über CHF 118,4 Milliarden liegt offen verborgen",
+            "video_id": "0Htyr98egik",
+            "thumbnail": "https://img.youtube.com/vi/0Htyr98egik/hqdefault.jpg",
+            "published_at": "2026-12-25 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLQrrcGc1BKY",
@@ -4898,11 +4909,11 @@
         "video_id": "Mhb--eDp7j4",
         "thumbnail": "https://img.youtube.com/vi/Mhb--eDp7j4/hqdefault.jpg",
         "published_at": "2026-12-25 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #19",
@@ -10945,6 +10956,17 @@
             "video_id": "5SowzlgxrJE",
             "thumbnail": "https://img.youtube.com/vi/5SowzlgxrJE/hqdefault.jpg",
             "published_at": "2026-12-24 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #20",
+            "video_id": "Mhb--eDp7j4",
+            "thumbnail": "https://img.youtube.com/vi/Mhb--eDp7j4/hqdefault.jpg",
+            "published_at": "2026-12-25 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

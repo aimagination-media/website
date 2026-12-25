@@ -9,11 +9,11 @@
         "video_id": "L2EK6T-vuQI",
         "thumbnail": "https://img.youtube.com/vi/L2EK6T-vuQI/hqdefault.jpg",
         "published_at": "2026-12-25 16:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "L’export svizzero da 118,4 miliardi di CHF è nascosto in piena vista",
@@ -523,6 +523,17 @@
             "video_id": "wGra-1qez1U",
             "thumbnail": "https://img.youtube.com/vi/wGra-1qez1U/hqdefault.jpg",
             "published_at": "2026-12-22 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Svizzera 2025 · Orologeria vs. Farmaceutica",
+            "video_id": "L2EK6T-vuQI",
+            "thumbnail": "https://img.youtube.com/vi/L2EK6T-vuQI/hqdefault.jpg",
+            "published_at": "2026-12-25 16:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
