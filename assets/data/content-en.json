@@ -5,15 +5,26 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Switzerland 2025 · Watches vs. Pharmaceuticals",
+        "video_id": "rG--jRnXQLA",
+        "thumbnail": "https://img.youtube.com/vi/rG--jRnXQLA/hqdefault.jpg",
+        "published_at": "2026-12-25 16:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
         "title": "Switzerland’s CHF 118.4 Billion Export Hides in Plain Sight",
         "video_id": "h46qLz9KB9o",
         "thumbnail": "https://img.youtube.com/vi/h46qLz9KB9o/hqdefault.jpg",
         "published_at": "2026-12-25 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLdIOUkCMNFU8",
         "video_type": "numbers_4k_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italy’s debt per person and €1,480 in annual interest",
@@ -384,6 +395,17 @@
             "video_id": "Z5olL1vWc-k",
             "thumbnail": "https://img.youtube.com/vi/Z5olL1vWc-k/hqdefault.jpg",
             "published_at": "2026-12-18 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLdIOUkCMNFU8",
+            "video_type": "numbers_4k_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Switzerland’s CHF 118.4 Billion Export Hides in Plain Sight",
+            "video_id": "h46qLz9KB9o",
+            "thumbnail": "https://img.youtube.com/vi/h46qLz9KB9o/hqdefault.jpg",
+            "published_at": "2026-12-25 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLdIOUkCMNFU8",
@@ -5672,11 +5694,11 @@
         "video_id": "gm0DthczshY",
         "thumbnail": "https://img.youtube.com/vi/gm0DthczshY/hqdefault.jpg",
         "published_at": "2026-12-25 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #19",
@@ -11721,6 +11743,17 @@
             "video_id": "YKQIOMh53Ww",
             "thumbnail": "https://img.youtube.com/vi/YKQIOMh53Ww/hqdefault.jpg",
             "published_at": "2026-12-24 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #20",
+            "video_id": "gm0DthczshY",
+            "thumbnail": "https://img.youtube.com/vi/gm0DthczshY/hqdefault.jpg",
+            "published_at": "2026-12-25 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
