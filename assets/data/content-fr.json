@@ -9,11 +9,11 @@
         "video_id": "JbW2ugFGF6M",
         "thumbnail": "https://img.youtube.com/vi/JbW2ugFGF6M/hqdefault.jpg",
         "published_at": "2026-12-25 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "L'export suisse de CHF 118,4 milliards se cache à la vue de tous",
@@ -512,6 +512,17 @@
             "video_id": "Yd38phEc0EM",
             "thumbnail": "https://img.youtube.com/vi/Yd38phEc0EM/hqdefault.jpg",
             "published_at": "2026-12-22 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Suisse 2025 · Horlogerie vs. Pharmacie",
+            "video_id": "JbW2ugFGF6M",
+            "thumbnail": "https://img.youtube.com/vi/JbW2ugFGF6M/hqdefault.jpg",
+            "published_at": "2026-12-25 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5581,11 +5592,11 @@
         "video_id": "3M2OjRgFeyQ",
         "thumbnail": "https://img.youtube.com/vi/3M2OjRgFeyQ/hqdefault.jpg",
         "published_at": "2026-12-25 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #20",
@@ -11568,6 +11579,17 @@
             "video_id": "1e7rpixLK_8",
             "thumbnail": "https://img.youtube.com/vi/1e7rpixLK_8/hqdefault.jpg",
             "published_at": "2026-12-25 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #21",
+            "video_id": "3M2OjRgFeyQ",
+            "thumbnail": "https://img.youtube.com/vi/3M2OjRgFeyQ/hqdefault.jpg",
+            "published_at": "2026-12-25 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

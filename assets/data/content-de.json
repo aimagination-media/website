@@ -9,11 +9,11 @@
         "video_id": "higiu8lUZ0E",
         "thumbnail": "https://img.youtube.com/vi/higiu8lUZ0E/hqdefault.jpg",
         "published_at": "2026-12-25 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Der Export der Schweiz über CHF 118,4 Milliarden liegt offen verborgen",
@@ -512,6 +512,17 @@
             "video_id": "O5jMLOXnQeQ",
             "thumbnail": "https://img.youtube.com/vi/O5jMLOXnQeQ/hqdefault.jpg",
             "published_at": "2026-12-22 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Schweiz 2025 · Uhren vs. Pharmaprodukte",
+            "video_id": "higiu8lUZ0E",
+            "thumbnail": "https://img.youtube.com/vi/higiu8lUZ0E/hqdefault.jpg",
+            "published_at": "2026-12-25 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
@@ -4898,11 +4909,11 @@
         "video_id": "ACnbe_8qqKc",
         "thumbnail": "https://img.youtube.com/vi/ACnbe_8qqKc/hqdefault.jpg",
         "published_at": "2026-12-25 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #20",
@@ -10967,6 +10978,17 @@
             "video_id": "Mhb--eDp7j4",
             "thumbnail": "https://img.youtube.com/vi/Mhb--eDp7j4/hqdefault.jpg",
             "published_at": "2026-12-25 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #21",
+            "video_id": "ACnbe_8qqKc",
+            "thumbnail": "https://img.youtube.com/vi/ACnbe_8qqKc/hqdefault.jpg",
+            "published_at": "2026-12-25 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
