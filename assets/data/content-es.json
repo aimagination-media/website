@@ -38,11 +38,11 @@
         "video_id": "dLrrxZiGn_0",
         "thumbnail": "https://img.youtube.com/vi/dLrrxZiGn_0/hqdefault.jpg",
         "published_at": "2026-12-25 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLInuApFq9FRw",
         "video_type": "numbers_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Italia debe 52.576 € por habitante y paga intereses",
@@ -391,6 +391,17 @@
             "video_id": "barus7GtbmE",
             "thumbnail": "https://img.youtube.com/vi/barus7GtbmE/hqdefault.jpg",
             "published_at": "2026-12-18 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLInuApFq9FRw",
+            "video_type": "numbers_4k_es",
+            "embed": "ok"
+          },
+          {
+            "title": "La exportación suiza de 118.400 millones de francos a plena vista",
+            "video_id": "dLrrxZiGn_0",
+            "thumbnail": "https://img.youtube.com/vi/dLrrxZiGn_0/hqdefault.jpg",
+            "published_at": "2026-12-25 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLInuApFq9FRw",
@@ -5286,11 +5297,11 @@
         "video_id": "NsOdZJYzt7c",
         "thumbnail": "https://img.youtube.com/vi/NsOdZJYzt7c/hqdefault.jpg",
         "published_at": "2026-12-25 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #19",
@@ -6254,8 +6265,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es",
-        "embed": "off"
+        "video_type": "quiz_short_es"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #04",
@@ -11519,6 +11529,17 @@
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
             "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #20",
+            "video_id": "NsOdZJYzt7c",
+            "thumbnail": "https://img.youtube.com/vi/NsOdZJYzt7c/hqdefault.jpg",
+            "published_at": "2026-12-25 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           }
         ]
       },
@@ -12514,8 +12535,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es",
-            "embed": "off"
+            "video_type": "quiz_short_es"
           },
           {
             "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #05",
