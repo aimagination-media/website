@@ -1796,16 +1796,6 @@
         "video_type": "quiz_short_de"
       },
       {
-        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #32",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Bist du so ERWACHSEN, wie du tust? 🧠 | Short #15",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2347,16 +2337,6 @@
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Wahr oder Falsch, die HÄLFTE rät nur noch 🪙 | Short #14",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
-        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #01",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -4755,6 +4735,26 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "versus_short_de"
+      },
+      {
+        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #01",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-31 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
+      },
+      {
+        "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #32",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-31 15:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #31",

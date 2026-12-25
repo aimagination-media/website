@@ -2124,16 +2124,6 @@
         "video_type": "quiz_short_es"
       },
       {
-        "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #01",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
         "title": "Quiz de cultura general — 40 de la vida diaria: ¿te crees experto? 🍳 | Short #11",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2229,16 +2219,6 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "BAD_VIDEO_DROP",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
-      },
-      {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #32",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5145,6 +5125,26 @@
         "video_type": "quiz_4k_es"
       },
       {
+        "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #01",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-31 22:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
+      },
+      {
+        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #32",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2026-12-31 19:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_es"
+      },
+      {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #31",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -5744,8 +5744,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es",
-        "embed": "off"
+        "video_type": "quiz_short_es"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #05",
@@ -12079,8 +12078,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es",
-            "embed": "off"
+            "video_type": "quiz_short_es"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #08",
