@@ -27,11 +27,11 @@
         "video_id": "7awMuIK76yw",
         "thumbnail": "https://img.youtube.com/vi/7awMuIK76yw/hqdefault.jpg",
         "published_at": "2026-12-25 21:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "La exportación suiza de 118.400 millones de francos a plena vista",
@@ -530,6 +530,17 @@
             "video_id": "DzP5eZQIebM",
             "thumbnail": "https://img.youtube.com/vi/DzP5eZQIebM/hqdefault.jpg",
             "published_at": "2026-12-22 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Suiza 2025 · Relojes vs. Farmacéuticos",
+            "video_id": "7awMuIK76yw",
+            "thumbnail": "https://img.youtube.com/vi/7awMuIK76yw/hqdefault.jpg",
+            "published_at": "2026-12-25 21:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5286,11 +5297,11 @@
         "video_id": "3Za-0ahrjZ8",
         "thumbnail": "https://img.youtube.com/vi/3Za-0ahrjZ8/hqdefault.jpg",
         "published_at": "2026-12-25 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #20",
@@ -6265,7 +6276,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "¿Cuál dinosaurio es más largo? Velociraptor vs Pteranodon en 42 rondas 🦖 | Short #04",
@@ -11540,6 +11552,17 @@
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
             "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #21",
+            "video_id": "3Za-0ahrjZ8",
+            "thumbnail": "https://img.youtube.com/vi/3Za-0ahrjZ8/hqdefault.jpg",
+            "published_at": "2026-12-25 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           }
         ]
       },
@@ -12535,7 +12558,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Banderas de África Quiz — ¿Clavas las 60 banderas del continente? 🌍 | Short #05",
