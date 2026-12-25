@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "La exportación suiza de 118.400 millones de francos a plena vista",
+        "video_id": "dLrrxZiGn_0",
+        "thumbnail": "https://img.youtube.com/vi/dLrrxZiGn_0/hqdefault.jpg",
+        "published_at": "2026-12-25 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLInuApFq9FRw",
+        "video_type": "numbers_4k_es",
+        "embed": "gone"
+      },
+      {
         "title": "Italia debe 52.576 € por habitante y paga intereses",
         "video_id": "f9uron0HR_o",
         "thumbnail": "https://img.youtube.com/vi/f9uron0HR_o/hqdefault.jpg",
@@ -5744,7 +5755,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLV9JvUdp0guU",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #05",
@@ -12078,7 +12090,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLV9JvUdp0guU",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           },
           {
             "title": "Postres Navideños por País — 40 dulces: ¿ANFITRIÓN real o invitado? 🎄 | Short #08",
