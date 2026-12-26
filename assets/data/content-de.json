@@ -1760,16 +1760,6 @@
         "video_type": "quiz_short_de"
       },
       {
-        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #03",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
         "title": "Allgemeinwissen Quiz: 40 Alltagsmythen, an die du IMMER NOCH glaubst 🏠 | Short #12",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2491,16 +2481,6 @@
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Bist du so ERWACHSEN, wie du tust? 🧠 | Short #13",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
-      },
-      {
-        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #02",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -4779,6 +4759,26 @@
         "serie": "na",
         "playlist_id": null,
         "video_type": "versus_short_de"
+      },
+      {
+        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #03",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-01 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
+      },
+      {
+        "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #02",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-01 15:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_de"
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #01",
