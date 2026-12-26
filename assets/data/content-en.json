@@ -9,11 +9,11 @@
         "video_id": "CKdOdk3Jydg",
         "thumbnail": "https://img.youtube.com/vi/CKdOdk3Jydg/hqdefault.jpg",
         "published_at": "2026-12-26 14:26:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Switzerland 2025 · Watches vs. Pharmaceuticals",
@@ -522,6 +522,17 @@
             "video_id": "rG--jRnXQLA",
             "thumbnail": "https://img.youtube.com/vi/rG--jRnXQLA/hqdefault.jpg",
             "published_at": "2026-12-25 16:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Italy’s €1,163 monthly household spending gap",
+            "video_id": "CKdOdk3Jydg",
+            "thumbnail": "https://img.youtube.com/vi/CKdOdk3Jydg/hqdefault.jpg",
+            "published_at": "2026-12-26 14:26:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",

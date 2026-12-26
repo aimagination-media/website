@@ -9,11 +9,11 @@
         "video_id": "xZM93B1yBCI",
         "thumbnail": "https://img.youtube.com/vi/xZM93B1yBCI/hqdefault.jpg",
         "published_at": "2026-12-26 14:26:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Svizzera 2025 · Orologeria vs. Farmaceutica",
@@ -517,6 +517,17 @@
             "video_id": "L2EK6T-vuQI",
             "thumbnail": "https://img.youtube.com/vi/L2EK6T-vuQI/hqdefault.jpg",
             "published_at": "2026-12-25 16:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Italia, 1.163 euro di spesa mensile tra Nord e Sud",
+            "video_id": "xZM93B1yBCI",
+            "thumbnail": "https://img.youtube.com/vi/xZM93B1yBCI/hqdefault.jpg",
+            "published_at": "2026-12-26 14:26:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",

@@ -9,11 +9,11 @@
         "video_id": "rsB0p42CnxQ",
         "thumbnail": "https://img.youtube.com/vi/rsB0p42CnxQ/hqdefault.jpg",
         "published_at": "2026-12-26 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Suisse 2025 · Horlogerie vs. Pharmacie",
@@ -506,6 +506,17 @@
             "video_id": "JbW2ugFGF6M",
             "thumbnail": "https://img.youtube.com/vi/JbW2ugFGF6M/hqdefault.jpg",
             "published_at": "2026-12-25 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Italie, 1 163 euros d’écart entre deux régions",
+            "video_id": "rsB0p42CnxQ",
+            "thumbnail": "https://img.youtube.com/vi/rsB0p42CnxQ/hqdefault.jpg",
+            "published_at": "2026-12-26 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5913,11 +5924,11 @@
         "video_id": "cfBN7XEi4uA",
         "thumbnail": "https://img.youtube.com/vi/cfBN7XEi4uA/hqdefault.jpg",
         "published_at": "2026-12-26T15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #23",
@@ -5935,11 +5946,11 @@
         "video_id": "iPCnyMqLBjY",
         "thumbnail": "https://img.youtube.com/vi/iPCnyMqLBjY/hqdefault.jpg",
         "published_at": "2026-12-26 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #21",
@@ -11948,6 +11959,28 @@
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
             "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #22",
+            "video_id": "iPCnyMqLBjY",
+            "thumbnail": "https://img.youtube.com/vi/iPCnyMqLBjY/hqdefault.jpg",
+            "published_at": "2026-12-26 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Culture générale · 100 questions de plus en plus difficiles · Objectif 80",
+            "video_id": "cfBN7XEi4uA",
+            "thumbnail": "https://img.youtube.com/vi/cfBN7XEi4uA/hqdefault.jpg",
+            "published_at": "2026-12-26T15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_4k_fr",
             "embed": "ok"
           }
         ]

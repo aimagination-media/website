@@ -9,11 +9,11 @@
         "video_id": "eT9CitCNghI",
         "thumbnail": "https://img.youtube.com/vi/eT9CitCNghI/hqdefault.jpg",
         "published_at": "2026-12-26 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Schweiz 2025 · Uhren vs. Pharmaprodukte",
@@ -506,6 +506,17 @@
             "video_id": "higiu8lUZ0E",
             "thumbnail": "https://img.youtube.com/vi/higiu8lUZ0E/hqdefault.jpg",
             "published_at": "2026-12-25 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Italiens Haushalte trennen monatlich 1.163 Euro",
+            "video_id": "eT9CitCNghI",
+            "thumbnail": "https://img.youtube.com/vi/eT9CitCNghI/hqdefault.jpg",
+            "published_at": "2026-12-26 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
@@ -5230,11 +5241,11 @@
         "video_id": "kACZTmluZmU",
         "thumbnail": "https://img.youtube.com/vi/kACZTmluZmU/hqdefault.jpg",
         "published_at": "2026-12-26T15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_4k_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #23",
@@ -5252,11 +5263,11 @@
         "video_id": "bDZLXxYdRAo",
         "thumbnail": "https://img.youtube.com/vi/bDZLXxYdRAo/hqdefault.jpg",
         "published_at": "2026-12-26 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #21",
@@ -11347,6 +11358,28 @@
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
             "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #22",
+            "video_id": "bDZLXxYdRAo",
+            "thumbnail": "https://img.youtube.com/vi/bDZLXxYdRAo/hqdefault.jpg",
+            "published_at": "2026-12-26 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen · 100 Fragen von leicht bis schwer · Schaffst du 80?",
+            "video_id": "kACZTmluZmU",
+            "thumbnail": "https://img.youtube.com/vi/kACZTmluZmU/hqdefault.jpg",
+            "published_at": "2026-12-26T15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_4k_de",
             "embed": "ok"
           }
         ]
