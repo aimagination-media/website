@@ -27,11 +27,11 @@
         "video_id": "sTRivEbbHf8",
         "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
         "published_at": "2026-12-26 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Suiza 2025 · Relojes vs. Farmacéuticos",
@@ -524,6 +524,17 @@
             "video_id": "7awMuIK76yw",
             "thumbnail": "https://img.youtube.com/vi/7awMuIK76yw/hqdefault.jpg",
             "published_at": "2026-12-25 21:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Italia y los 1.163 euros que separan a dos regiones",
+            "video_id": "sTRivEbbHf8",
+            "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
+            "published_at": "2026-12-26 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5618,11 +5629,11 @@
         "video_id": "qOV-oxNGZqk",
         "thumbnail": "https://img.youtube.com/vi/qOV-oxNGZqk/hqdefault.jpg",
         "published_at": "2026-12-26T19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #23",
@@ -5640,11 +5651,11 @@
         "video_id": "M2Gp_PgKYWY",
         "thumbnail": "https://img.youtube.com/vi/M2Gp_PgKYWY/hqdefault.jpg",
         "published_at": "2026-12-26 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #21",
@@ -11916,6 +11927,28 @@
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #22",
+            "video_id": "M2Gp_PgKYWY",
+            "thumbnail": "https://img.youtube.com/vi/M2Gp_PgKYWY/hqdefault.jpg",
+            "published_at": "2026-12-26 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "100 preguntas de cultura general de fácil a difícil · ¿Llegas a 80?",
+            "video_id": "qOV-oxNGZqk",
+            "thumbnail": "https://img.youtube.com/vi/qOV-oxNGZqk/hqdefault.jpg",
+            "published_at": "2026-12-26T19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_4k_es",
             "embed": "ok"
           }
         ]
