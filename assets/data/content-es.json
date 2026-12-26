@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italia y los 1.163 euros que separan a dos regiones",
+        "video_id": "sTRivEbbHf8",
+        "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
+        "published_at": "2026-12-26 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "Suiza 2025 · Relojes vs. Farmacéuticos",
         "video_id": "7awMuIK76yw",
         "thumbnail": "https://img.youtube.com/vi/7awMuIK76yw/hqdefault.jpg",
@@ -493,34 +504,6 @@
           }
         ]
       },
-      "PLWpIgHZ-W-Vc": {
-        "id": "PLWpIgHZ-W-Vc",
-        "title": "Divided",
-        "videos": [
-          {
-            "title": "Apple factura 2,87 millones por empleado y retiene menos",
-            "video_id": "uxk7fMjpur4",
-            "thumbnail": "https://img.youtube.com/vi/uxk7fMjpur4/hqdefault.jpg",
-            "published_at": "2026-12-23 19:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLWpIgHZ-W-Vc",
-            "video_type": "numbers_short_es",
-            "embed": "ok"
-          },
-          {
-            "title": "Italia debe 52.576 € por habitante y paga intereses",
-            "video_id": "f9uron0HR_o",
-            "thumbnail": "https://img.youtube.com/vi/f9uron0HR_o/hqdefault.jpg",
-            "published_at": "2026-12-24 19:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLWpIgHZ-W-Vc",
-            "video_type": "numbers_short_es",
-            "embed": "ok"
-          }
-        ]
-      },
       "PLITgNE4mzMMc": {
         "id": "PLITgNE4mzMMc",
         "title": "The Redraw",
@@ -544,6 +527,34 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLWpIgHZ-W-Vc": {
+        "id": "PLWpIgHZ-W-Vc",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple factura 2,87 millones por empleado y retiene menos",
+            "video_id": "uxk7fMjpur4",
+            "thumbnail": "https://img.youtube.com/vi/uxk7fMjpur4/hqdefault.jpg",
+            "published_at": "2026-12-23 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLWpIgHZ-W-Vc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Italia debe 52.576 € por habitante y paga intereses",
+            "video_id": "f9uron0HR_o",
+            "thumbnail": "https://img.youtube.com/vi/f9uron0HR_o/hqdefault.jpg",
+            "published_at": "2026-12-24 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLWpIgHZ-W-Vc",
             "video_type": "numbers_short_es",
             "embed": "ok"
           }
@@ -5533,7 +5544,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-30 19:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5553,7 +5564,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-29 19:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"

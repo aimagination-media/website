@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italia, 1.163 euro di spesa mensile tra Nord e Sud",
+        "video_id": "xZM93B1yBCI",
+        "thumbnail": "https://img.youtube.com/vi/xZM93B1yBCI/hqdefault.jpg",
+        "published_at": "2026-12-26 14:26:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLLxAOfetu7vM",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
         "title": "Svizzera 2025 · Orologeria vs. Farmaceutica",
         "video_id": "L2EK6T-vuQI",
         "thumbnail": "https://img.youtube.com/vi/L2EK6T-vuQI/hqdefault.jpg",
@@ -486,34 +497,6 @@
           }
         ]
       },
-      "PLRUcFlQUBwhw": {
-        "id": "PLRUcFlQUBwhw",
-        "title": "Divided",
-        "videos": [
-          {
-            "title": "Apple vende 2,87 milioni di dollari per addetto",
-            "video_id": "CwmpKo7cY7A",
-            "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
-            "published_at": "2026-12-23 14:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLRUcFlQUBwhw",
-            "video_type": "numbers_short_it",
-            "embed": "ok"
-          },
-          {
-            "title": "Italia, 52.576 euro di debito e 1.480 di interessi a testa",
-            "video_id": "0By4KElUCwo",
-            "thumbnail": "https://img.youtube.com/vi/0By4KElUCwo/hqdefault.jpg",
-            "published_at": "2026-12-24 14:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLRUcFlQUBwhw",
-            "video_type": "numbers_short_it",
-            "embed": "ok"
-          }
-        ]
-      },
       "PLLxAOfetu7vM": {
         "id": "PLLxAOfetu7vM",
         "title": "The Redraw",
@@ -537,6 +520,34 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLRUcFlQUBwhw": {
+        "id": "PLRUcFlQUBwhw",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple vende 2,87 milioni di dollari per addetto",
+            "video_id": "CwmpKo7cY7A",
+            "thumbnail": "https://img.youtube.com/vi/CwmpKo7cY7A/hqdefault.jpg",
+            "published_at": "2026-12-23 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLRUcFlQUBwhw",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Italia, 52.576 euro di debito e 1.480 di interessi a testa",
+            "video_id": "0By4KElUCwo",
+            "thumbnail": "https://img.youtube.com/vi/0By4KElUCwo/hqdefault.jpg",
+            "published_at": "2026-12-24 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLRUcFlQUBwhw",
             "video_type": "numbers_short_it",
             "embed": "ok"
           }
@@ -6235,7 +6246,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-30 14:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6245,7 +6256,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-29 17:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6308,11 +6319,11 @@
         "video_id": "RvhVc0YwzoY",
         "thumbnail": "https://img.youtube.com/vi/RvhVc0YwzoY/hqdefault.jpg",
         "published_at": "2026-12-26T14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_4k_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #23",
@@ -6330,11 +6341,11 @@
         "video_id": "HB7WSCxRsvU",
         "thumbnail": "https://img.youtube.com/vi/HB7WSCxRsvU/hqdefault.jpg",
         "published_at": "2026-12-26 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #21",
@@ -11491,6 +11502,28 @@
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
             "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #22",
+            "video_id": "HB7WSCxRsvU",
+            "thumbnail": "https://img.youtube.com/vi/HB7WSCxRsvU/hqdefault.jpg",
+            "published_at": "2026-12-26 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura generale · 100 domande dal facile al difficile · Ne indovini 80?",
+            "video_id": "RvhVc0YwzoY",
+            "thumbnail": "https://img.youtube.com/vi/RvhVc0YwzoY/hqdefault.jpg",
+            "published_at": "2026-12-26T14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_4k_it",
             "embed": "ok"
           }
         ]

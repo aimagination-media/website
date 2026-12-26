@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italy’s €1,163 monthly household spending gap",
+        "video_id": "CKdOdk3Jydg",
+        "thumbnail": "https://img.youtube.com/vi/CKdOdk3Jydg/hqdefault.jpg",
+        "published_at": "2026-12-26 14:26:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
         "title": "Switzerland 2025 · Watches vs. Pharmaceuticals",
         "video_id": "rG--jRnXQLA",
         "thumbnail": "https://img.youtube.com/vi/rG--jRnXQLA/hqdefault.jpg",
@@ -5921,7 +5932,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-30 14:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5941,7 +5952,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-29 14:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5995,11 +6006,11 @@
         "video_id": "DYimsdQOoAw",
         "thumbnail": "https://img.youtube.com/vi/DYimsdQOoAw/hqdefault.jpg",
         "published_at": "2026-12-26T14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_4k_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #23",
@@ -6017,11 +6028,11 @@
         "video_id": "eFjIeAeSA2A",
         "thumbnail": "https://img.youtube.com/vi/eFjIeAeSA2A/hqdefault.jpg",
         "published_at": "2026-12-26 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #21",
@@ -12114,6 +12125,28 @@
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #22",
+            "video_id": "eFjIeAeSA2A",
+            "thumbnail": "https://img.youtube.com/vi/eFjIeAeSA2A/hqdefault.jpg",
+            "published_at": "2026-12-26 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "General Knowledge Quiz · 100 Questions from Easy to Hard · Can You Get 80?",
+            "video_id": "DYimsdQOoAw",
+            "thumbnail": "https://img.youtube.com/vi/DYimsdQOoAw/hqdefault.jpg",
+            "published_at": "2026-12-26T14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_4k_en",
             "embed": "ok"
           }
         ]

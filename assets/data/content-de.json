@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italiens Haushalte trennen monatlich 1.163 Euro",
+        "video_id": "eT9CitCNghI",
+        "thumbnail": "https://img.youtube.com/vi/eT9CitCNghI/hqdefault.jpg",
+        "published_at": "2026-12-26 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLJFaUmwLPzpc",
+        "video_type": "numbers_short_de",
+        "embed": "gone"
+      },
+      {
         "title": "Schweiz 2025 · Uhren vs. Pharmaprodukte",
         "video_id": "higiu8lUZ0E",
         "thumbnail": "https://img.youtube.com/vi/higiu8lUZ0E/hqdefault.jpg",
@@ -475,34 +486,6 @@
           }
         ]
       },
-      "PLVGuLCj6rueY": {
-        "id": "PLVGuLCj6rueY",
-        "title": "Divided",
-        "videos": [
-          {
-            "title": "Apple macht 2,87 Mio. Dollar Umsatz pro Stelle",
-            "video_id": "3Kip6ZtwPXo",
-            "thumbnail": "https://img.youtube.com/vi/3Kip6ZtwPXo/hqdefault.jpg",
-            "published_at": "2026-12-23 15:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLVGuLCj6rueY",
-            "video_type": "numbers_short_de",
-            "embed": "ok"
-          },
-          {
-            "title": "Italiens Schulden pro Kopf und 1.480 Euro Zinsen",
-            "video_id": "zGaeJ1HHJ7k",
-            "thumbnail": "https://img.youtube.com/vi/zGaeJ1HHJ7k/hqdefault.jpg",
-            "published_at": "2026-12-24 15:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLVGuLCj6rueY",
-            "video_type": "numbers_short_de",
-            "embed": "ok"
-          }
-        ]
-      },
       "PLJFaUmwLPzpc": {
         "id": "PLJFaUmwLPzpc",
         "title": "The Redraw",
@@ -526,6 +509,34 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLVGuLCj6rueY": {
+        "id": "PLVGuLCj6rueY",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple macht 2,87 Mio. Dollar Umsatz pro Stelle",
+            "video_id": "3Kip6ZtwPXo",
+            "thumbnail": "https://img.youtube.com/vi/3Kip6ZtwPXo/hqdefault.jpg",
+            "published_at": "2026-12-23 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVGuLCj6rueY",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Italiens Schulden pro Kopf und 1.480 Euro Zinsen",
+            "video_id": "zGaeJ1HHJ7k",
+            "thumbnail": "https://img.youtube.com/vi/zGaeJ1HHJ7k/hqdefault.jpg",
+            "published_at": "2026-12-24 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVGuLCj6rueY",
             "video_type": "numbers_short_de",
             "embed": "ok"
           }
@@ -5145,7 +5156,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"
@@ -5155,7 +5166,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-29 18:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"

@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Italie, 1 163 euros d’écart entre deux régions",
+        "video_id": "rsB0p42CnxQ",
+        "thumbnail": "https://img.youtube.com/vi/rsB0p42CnxQ/hqdefault.jpg",
+        "published_at": "2026-12-26 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
         "title": "Suisse 2025 · Horlogerie vs. Pharmacie",
         "video_id": "JbW2ugFGF6M",
         "thumbnail": "https://img.youtube.com/vi/JbW2ugFGF6M/hqdefault.jpg",
@@ -475,34 +486,6 @@
           }
         ]
       },
-      "PLZBLORGrUdoY": {
-        "id": "PLZBLORGrUdoY",
-        "title": "Divided",
-        "videos": [
-          {
-            "title": "Apple vend pour 2,87 millions de dollars par salarié",
-            "video_id": "kw5PM_CEfr8",
-            "thumbnail": "https://img.youtube.com/vi/kw5PM_CEfr8/hqdefault.jpg",
-            "published_at": "2026-12-23 15:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLZBLORGrUdoY",
-            "video_type": "numbers_short_fr",
-            "embed": "ok"
-          },
-          {
-            "title": "Italie, 52 576 € de dette et 1 480 € d’intérêts par tête",
-            "video_id": "BnlT8y74GVU",
-            "thumbnail": "https://img.youtube.com/vi/BnlT8y74GVU/hqdefault.jpg",
-            "published_at": "2026-12-24 15:00:00",
-            "state": "published",
-            "serie": "na",
-            "playlist_id": "PLZBLORGrUdoY",
-            "video_type": "numbers_short_fr",
-            "embed": "ok"
-          }
-        ]
-      },
       "PLHLgBwjh29tQ": {
         "id": "PLHLgBwjh29tQ",
         "title": "The Redraw",
@@ -526,6 +509,34 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          }
+        ]
+      },
+      "PLZBLORGrUdoY": {
+        "id": "PLZBLORGrUdoY",
+        "title": "Divided",
+        "videos": [
+          {
+            "title": "Apple vend pour 2,87 millions de dollars par salarié",
+            "video_id": "kw5PM_CEfr8",
+            "thumbnail": "https://img.youtube.com/vi/kw5PM_CEfr8/hqdefault.jpg",
+            "published_at": "2026-12-23 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLZBLORGrUdoY",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Italie, 52 576 € de dette et 1 480 € d’intérêts par tête",
+            "video_id": "BnlT8y74GVU",
+            "thumbnail": "https://img.youtube.com/vi/BnlT8y74GVU/hqdefault.jpg",
+            "published_at": "2026-12-24 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLZBLORGrUdoY",
             "video_type": "numbers_short_fr",
             "embed": "ok"
           }
@@ -5828,7 +5839,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5848,7 +5859,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-29 15:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
