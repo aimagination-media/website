@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "NASA’s budget per American per day",
+        "video_id": "jFPsqlGY4Oo",
+        "thumbnail": "https://img.youtube.com/vi/jFPsqlGY4Oo/hqdefault.jpg",
+        "published_at": "2026-12-27 17:49:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLXiKd84OJdBk",
+        "video_type": "numbers_short_en",
+        "embed": "ok"
+      },
+      {
         "title": "Italy’s €1,163 monthly household spending gap",
         "video_id": "CKdOdk3Jydg",
         "thumbnail": "https://img.youtube.com/vi/CKdOdk3Jydg/hqdefault.jpg",
@@ -378,6 +389,17 @@
             "video_id": "9mcZ9Sh9Urc",
             "thumbnail": "https://img.youtube.com/vi/9mcZ9Sh9Urc/hqdefault.jpg",
             "published_at": "2026-12-24 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLXiKd84OJdBk",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "NASA’s budget per American per day",
+            "video_id": "jFPsqlGY4Oo",
+            "thumbnail": "https://img.youtube.com/vi/jFPsqlGY4Oo/hqdefault.jpg",
+            "published_at": "2026-12-27 17:49:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXiKd84OJdBk",
@@ -5903,7 +5925,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5913,7 +5935,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-31 17:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5995,11 +6017,11 @@
         "video_id": "L-xAyLaCEp4",
         "thumbnail": "https://img.youtube.com/vi/L-xAyLaCEp4/hqdefault.jpg",
         "published_at": "2026-12-27 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #24",
@@ -12176,6 +12198,17 @@
             "video_id": "Z5aVUIQZoSE",
             "thumbnail": "https://img.youtube.com/vi/Z5aVUIQZoSE/hqdefault.jpg",
             "published_at": "2026-12-27 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #25",
+            "video_id": "L-xAyLaCEp4",
+            "thumbnail": "https://img.youtube.com/vi/L-xAyLaCEp4/hqdefault.jpg",
+            "published_at": "2026-12-27 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "El presupuesto de la NASA por habitante y día",
+        "video_id": "oaw8dRi-SSA",
+        "thumbnail": "https://img.youtube.com/vi/oaw8dRi-SSA/hqdefault.jpg",
+        "published_at": "2026-12-27 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLWpIgHZ-W-Vc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "Italia y los 1.163 euros que separan a dos regiones",
         "video_id": "sTRivEbbHf8",
         "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
@@ -5515,7 +5526,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 19:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5525,7 +5536,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-31 22:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"

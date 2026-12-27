@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "NASA, quanto vale il bilancio a persona al giorno",
+        "video_id": "iAbpX-jXJ3I",
+        "thumbnail": "https://img.youtube.com/vi/iAbpX-jXJ3I/hqdefault.jpg",
+        "published_at": "2026-12-27 17:49:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLRUcFlQUBwhw",
+        "video_type": "numbers_short_it",
+        "embed": "ok"
+      },
+      {
         "title": "Italia, 1.163 euro di spesa mensile tra Nord e Sud",
         "video_id": "xZM93B1yBCI",
         "thumbnail": "https://img.youtube.com/vi/xZM93B1yBCI/hqdefault.jpg",
@@ -556,6 +567,17 @@
             "video_id": "0By4KElUCwo",
             "thumbnail": "https://img.youtube.com/vi/0By4KElUCwo/hqdefault.jpg",
             "published_at": "2026-12-24 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLRUcFlQUBwhw",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "NASA, quanto vale il bilancio a persona al giorno",
+            "video_id": "iAbpX-jXJ3I",
+            "thumbnail": "https://img.youtube.com/vi/iAbpX-jXJ3I/hqdefault.jpg",
+            "published_at": "2026-12-27 17:49:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRUcFlQUBwhw",
@@ -6217,7 +6239,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6227,7 +6249,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-31 17:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6309,11 +6331,11 @@
         "video_id": "eU9VEMn7ktU",
         "thumbnail": "https://img.youtube.com/vi/eU9VEMn7ktU/hqdefault.jpg",
         "published_at": "2026-12-27 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #24",
@@ -11554,6 +11576,17 @@
             "video_id": "XGy_vkn-Wgo",
             "thumbnail": "https://img.youtube.com/vi/XGy_vkn-Wgo/hqdefault.jpg",
             "published_at": "2026-12-27 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #25",
+            "video_id": "eU9VEMn7ktU",
+            "thumbnail": "https://img.youtube.com/vi/eU9VEMn7ktU/hqdefault.jpg",
+            "published_at": "2026-12-27 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

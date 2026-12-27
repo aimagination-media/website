@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Le budget de la NASA par habitant et par jour",
+        "video_id": "qUT54MjL4ZM",
+        "thumbnail": "https://img.youtube.com/vi/qUT54MjL4ZM/hqdefault.jpg",
+        "published_at": "2026-12-27 17:49:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLZBLORGrUdoY",
+        "video_type": "numbers_short_fr",
+        "embed": "ok"
+      },
+      {
         "title": "Italie, 1 163 euros d’écart entre deux régions",
         "video_id": "rsB0p42CnxQ",
         "thumbnail": "https://img.youtube.com/vi/rsB0p42CnxQ/hqdefault.jpg",
@@ -545,6 +556,17 @@
             "video_id": "BnlT8y74GVU",
             "thumbnail": "https://img.youtube.com/vi/BnlT8y74GVU/hqdefault.jpg",
             "published_at": "2026-12-24 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLZBLORGrUdoY",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Le budget de la NASA par habitant et par jour",
+            "video_id": "qUT54MjL4ZM",
+            "thumbnail": "https://img.youtube.com/vi/qUT54MjL4ZM/hqdefault.jpg",
+            "published_at": "2026-12-27 17:49:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLZBLORGrUdoY",
@@ -5810,7 +5832,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 15:00:00",
-        "state": "RENDERING",
+        "state": "FAILED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5902,11 +5924,11 @@
         "video_id": "B1g546HE6H4",
         "thumbnail": "https://img.youtube.com/vi/B1g546HE6H4/hqdefault.jpg",
         "published_at": "2026-12-27 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #24",
@@ -11999,6 +12021,17 @@
             "video_id": "8cezU3j_92I",
             "thumbnail": "https://img.youtube.com/vi/8cezU3j_92I/hqdefault.jpg",
             "published_at": "2026-12-27 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #25",
+            "video_id": "B1g546HE6H4",
+            "thumbnail": "https://img.youtube.com/vi/B1g546HE6H4/hqdefault.jpg",
+            "published_at": "2026-12-27 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
