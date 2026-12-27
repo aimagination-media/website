@@ -6320,11 +6320,11 @@
         "video_id": "XGy_vkn-Wgo",
         "thumbnail": "https://img.youtube.com/vi/XGy_vkn-Wgo/hqdefault.jpg",
         "published_at": "2026-12-27 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura generale · 100 domande dal facile al difficile · Ne indovini 80?",
@@ -6985,7 +6985,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLFrWThmJW8HI",
-        "video_type": "quiz_short_it"
+        "video_type": "quiz_short_it",
+        "embed": "off"
       },
       {
         "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #07",
@@ -9131,7 +9132,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXld7KXBIyWg",
-        "video_type": "quiz_short_it"
+        "video_type": "quiz_short_it",
+        "embed": "ok"
       },
       {
         "title": "Bandiere d'Europa Test — meno del 3% le sa tutte 🇪🇺",
@@ -9196,7 +9198,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLKjg5RYfDBLw",
-        "video_type": "quiz_4k_it"
+        "video_type": "quiz_4k_it",
+        "embed": "ok"
       },
       {
         "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #02",
@@ -9283,7 +9286,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLCR8Pcv11Dc4",
-        "video_type": "quiz_short_it"
+        "video_type": "quiz_short_it",
+        "embed": "ok"
       },
       {
         "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #09",
@@ -9315,7 +9319,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLCR8Pcv11Dc4",
-        "video_type": "quiz_short_it"
+        "video_type": "quiz_short_it",
+        "embed": "ok"
       },
       {
         "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #03",
@@ -9661,7 +9666,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRwAktORyUmo",
-        "video_type": "quiz_short_it"
+        "video_type": "quiz_short_it",
+        "embed": "ok"
       },
       {
         "title": "Quiz Paesi Europei: Solo il 5% Indovina Tutte le 40 Sagome 🗺️",
@@ -10681,7 +10687,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLCR8Pcv11Dc4",
-            "video_type": "quiz_short_it"
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           },
           {
             "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #11",
@@ -10713,7 +10720,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLCR8Pcv11Dc4",
-            "video_type": "quiz_short_it"
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           },
           {
             "title": "🧬 Corpo Umano: 50 Curiosità — Solo il 5% Le Conosce Tutte Davvero | Short #16",
@@ -11540,6 +11548,17 @@
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
             "video_type": "quiz_4k_it",
             "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #24",
+            "video_id": "XGy_vkn-Wgo",
+            "thumbnail": "https://img.youtube.com/vi/XGy_vkn-Wgo/hqdefault.jpg",
+            "published_at": "2026-12-27 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           }
         ]
       },
@@ -12028,7 +12047,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLFrWThmJW8HI",
-            "video_type": "quiz_short_it"
+            "video_type": "quiz_short_it",
+            "embed": "off"
           },
           {
             "title": "Dolci per Paese Quiz — 40 Origini: POCHI Azzeccano il Paese Giusto 🍰 | Short #10",
@@ -12209,7 +12229,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXld7KXBIyWg",
-            "video_type": "quiz_short_it"
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           },
           {
             "title": "Bandiere africane Test — solo l'1% le indovina tutte 🌍",
@@ -12777,7 +12798,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRwAktORyUmo",
-            "video_type": "quiz_short_it"
+            "video_type": "quiz_short_it",
+            "embed": "ok"
           },
           {
             "title": "Quiz Paesi Europei: Solo il 5% Indovina Tutte le 40 Sagome 🗺️ | Short #02",
@@ -12870,7 +12892,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLKjg5RYfDBLw",
-            "video_type": "quiz_4k_it"
+            "video_type": "quiz_4k_it",
+            "embed": "ok"
           },
           {
             "title": "Eclissi solari — Ce la fai davvero con tutte 50? 🌑 | Short #01",

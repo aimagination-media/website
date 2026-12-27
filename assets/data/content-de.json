@@ -5798,7 +5798,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYGu9VZfi7PE",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "off"
       },
       {
         "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #02",
@@ -6015,7 +6016,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYGu9VZfi7PE",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "off"
       },
       {
         "title": "⚽ Test WM 2026 Flaggen – Kennst du alle 48 Teams? | Short #16",
@@ -6274,7 +6276,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLe3Yt_uPw8dc",
-        "video_type": "versus_short_de"
+        "video_type": "versus_short_de",
+        "embed": "off"
       },
       {
         "title": "⚽ Test WM 2026 Flaggen – Kennst du alle 48 Teams? | Short #10",
@@ -6919,7 +6922,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLajD0ihicykI",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "off"
       },
       {
         "title": "Monumente der Welt: Schaffst du die Höher-Niedriger-Serie bis zum Schluss? 🏛️ | Short #02",
@@ -7171,7 +7175,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen Quiz — Bist du der HEIMLICHE Verwechslungsmeister? 🔀",
@@ -7324,7 +7329,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYGu9VZfi7PE",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen Quiz: 40 Alltagsmythen, an die du IMMER NOCH glaubst 🏠",
@@ -7400,7 +7406,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLIYnzIGBKtio",
-        "video_type": "quiz_4k_de"
+        "video_type": "quiz_4k_de",
+        "embed": "ok"
       },
       {
         "title": "🔥 Asien Quiz: 49 Länder an ihrer Form erkennen — wie viele schaffst du? | Short #08",
@@ -8147,7 +8154,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLeMDUCbGnDAE",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "Europäische Flaggen Quiz — Nur die Top 3% schaffen alle 56 🇪🇺 | Short #18",
@@ -8168,7 +8176,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLKGJFvHUWK0I",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "Afrikanische Flaggen Quiz — Erkennst du wirklich alle 60 Fahnen? 🌍",
@@ -8189,7 +8198,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLKGJFvHUWK0I",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "🦁 Wie gut kennst du Tiere? 50 Quizfragen – Teste dein Tierwissen! 🐾 | Short #06",
@@ -8485,7 +8495,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLTNJBOAyWBeI",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "🩺 Medizin-Quiz: 30 Mythen – Wahr oder Falsch? Nur Ärzte schaffen 100%!",
@@ -8704,7 +8715,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLCJ-r_xPKKnU",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "🌍 Landesgericht-Quizrunde — 50 Fragen | Short #16",
@@ -8714,7 +8726,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLYGu9VZfi7PE",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "🌍 Landesgericht-Quizrunde — 50 Fragen",
@@ -8812,7 +8825,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
-        "video_type": "quiz_short_de"
+        "video_type": "quiz_short_de",
+        "embed": "ok"
       },
       {
         "title": "Lionel Messi Quiz — Nur 5% schaffen 40 von 40 ⚽ | Short #11",
@@ -9630,7 +9644,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLe3Yt_uPw8dc",
-            "video_type": "versus_short_de"
+            "video_type": "versus_short_de",
+            "embed": "off"
           },
           {
             "title": "Raketenhöhe: Was ist höher, Space Shuttle oder Electron? 42 Runden 🚀 | Short #04",
@@ -10136,7 +10151,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLajD0ihicykI",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "off"
           },
           {
             "title": "Pflanzenbiologie Quiz: Freches Unkraut weiß mehr als DU — 50 Fragen 🌿",
@@ -10466,7 +10482,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLTNJBOAyWBeI",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "🩺 Medizin-Quiz: 30 Mythen – Wahr oder Falsch? Nur Ärzte schaffen 100%! | Short #02",
@@ -10647,7 +10664,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "Allgemeinwissen Marathon: 100 Kneipenquiz Fragen – Schaffst du 100%? 🧠 | Short #24",
@@ -10932,7 +10950,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "Allgemeinwissen Quiz: 40 Alltagsfallen — schaffst DU wirklich 100%? 🍳",
@@ -11416,7 +11435,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYGu9VZfi7PE",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "🌍 Landesgericht-Quizrunde — 50 Fragen | Short #14",
@@ -11569,7 +11589,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYGu9VZfi7PE",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "Gericht-Herkunft erraten: Nur 1% schaffen alle 50 Fragen wirklich 🍜 | Short #09",
@@ -11722,7 +11743,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYGu9VZfi7PE",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "off"
           },
           {
             "title": "Dessert-Quiz nach Land: NUR 1% ordnet alle 40 Süßspeisen richtig zu 🍰 | Short #02",
@@ -11875,7 +11897,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLYGu9VZfi7PE",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "off"
           },
           {
             "title": "Weihnachtsdesserts Quiz — Die MEISTEN beißen sich an 40 Fragen fest 🎄 | Short #04",
@@ -12067,7 +12090,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLeMDUCbGnDAE",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "Afrikanische Flaggen Quiz — Erkennst du wirklich alle 60 Fahnen? 🌍 | Short #01",
@@ -12562,7 +12586,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLIYnzIGBKtio",
-            "video_type": "quiz_4k_de"
+            "video_type": "quiz_4k_de",
+            "embed": "ok"
           },
           {
             "title": "Schweres Allgemeinwissen Quiz – Nur 1% schaffen alle 30 Fragen! 🧠 | Short #09",
@@ -12865,7 +12890,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLCJ-r_xPKKnU",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "🔥 Asien Quiz: 49 Länder an ihrer Form erkennen — wie viele schaffst du? | Short #08",
@@ -12947,7 +12973,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLKGJFvHUWK0I",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           },
           {
             "title": "Sonnenfinsternis Quiz — Nur echte Kenner schaffen alle 50 Fragen 🌑 | Short #08",
@@ -12957,7 +12984,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLKGJFvHUWK0I",
-            "video_type": "quiz_short_de"
+            "video_type": "quiz_short_de",
+            "embed": "ok"
           }
         ]
       },

@@ -243,7 +243,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLXiKd84OJdBk",
-        "video_type": "numbers_short_en"
+        "video_type": "numbers_short_en",
+        "embed": "off"
       },
       {
         "title": "Nvidia's Value, Divided Per Employee",
@@ -292,7 +293,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLXiKd84OJdBk",
-            "video_type": "numbers_short_en"
+            "video_type": "numbers_short_en",
+            "embed": "off"
           },
           {
             "title": "Germany's Gold Vault, Divided Per Person",
@@ -6004,11 +6006,11 @@
         "video_id": "Z5aVUIQZoSE",
         "thumbnail": "https://img.youtube.com/vi/Z5aVUIQZoSE/hqdefault.jpg",
         "published_at": "2026-12-27 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "General Knowledge Quiz · 100 Questions from Easy to Hard · Can You Get 80?",
@@ -6681,7 +6683,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en"
+        "video_type": "quiz_short_en",
+        "embed": "off"
       },
       {
         "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #06",
@@ -7224,7 +7227,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLcF41jszq7pI",
-        "video_type": "versus_short_en"
+        "video_type": "versus_short_en",
+        "embed": "off"
       },
       {
         "title": "Which Rocket Is Taller? 42 Rounds of Height, Space Shuttle vs Electron 🚀",
@@ -8085,7 +8089,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_4k_en"
+        "video_type": "quiz_4k_en",
+        "embed": "ok"
       },
       {
         "title": "Food Origin Quiz — Can YOU Spot Where These 50 Dishes Are From? 🍜 | Short #05",
@@ -8293,7 +8298,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLMm7nH2bhnS4",
-        "video_type": "quiz_short_en"
+        "video_type": "quiz_short_en",
+        "embed": "ok"
       },
       {
         "title": "Food Origin Quiz — Can YOU Spot Where These 50 Dishes Are From? 🍜 | Short #15",
@@ -8710,7 +8716,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_short_en"
+        "video_type": "quiz_short_en",
+        "embed": "ok"
       },
       {
         "title": "How Many Animals Can You Name? — 50 Questions 🦁 | Short #07",
@@ -9116,7 +9123,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLArR8lDc9pu4",
-        "video_type": "quiz_4k_en"
+        "video_type": "quiz_4k_en",
+        "embed": "ok"
       },
       {
         "title": "General Knowledge Quiz — 100 Questions 🧠 Think You Know It All? | Short #11",
@@ -10265,7 +10273,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLcF41jszq7pI",
-            "video_type": "versus_short_en"
+            "video_type": "versus_short_en",
+            "embed": "off"
           },
           {
             "title": "Pluto vs the Moon: Which Is Bigger? Solar System Higher or Lower 🪐 | Short #05",
@@ -11532,7 +11541,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_short_en"
+            "video_type": "quiz_short_en",
+            "embed": "ok"
           },
           {
             "title": "🧠 General Knowledge Marathon — Only 1% Ace All 75 | Short #15",
@@ -11674,7 +11684,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-            "video_type": "quiz_4k_en"
+            "video_type": "quiz_4k_en",
+            "embed": "ok"
           },
           {
             "title": "🧠 General Knowledge Marathon — Only 1% Ace All 75 | Short #02",
@@ -12159,6 +12170,17 @@
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
             "video_type": "quiz_4k_en",
             "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #24",
+            "video_id": "Z5aVUIQZoSE",
+            "thumbnail": "https://img.youtube.com/vi/Z5aVUIQZoSE/hqdefault.jpg",
+            "published_at": "2026-12-27 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
           }
         ]
       },
@@ -12328,7 +12350,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en"
+            "video_type": "quiz_short_en",
+            "embed": "ok"
           },
           {
             "title": "Food Origin Quiz — Can YOU Spot Where These 50 Dishes Are From? 🍜 | Short #07",
@@ -12569,7 +12592,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLMm7nH2bhnS4",
-            "video_type": "quiz_short_en"
+            "video_type": "quiz_short_en",
+            "embed": "off"
           },
           {
             "title": "Desserts by Country Quiz — Most People FAIL This Sweet Round of 40 🍰 | Short #08",
@@ -13594,7 +13618,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLArR8lDc9pu4",
-            "video_type": "quiz_4k_en"
+            "video_type": "quiz_4k_en",
+            "embed": "ok"
           },
           {
             "title": "Solar Eclipse Quiz — Only 1% Ace All 50 🌑 | Short #01",

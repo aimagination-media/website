@@ -5610,7 +5610,8 @@
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #24",
@@ -6914,7 +6915,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLRF_iszu6qFA",
-        "video_type": "versus_4k_es"
+        "video_type": "versus_4k_es",
+        "embed": "off"
       },
       {
         "title": "Monumentos del mundo: tú dices más alto o más bajo. ¿Aguanta la racha? 🏛️ | Short #06",
@@ -7450,7 +7452,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "ok"
       },
       {
         "title": "Biología humana: 35 preguntas que casi TODOS contestan de oídas 🦴 | Short #09",
@@ -7559,7 +7562,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "ok"
       },
       {
         "title": "Cultura general: ¿Se te CRUZAN 40 datos de cada día que das por ciertos? 🤯 | Short #03",
@@ -7855,7 +7859,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "ok"
       },
       {
         "title": "Adivina el país de estos platos — Solo el 1% acierta las 50 🍜 | Short #01",
@@ -8360,7 +8365,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "ok"
       },
       {
         "title": "🔥 Cultura General: El Maratón de 75 Preguntas que Casi Nadie Supera | Short #05",
@@ -8909,7 +8915,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLNVyaoaRnBzs",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "ok"
       },
       {
         "title": "🩺 Mitos Médicos: ¿Verdad o Mentira? Solo el 1% Acierta Estas 30 Preguntas | Short #03",
@@ -9029,7 +9036,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLNVyaoaRnBzs",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "ok"
       },
       {
         "title": "🧠 Cuerpo Humano: 50 Datos Curiosos Que Solo Conoce el 1% de la Gente | Short #02",
@@ -9138,7 +9146,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLf84Hmir1qGA",
-        "video_type": "quiz_4k_es"
+        "video_type": "quiz_4k_es",
+        "embed": "ok"
       },
       {
         "title": "SOLO EL 1% IDENTIFICA TODOS 🌍 Adivina el plato por país — 50 preguntas | Short #08",
@@ -10116,7 +10125,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLRF_iszu6qFA",
-            "video_type": "versus_4k_es"
+            "video_type": "versus_4k_es",
+            "embed": "off"
           },
           {
             "title": "Santa Sofía vs Taj Mahal: ¿Cuál es más alto? 15 edificios en 42 rondas 🏛️",
@@ -10171,7 +10181,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "ok"
           },
           {
             "title": "Quiz de Animales: ¿Podrás Adivinar los 50? 🦁 | Short #06",
@@ -10544,7 +10555,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLf84Hmir1qGA",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           },
           {
             "title": "Biología humana: 35 preguntas que casi TODOS contestan de oídas 🦴 | Short #06",
@@ -10885,7 +10897,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLNVyaoaRnBzs",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           },
           {
             "title": "🧠 Cuerpo Humano: 50 Datos Curiosos Que Solo Conoce el 1% de la Gente | Short #14",
@@ -11005,7 +11018,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLNVyaoaRnBzs",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           },
           {
             "title": "🩺 Mitos Médicos: ¿Verdad o Mentira? Solo el 1% Acierta Estas 30 Preguntas | Short #09",
@@ -11307,7 +11321,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           },
           {
             "title": "🔥 Cultura General: El Maratón de 75 Preguntas que Casi Nadie Supera | Short #14",
@@ -11405,7 +11420,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_4k_es"
+            "video_type": "quiz_4k_es",
+            "embed": "ok"
           },
           {
             "title": "Cultura general con truco — ¿Solo el 1% acierta las 35 preguntas? 🧠 | Short #01",
@@ -11503,7 +11519,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "ok"
           },
           {
             "title": "Cultura general: ¿Se te CRUZAN 40 datos de cada día que das por ciertos? 🤯 | Short #09",
