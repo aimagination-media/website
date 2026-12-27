@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "El presupuesto de la NASA por habitante y día",
+        "video_id": "oaw8dRi-SSA",
+        "thumbnail": "https://img.youtube.com/vi/oaw8dRi-SSA/hqdefault.jpg",
+        "published_at": "2026-12-27 19:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLWpIgHZ-W-Vc",
+        "video_type": "numbers_short_es",
+        "embed": "ok"
+      },
+      {
         "title": "Italia y los 1.163 euros que separan a dos regiones",
         "video_id": "sTRivEbbHf8",
         "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
@@ -563,6 +574,17 @@
             "video_id": "f9uron0HR_o",
             "thumbnail": "https://img.youtube.com/vi/f9uron0HR_o/hqdefault.jpg",
             "published_at": "2026-12-24 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLWpIgHZ-W-Vc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "El presupuesto de la NASA por habitante y día",
+            "video_id": "oaw8dRi-SSA",
+            "thumbnail": "https://img.youtube.com/vi/oaw8dRi-SSA/hqdefault.jpg",
+            "published_at": "2026-12-27 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLWpIgHZ-W-Vc",
@@ -5596,17 +5618,6 @@
         "video_id": "BCNQJtrmgcs",
         "thumbnail": "https://img.youtube.com/vi/BCNQJtrmgcs/hqdefault.jpg",
         "published_at": "2026-12-28 19:00:00",
-        "state": "SCHEDULED",
-        "serie": "na",
-        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
-        "video_type": "quiz_short_es",
-        "embed": "gone"
-      },
-      {
-        "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #25",
-        "video_id": "nDdiZeHWefc",
-        "thumbnail": "https://img.youtube.com/vi/nDdiZeHWefc/hqdefault.jpg",
-        "published_at": "2026-12-27 22:00:00",
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
