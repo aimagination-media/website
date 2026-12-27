@@ -5230,11 +5230,11 @@
         "video_id": "gPphky6acSY",
         "thumbnail": "https://img.youtube.com/vi/gPphky6acSY/hqdefault.jpg",
         "published_at": "2026-12-27 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen · 100 Fragen von leicht bis schwer · Schaffst du 80?",
@@ -11391,6 +11391,17 @@
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
             "video_type": "quiz_4k_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #24",
+            "video_id": "gPphky6acSY",
+            "thumbnail": "https://img.youtube.com/vi/gPphky6acSY/hqdefault.jpg",
+            "published_at": "2026-12-27 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
             "embed": "ok"
           }
         ]

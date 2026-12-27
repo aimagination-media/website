@@ -5913,11 +5913,11 @@
         "video_id": "8cezU3j_92I",
         "thumbnail": "https://img.youtube.com/vi/8cezU3j_92I/hqdefault.jpg",
         "published_at": "2026-12-27 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Culture générale · 100 questions de plus en plus difficiles · Objectif 80",
@@ -11992,6 +11992,17 @@
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
             "video_type": "quiz_4k_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #24",
+            "video_id": "8cezU3j_92I",
+            "thumbnail": "https://img.youtube.com/vi/8cezU3j_92I/hqdefault.jpg",
+            "published_at": "2026-12-27 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
             "embed": "ok"
           }
         ]
