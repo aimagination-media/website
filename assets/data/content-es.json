@@ -27,11 +27,11 @@
         "video_id": "fuMW_CpdYOY",
         "thumbnail": "https://img.youtube.com/vi/fuMW_CpdYOY/hqdefault.jpg",
         "published_at": "2026-12-28 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "El presupuesto de la NASA por habitante y día",
@@ -557,6 +557,17 @@
             "video_id": "sTRivEbbHf8",
             "thumbnail": "https://img.youtube.com/vi/sTRivEbbHf8/hqdefault.jpg",
             "published_at": "2026-12-26 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Francia · Lo que oculta el sueldo mediano de 2.190 €",
+            "video_id": "fuMW_CpdYOY",
+            "thumbnail": "https://img.youtube.com/vi/fuMW_CpdYOY/hqdefault.jpg",
+            "published_at": "2026-12-28 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5631,11 +5642,11 @@
         "video_id": "BCNQJtrmgcs",
         "thumbnail": "https://img.youtube.com/vi/BCNQJtrmgcs/hqdefault.jpg",
         "published_at": "2026-12-28 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #25",
@@ -12013,6 +12024,17 @@
             "video_id": "nDdiZeHWefc",
             "thumbnail": "https://img.youtube.com/vi/nDdiZeHWefc/hqdefault.jpg",
             "published_at": "2026-12-27 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #26",
+            "video_id": "BCNQJtrmgcs",
+            "thumbnail": "https://img.youtube.com/vi/BCNQJtrmgcs/hqdefault.jpg",
+            "published_at": "2026-12-28 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",

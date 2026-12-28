@@ -5,6 +5,16 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "How Singapore Earns Money From Goods That Don’t Stay",
+        "video_id": "gaia_pc_singapore_t1_en_01",
+        "thumbnail": "https://img.youtube.com/vi/gaia_pc_singapore_t1_en_01/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "TEST_SUITE",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "numbers_4k_en"
+      },
+      {
         "title": "Singapore Transships Around 90% of Its Container Throughput",
         "video_id": "gaia_pc_singapore_en_01",
         "thumbnail": "https://img.youtube.com/vi/gaia_pc_singapore_en_01/hqdefault.jpg",
