@@ -5,6 +5,27 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Singapore Transships Around 90% of Its Container Throughput",
+        "video_id": "gaia_pc_singapore_en_01",
+        "thumbnail": "https://img.youtube.com/vi/gaia_pc_singapore_en_01/hqdefault.jpg",
+        "published_at": "TBA",
+        "state": "TEST_SUITE",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "numbers_4k_en"
+      },
+      {
+        "title": "France’s €2,190 median pay hides a wide gap",
+        "video_id": "K1PcnLAijaY",
+        "thumbnail": "https://img.youtube.com/vi/K1PcnLAijaY/hqdefault.jpg",
+        "published_at": "2026-12-28 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
         "title": "NASA’s budget per American per day",
         "video_id": "jFPsqlGY4Oo",
         "thumbnail": "https://img.youtube.com/vi/jFPsqlGY4Oo/hqdefault.jpg",
@@ -5895,7 +5916,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5905,7 +5926,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 14:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5915,7 +5936,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"

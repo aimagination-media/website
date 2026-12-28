@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Francia · Lo que oculta el sueldo mediano de 2.190 €",
+        "video_id": "fuMW_CpdYOY",
+        "thumbnail": "https://img.youtube.com/vi/fuMW_CpdYOY/hqdefault.jpg",
+        "published_at": "2026-12-28 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "El presupuesto de la NASA por habitante y día",
         "video_id": "oaw8dRi-SSA",
         "thumbnail": "https://img.youtube.com/vi/oaw8dRi-SSA/hqdefault.jpg",
@@ -5507,7 +5518,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 22:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5517,7 +5528,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 19:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5527,7 +5538,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 22:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"

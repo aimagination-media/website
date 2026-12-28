@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "France · Ce que cache le salaire médian de 2 190 €",
+        "video_id": "eVGvVRIp6Co",
+        "thumbnail": "https://img.youtube.com/vi/eVGvVRIp6Co/hqdefault.jpg",
+        "published_at": "2026-12-28 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
         "title": "Le budget de la NASA par habitant et par jour",
         "video_id": "qUT54MjL4ZM",
         "thumbnail": "https://img.youtube.com/vi/qUT54MjL4ZM/hqdefault.jpg",
@@ -5802,7 +5813,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 18:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5812,7 +5823,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-02 15:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5822,7 +5833,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 18:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
