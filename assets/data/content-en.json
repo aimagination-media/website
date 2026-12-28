@@ -19,11 +19,11 @@
         "video_id": "K1PcnLAijaY",
         "thumbnail": "https://img.youtube.com/vi/K1PcnLAijaY/hqdefault.jpg",
         "published_at": "2026-12-28 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "NASA’s budget per American per day",
@@ -576,6 +576,17 @@
             "video_id": "CKdOdk3Jydg",
             "thumbnail": "https://img.youtube.com/vi/CKdOdk3Jydg/hqdefault.jpg",
             "published_at": "2026-12-26 14:26:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "France’s €2,190 median pay hides a wide gap",
+            "video_id": "K1PcnLAijaY",
+            "thumbnail": "https://img.youtube.com/vi/K1PcnLAijaY/hqdefault.jpg",
+            "published_at": "2026-12-28 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -5993,23 +6004,25 @@
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #29",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "DeWDLqDwOyY",
+        "thumbnail": "https://img.youtube.com/vi/DeWDLqDwOyY/hqdefault.jpg",
         "published_at": "2026-12-29 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #28",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "P0KqSYc4Edo",
+        "thumbnail": "https://img.youtube.com/vi/P0KqSYc4Edo/hqdefault.jpg",
         "published_at": "2026-12-29 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #27",
@@ -6027,11 +6040,11 @@
         "video_id": "UeLehWja9yA",
         "thumbnail": "https://img.youtube.com/vi/UeLehWja9yA/hqdefault.jpg",
         "published_at": "2026-12-28 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #25",
@@ -12230,6 +12243,17 @@
             "video_id": "L-xAyLaCEp4",
             "thumbnail": "https://img.youtube.com/vi/L-xAyLaCEp4/hqdefault.jpg",
             "published_at": "2026-12-27 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #26",
+            "video_id": "UeLehWja9yA",
+            "thumbnail": "https://img.youtube.com/vi/UeLehWja9yA/hqdefault.jpg",
+            "published_at": "2026-12-28 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

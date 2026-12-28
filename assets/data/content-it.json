@@ -9,11 +9,11 @@
         "video_id": "setzOyKDWvA",
         "thumbnail": "https://img.youtube.com/vi/setzOyKDWvA/hqdefault.jpg",
         "published_at": "2026-12-28 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "NASA, quanto vale il bilancio a persona al giorno",
@@ -550,6 +550,17 @@
             "video_id": "xZM93B1yBCI",
             "thumbnail": "https://img.youtube.com/vi/xZM93B1yBCI/hqdefault.jpg",
             "published_at": "2026-12-26 14:26:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Francia · Cosa nasconde lo stipendio mediano di 2.190 €",
+            "video_id": "setzOyKDWvA",
+            "thumbnail": "https://img.youtube.com/vi/setzOyKDWvA/hqdefault.jpg",
+            "published_at": "2026-12-28 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
@@ -6297,23 +6308,25 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #29",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "_pErSG-fnkA",
+        "thumbnail": "https://img.youtube.com/vi/_pErSG-fnkA/hqdefault.jpg",
         "published_at": "2026-12-29 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #28",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "84iXWHdLKvg",
+        "thumbnail": "https://img.youtube.com/vi/84iXWHdLKvg/hqdefault.jpg",
         "published_at": "2026-12-29 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #27",
@@ -6331,11 +6344,11 @@
         "video_id": "81u5HrfZses",
         "thumbnail": "https://img.youtube.com/vi/81u5HrfZses/hqdefault.jpg",
         "published_at": "2026-12-28 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #25",
@@ -11598,6 +11611,17 @@
             "video_id": "eU9VEMn7ktU",
             "thumbnail": "https://img.youtube.com/vi/eU9VEMn7ktU/hqdefault.jpg",
             "published_at": "2026-12-27 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #26",
+            "video_id": "81u5HrfZses",
+            "thumbnail": "https://img.youtube.com/vi/81u5HrfZses/hqdefault.jpg",
+            "published_at": "2026-12-28 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
