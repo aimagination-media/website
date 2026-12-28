@@ -9,11 +9,11 @@
         "video_id": "fAIWcJ10kng",
         "thumbnail": "https://img.youtube.com/vi/fAIWcJ10kng/hqdefault.jpg",
         "published_at": "2026-12-28 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Das NASA-Budget pro Kopf und Tag",
@@ -539,6 +539,17 @@
             "video_id": "eT9CitCNghI",
             "thumbnail": "https://img.youtube.com/vi/eT9CitCNghI/hqdefault.jpg",
             "published_at": "2026-12-26 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Frankreichs Löhne · Was 2.190 Euro verdecken",
+            "video_id": "fAIWcJ10kng",
+            "thumbnail": "https://img.youtube.com/vi/fAIWcJ10kng/hqdefault.jpg",
+            "published_at": "2026-12-28 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
@@ -5243,11 +5254,11 @@
         "video_id": "2jIAMj8LvEw",
         "thumbnail": "https://img.youtube.com/vi/2jIAMj8LvEw/hqdefault.jpg",
         "published_at": "2026-12-28 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #25",
@@ -11444,6 +11455,17 @@
             "video_id": "WLpz7EQbQro",
             "thumbnail": "https://img.youtube.com/vi/WLpz7EQbQro/hqdefault.jpg",
             "published_at": "2026-12-27 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #26",
+            "video_id": "2jIAMj8LvEw",
+            "thumbnail": "https://img.youtube.com/vi/2jIAMj8LvEw/hqdefault.jpg",
+            "published_at": "2026-12-28 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

@@ -9,11 +9,11 @@
         "video_id": "eVGvVRIp6Co",
         "thumbnail": "https://img.youtube.com/vi/eVGvVRIp6Co/hqdefault.jpg",
         "published_at": "2026-12-28 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Le budget de la NASA par habitant et par jour",
@@ -539,6 +539,17 @@
             "video_id": "rsB0p42CnxQ",
             "thumbnail": "https://img.youtube.com/vi/rsB0p42CnxQ/hqdefault.jpg",
             "published_at": "2026-12-26 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "France · Ce que cache le salaire médian de 2 190 €",
+            "video_id": "eVGvVRIp6Co",
+            "thumbnail": "https://img.youtube.com/vi/eVGvVRIp6Co/hqdefault.jpg",
+            "published_at": "2026-12-28 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5926,11 +5937,11 @@
         "video_id": "LUox7XY54SE",
         "thumbnail": "https://img.youtube.com/vi/LUox7XY54SE/hqdefault.jpg",
         "published_at": "2026-12-28 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #25",
@@ -12045,6 +12056,17 @@
             "video_id": "B1g546HE6H4",
             "thumbnail": "https://img.youtube.com/vi/B1g546HE6H4/hqdefault.jpg",
             "published_at": "2026-12-27 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #26",
+            "video_id": "LUox7XY54SE",
+            "thumbnail": "https://img.youtube.com/vi/LUox7XY54SE/hqdefault.jpg",
+            "published_at": "2026-12-28 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
