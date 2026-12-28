@@ -5243,11 +5243,11 @@
         "video_id": "x20GgMR8kk0",
         "thumbnail": "https://img.youtube.com/vi/x20GgMR8kk0/hqdefault.jpg",
         "published_at": "2026-12-28 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #26",
@@ -11466,6 +11466,17 @@
             "video_id": "2jIAMj8LvEw",
             "thumbnail": "https://img.youtube.com/vi/2jIAMj8LvEw/hqdefault.jpg",
             "published_at": "2026-12-28 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #27",
+            "video_id": "x20GgMR8kk0",
+            "thumbnail": "https://img.youtube.com/vi/x20GgMR8kk0/hqdefault.jpg",
+            "published_at": "2026-12-28 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
