@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tinta — Support</title>
+  <link rel="canonical" href="https://aimaginationx.com/tinta/support.html" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="description" content="Get help with Tinta puzzles, missing progress, purchases and ad preferences. Contact AImagination Studio in English or Spanish." />
+  <style>
+    :root {
+      --paper: #FFFFFF;
+      --desk: #F2F3F7;
+      --ink: #1751D0;
+      --text: #1E2230;
+      --muted: #5B6275;
+      --line: #DADDE6;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #232836; --desk: #171A24; --ink: #49EDDF; --text: #E8EAF2; --muted: #A3A9BC; --line: #343A4D; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--desk); color: var(--text); font-family: var(--sans); line-height: 1.6; font-size: 16px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+    .eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); font-weight: 600; }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: 30px; margin: 4px 0 0; }
+    h2 { font-family: var(--serif); font-weight: 600; font-size: 20px; margin: 0 0 8px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 0 0 14px; }
+    .card.ink { border-left-color: var(--ink); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    a { color: var(--ink); overflow-wrap: anywhere; }
+    .card { scroll-margin-top: 16px; }
+    .contact { display: inline-block; font-weight: 600; padding: 8px 0; max-width: 100%; }
+    code { font-size: 14px; background: var(--desk); padding: 1px 5px; border-radius: 4px; }
+    .hidden { display: none; }
+    .lang-select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--text); }
+    footer { margin-top: 28px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Tinta · aimagination studio</div>
+        <h1 id="page-h1">Tinta — Support</h1>
+      </div>
+      <select id="lang-select" class="lang-select" aria-label="Language" onchange="setLang(this.value)">
+        <option value="en">EN · English</option>
+        <option value="es">ES · Español</option>
+      </select>
+    </header>
+
+    <section id="content-en" lang="en" aria-label="English">
+      <div class="card ink">
+        <h2>Need help with Tinta?</h2>
+        <p>Email AImagination Studio in English or Spanish.</p>
+        <a class="contact" href="mailto:aimagination.media@gmail.com?subject=Tinta%20support">aimagination.media@gmail.com</a>
+        <p>Include your device model, system version, Tinta version and what happened. For a puzzle, include the notebook and sheet number. Please leave out passwords, verification codes and payment details.</p>
+      </div>
+      <p class="meta">Android features vary by version. The iPhone and iPad version is in development.</p>
+      <div class="card">
+        <h2>How do I guide the ink?</h2>
+        <p>Tap an arrow. When the stroke meets a wall, the paper’s edge or another stroke, it splits. Try drawing a line across a later arrow’s path to redirect it. Use Undo to try a different order.</p>
+      </div>
+      <div class="card">
+        <h2>My progress is missing</h2>
+        <p>Keep the original device and its app data intact. Avoid reinstalling or clearing storage while you check your saves. Guest progress can be stored only on that device.</p>
+        <p>On Android, check which Google Play Games profile is active and whether you linked your progress. In the planned Apple version, iCloud saves will use the same account on iPhone and iPad. Saves do not transfer between Android and Apple devices.</p>
+      </div>
+      <div class="card">
+        <h2>A purchase is missing</h2>
+        <p>Check that you’re online and signed in to the store account that made the purchase. Open Tinta again and use the restore option if available. If the purchase still doesn’t appear, contact us before paying again.</p>
+      </div>
+      <div class="card">
+        <h2>Ads and privacy</h2>
+        <p>Look for Privacy options in Settings where available. Our <a href="privacy.html">privacy policy</a> explains ad preferences, local storage and how to manage cloud saves.</p>
+      </div>
+    </section>
+
+    <section id="content-es" lang="es" aria-label="Español">
+      <div class="card ink">
+        <h2>¿Necesitas ayuda con Tinta?</h2>
+        <p>Escribe a AImagination Studio en español o en inglés.</p>
+        <a class="contact" href="mailto:aimagination.media@gmail.com?subject=Ayuda%20con%20Tinta">aimagination.media@gmail.com</a>
+        <p>Indica el modelo del dispositivo, la versión del sistema, la versión de Tinta y qué ocurrió. Si la consulta es sobre un puzle, añade el cuaderno y el número de hoja. No envíes contraseñas, códigos de verificación ni datos de pago.</p>
+      </div>
+      <p class="meta">Las funciones de Android dependen de la versión. La versión para iPhone y iPad está en desarrollo.</p>
+      <div class="card">
+        <h2>¿Cómo guío la tinta?</h2>
+        <p>Toca una flecha. El trazo se divide al chocar con un muro, el borde del papel u otro trazo. Prueba a cruzar el camino de otra flecha con una línea para desviar la tinta. Usa Deshacer para probar otro orden.</p>
+      </div>
+      <div class="card">
+        <h2>No encuentro mi progreso</h2>
+        <p>Conserva el dispositivo original y los datos de la aplicación. Evita reinstalar el juego o borrar sus datos mientras revisas las partidas. Puede que tu progreso de invitado solo esté en ese dispositivo.</p>
+        <p>En Android, comprueba qué perfil de Google Play Juegos está activo y si vinculaste tu progreso. En la versión prevista para Apple, las partidas de iCloud usarán la misma cuenta en el iPhone y el iPad. Las partidas no se transfieren entre Android y Apple.</p>
+      </div>
+      <div class="card">
+        <h2>No aparece una compra</h2>
+        <p>Comprueba la conexión a internet y que has iniciado sesión en la tienda con la cuenta que usaste para comprar. Vuelve a abrir Tinta y usa la opción de restaurar compras si está disponible. Si la compra sigue sin aparecer, escríbenos antes de volver a pagar.</p>
+      </div>
+      <div class="card">
+        <h2>Anuncios y privacidad</h2>
+        <p>Busca Opciones de privacidad en Ajustes si está disponible. Consulta la <a href="privacy.html">política de privacidad</a> para gestionar los anuncios, los datos locales y las partidas en la nube.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="index.html" id="lbl-back">Back to Tinta</a>
+      <a href="privacy.html" id="lbl-other">Privacy policy</a>
+    </footer>
+  </main>
+  <script>
+    const PAGE_TITLES = {"en": "Tinta — Support", "es": "Tinta — Ayuda"};
+    const BACK_LABELS = {"en": "Back to Tinta", "es": "Volver a Tinta"};
+    const OTHER_LABELS = {"en": "Privacy policy", "es": "Política de privacidad"};
+    const SUPPORTED_LANGS = ["en", "es"];
+    function detectLang() {
+      let saved;
+      try { saved = localStorage.getItem('tinta_lang'); } catch {}
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+      const prefix = (navigator.language || 'en').toLowerCase().split('-')[0];
+      return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
+    }
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
+      SUPPORTED_LANGS.forEach(function (l) {
+        const sec = document.getElementById('content-' + l);
+        if (sec) sec.classList.toggle('hidden', l !== lang);
+      });
+      const t = PAGE_TITLES[lang];
+      document.title = t;
+      document.getElementById('page-h1').textContent = t;
+      document.getElementById('lbl-back').textContent = BACK_LABELS[lang];
+      document.getElementById('lbl-other').textContent = OTHER_LABELS[lang];
+      document.documentElement.lang = lang;
+      document.getElementById('lang-select').value = lang;
+      try { localStorage.setItem('tinta_lang', lang); } catch {}
+    }
+    setLang(detectLang());
+  </script>
+</body>
+</html>
