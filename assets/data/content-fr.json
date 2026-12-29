@@ -5,15 +5,37 @@
     "color": "#2EC4B6",
     "videos": [
       {
-        "title": "États-Unis, 39 240 dollars entre moyenne et médiane",
-        "video_id": "LHl5DaFf0cQ",
-        "thumbnail": "https://img.youtube.com/vi/LHl5DaFf0cQ/hqdefault.jpg",
-        "published_at": "2026-12-29 15:00:00",
+        "title": "Électricité en Espagne, 20 % de plus à pouvoir d’achat égal",
+        "video_id": "_ytR25njTkg",
+        "thumbnail": "https://img.youtube.com/vi/_ytR25njTkg/hqdefault.jpg",
+        "published_at": "2026-12-31 15:00:00",
         "state": "SCHEDULED",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
         "embed": "gone"
+      },
+      {
+        "title": "Allemagne, deux loyers pour 70 m²",
+        "video_id": "iMnf6asvQkI",
+        "thumbnail": "https://img.youtube.com/vi/iMnf6asvQkI/hqdefault.jpg",
+        "published_at": "2026-12-30 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
+        "title": "États-Unis, 39 240 dollars entre moyenne et médiane",
+        "video_id": "LHl5DaFf0cQ",
+        "thumbnail": "https://img.youtube.com/vi/LHl5DaFf0cQ/hqdefault.jpg",
+        "published_at": "2026-12-29 15:00:00",
+        "state": "published",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "ok"
       },
       {
         "title": "France · Ce que cache le salaire médian de 2 190 €",
@@ -561,6 +583,17 @@
             "video_id": "eVGvVRIp6Co",
             "thumbnail": "https://img.youtube.com/vi/eVGvVRIp6Co/hqdefault.jpg",
             "published_at": "2026-12-28 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "États-Unis, 39 240 dollars entre moyenne et médiane",
+            "video_id": "LHl5DaFf0cQ",
+            "thumbnail": "https://img.youtube.com/vi/LHl5DaFf0cQ/hqdefault.jpg",
+            "published_at": "2026-12-29 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5825,40 +5858,43 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-03 15:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #05",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "fuAmEksJNDs",
+        "thumbnail": "https://img.youtube.com/vi/fuAmEksJNDs/hqdefault.jpg",
         "published_at": "2027-01-02 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "VNRfEJNxHGU",
+        "thumbnail": "https://img.youtube.com/vi/VNRfEJNxHGU/hqdefault.jpg",
         "published_at": "2027-01-02 15:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #03",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "3bkeSjgdPR8",
+        "thumbnail": "https://img.youtube.com/vi/3bkeSjgdPR8/hqdefault.jpg",
         "published_at": "2027-01-01 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #02",
@@ -5882,33 +5918,36 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #32",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "h4YCemXcSv4",
+        "thumbnail": "https://img.youtube.com/vi/h4YCemXcSv4/hqdefault.jpg",
         "published_at": "2026-12-31 15:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #31",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "C4W6r1zDmQo",
+        "thumbnail": "https://img.youtube.com/vi/C4W6r1zDmQo/hqdefault.jpg",
         "published_at": "2026-12-30 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #30",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "QdqWAQTp6dk",
+        "thumbnail": "https://img.youtube.com/vi/QdqWAQTp6dk/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #29",
@@ -5926,11 +5965,11 @@
         "video_id": "oW9mkKAzjOY",
         "thumbnail": "https://img.youtube.com/vi/oW9mkKAzjOY/hqdefault.jpg",
         "published_at": "2026-12-29 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #27",
@@ -12089,6 +12128,17 @@
             "video_id": "m4SWFv43nWE",
             "thumbnail": "https://img.youtube.com/vi/m4SWFv43nWE/hqdefault.jpg",
             "published_at": "2026-12-28 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #28",
+            "video_id": "oW9mkKAzjOY",
+            "thumbnail": "https://img.youtube.com/vi/oW9mkKAzjOY/hqdefault.jpg",
+            "published_at": "2026-12-29 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

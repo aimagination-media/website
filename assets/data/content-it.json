@@ -5,6 +5,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Luce in Spagna, 20% in più a parità di potere d’acquisto",
+        "video_id": "KCzoEuGSGkM",
+        "thumbnail": "https://img.youtube.com/vi/KCzoEuGSGkM/hqdefault.jpg",
+        "published_at": "2026-12-31 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLLxAOfetu7vM",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
+        "title": "Germania, due affitti per settanta metri quadrati",
+        "video_id": "MB6NvRdYzO0",
+        "thumbnail": "https://img.youtube.com/vi/MB6NvRdYzO0/hqdefault.jpg",
+        "published_at": "2026-12-30 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLLxAOfetu7vM",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
         "title": "USA, 39.240 dollari tra reddito medio e mediano",
         "video_id": "Qe5_gLERyzQ",
         "thumbnail": "https://img.youtube.com/vi/Qe5_gLERyzQ/hqdefault.jpg",
@@ -6243,40 +6265,43 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-03 14:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #05",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "klsKEHrnKS4",
+        "thumbnail": "https://img.youtube.com/vi/klsKEHrnKS4/hqdefault.jpg",
         "published_at": "2027-01-02 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "xt0XVXnT0po",
+        "thumbnail": "https://img.youtube.com/vi/xt0XVXnT0po/hqdefault.jpg",
         "published_at": "2027-01-02 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #03",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "2BRXMM8JnhI",
+        "thumbnail": "https://img.youtube.com/vi/2BRXMM8JnhI/hqdefault.jpg",
         "published_at": "2027-01-01 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #02",
@@ -6300,33 +6325,36 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #32",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "hXM55qvgwnA",
+        "thumbnail": "https://img.youtube.com/vi/hXM55qvgwnA/hqdefault.jpg",
         "published_at": "2026-12-31 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #31",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "0exFCChVVPM",
+        "thumbnail": "https://img.youtube.com/vi/0exFCChVVPM/hqdefault.jpg",
         "published_at": "2026-12-30 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #30",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "IconHXUSiQQ",
+        "thumbnail": "https://img.youtube.com/vi/IconHXUSiQQ/hqdefault.jpg",
         "published_at": "2026-12-30 14:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #29",

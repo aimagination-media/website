@@ -23,6 +23,28 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "La luz cuesta un 20 % más en España al ajustar los precios",
+        "video_id": "aAI2Zb-bGss",
+        "thumbnail": "https://img.youtube.com/vi/aAI2Zb-bGss/hqdefault.jpg",
+        "published_at": "2026-12-31 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
+        "title": "Alemania, la diferencia de alquiler en 70 m²",
+        "video_id": "G3Q6i5FNSNg",
+        "thumbnail": "https://img.youtube.com/vi/G3Q6i5FNSNg/hqdefault.jpg",
+        "published_at": "2026-12-30 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "EE. UU. y los 39.240 dólares entre media y mediana",
         "video_id": "KhdBof-vG3k",
         "thumbnail": "https://img.youtube.com/vi/KhdBof-vG3k/hqdefault.jpg",
@@ -5530,40 +5552,43 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-03 19:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #05",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "AT2cN-ZxWIE",
+        "thumbnail": "https://img.youtube.com/vi/AT2cN-ZxWIE/hqdefault.jpg",
         "published_at": "2027-01-02 22:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
+        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #04",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "RsOdt2gwE2g",
+        "thumbnail": "https://img.youtube.com/vi/RsOdt2gwE2g/hqdefault.jpg",
         "published_at": "2027-01-02 19:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
+        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #03",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "-G-_l8ZA7Rg",
+        "thumbnail": "https://img.youtube.com/vi/-G-_l8ZA7Rg/hqdefault.jpg",
         "published_at": "2027-01-01 22:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
+        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #02",
@@ -5590,30 +5615,32 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2026-12-31 19:00:00",
-        "state": "PRODUCED",
+        "state": "READY_FOR_UPLOAD",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #31",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "GbZ2AOturY0",
+        "thumbnail": "https://img.youtube.com/vi/GbZ2AOturY0/hqdefault.jpg",
         "published_at": "2026-12-30 22:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
+        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #30",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "Z5wW76xLlc0",
+        "thumbnail": "https://img.youtube.com/vi/Z5wW76xLlc0/hqdefault.jpg",
         "published_at": "2026-12-30 19:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_es"
+        "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+        "video_type": "quiz_short_es",
+        "embed": "gone"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #29",
@@ -6427,7 +6454,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es"
+        "video_type": "quiz_short_es",
+        "embed": "off"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #02",
@@ -13100,7 +13128,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es"
+            "video_type": "quiz_short_es",
+            "embed": "off"
           }
         ]
       },
