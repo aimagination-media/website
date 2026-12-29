@@ -1828,16 +1828,6 @@
         "video_type": "quiz_short_fr"
       },
       {
-        "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #09",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
         "title": "Culture générale — 100 questions, même l'adulte MOYEN décroche net 🧠 | Short #09",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -2949,16 +2939,6 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #17",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
-      },
-      {
-        "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #08",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -5806,6 +5786,26 @@
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
         "state": "CONTENT_READY",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #09",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-04 18:00:00",
+        "state": "content_ready",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_fr"
+      },
+      {
+        "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #08",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-04 15:00:00",
+        "state": "content_ready",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
