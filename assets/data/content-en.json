@@ -29,11 +29,11 @@
         "video_id": "twyQbHXhfNM",
         "thumbnail": "https://img.youtube.com/vi/twyQbHXhfNM/hqdefault.jpg",
         "published_at": "2026-12-29 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "France’s €2,190 median pay hides a wide gap",
@@ -608,6 +608,17 @@
             "video_id": "K1PcnLAijaY",
             "thumbnail": "https://img.youtube.com/vi/K1PcnLAijaY/hqdefault.jpg",
             "published_at": "2026-12-28 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "US household income and the $39,240 mean–median gap",
+            "video_id": "twyQbHXhfNM",
+            "thumbnail": "https://img.youtube.com/vi/twyQbHXhfNM/hqdefault.jpg",
+            "published_at": "2026-12-29 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -6039,11 +6050,11 @@
         "video_id": "P0KqSYc4Edo",
         "thumbnail": "https://img.youtube.com/vi/P0KqSYc4Edo/hqdefault.jpg",
         "published_at": "2026-12-29 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #27",
@@ -12286,6 +12297,17 @@
             "video_id": "UJzC8FsB9_w",
             "thumbnail": "https://img.youtube.com/vi/UJzC8FsB9_w/hqdefault.jpg",
             "published_at": "2026-12-28 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #28",
+            "video_id": "P0KqSYc4Edo",
+            "thumbnail": "https://img.youtube.com/vi/P0KqSYc4Edo/hqdefault.jpg",
+            "published_at": "2026-12-29 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

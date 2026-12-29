@@ -6427,8 +6427,7 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLDqoC4-2E2kE",
-        "video_type": "quiz_short_es",
-        "embed": "off"
+        "video_type": "quiz_short_es"
       },
       {
         "title": "Postres por País: Ocho de cada diez FALLAN al adivinar el origen, 40 🍰 | Short #02",
@@ -13101,8 +13100,7 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLDqoC4-2E2kE",
-            "video_type": "quiz_short_es",
-            "embed": "off"
+            "video_type": "quiz_short_es"
           }
         ]
       },
