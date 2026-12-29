@@ -49,11 +49,11 @@
         "video_id": "KhdBof-vG3k",
         "thumbnail": "https://img.youtube.com/vi/KhdBof-vG3k/hqdefault.jpg",
         "published_at": "2026-12-29 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Francia · Lo que oculta el sueldo mediano de 2.190 €",
@@ -601,6 +601,17 @@
             "video_id": "fuMW_CpdYOY",
             "thumbnail": "https://img.youtube.com/vi/fuMW_CpdYOY/hqdefault.jpg",
             "published_at": "2026-12-28 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "EE. UU. y los 39.240 dólares entre media y mediana",
+            "video_id": "KhdBof-vG3k",
+            "thumbnail": "https://img.youtube.com/vi/KhdBof-vG3k/hqdefault.jpg",
+            "published_at": "2026-12-29 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5658,11 +5669,11 @@
         "video_id": "7gojiGQweG0",
         "thumbnail": "https://img.youtube.com/vi/7gojiGQweG0/hqdefault.jpg",
         "published_at": "2026-12-29 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #27",
@@ -12084,6 +12095,17 @@
             "video_id": "WToYwDORBlg",
             "thumbnail": "https://img.youtube.com/vi/WToYwDORBlg/hqdefault.jpg",
             "published_at": "2026-12-28 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #28",
+            "video_id": "7gojiGQweG0",
+            "thumbnail": "https://img.youtube.com/vi/7gojiGQweG0/hqdefault.jpg",
+            "published_at": "2026-12-29 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
