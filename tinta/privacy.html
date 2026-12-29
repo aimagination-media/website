@@ -7,7 +7,7 @@
   <link rel="canonical" href="https://aimaginationx.com/tinta/privacy.html" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <meta name="description" content="Privacy Policy for Tinta, an offline ink puzzle game for Android. What the game keeps on your device, and what Google's ad service collects." />
+  <meta name="description" content="Tinta privacy on Android, iPhone and iPad. Manage local and cloud saves, advertising choices, purchases and data requests." />
   <style>
     :root {
       --paper: #FFFFFF;
@@ -34,7 +34,9 @@
     .card.ink { border-left-color: var(--ink); }
     ul { padding-left: 20px; margin: 8px 0; }
     li { margin: 4px 0; }
-    a { color: var(--ink); }
+    a { color: var(--ink); overflow-wrap: anywhere; }
+    .card { scroll-margin-top: 16px; }
+    nav a { display: inline-block; padding: 6px 0; }
     code { font-size: 14px; background: var(--desk); padding: 1px 5px; border-radius: 4px; }
     .hidden { display: none; }
     .lang-select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--text); }
@@ -54,142 +56,97 @@
       </select>
     </header>
 
-    <section id="content-en">
-<p class="meta">Effective date: 2026-12-19 · Package: com.aimagination.tinta · Platform: Android</p>
-<div class="card ink">
-  <h2>In short</h2>
-  <p><strong>Tinta</strong> is an offline puzzle game. Your progress, stars and settings stay on your device. We run no accounts, no servers and no analytics of our own.</p>
-  <p>The free version shows an occasional full-screen ad between sheets. Those ads come from <strong>Google AdMob</strong>, which collects some device data to show and measure ads. You can turn ads off with a one-time purchase.</p>
-</div>
-<div class="card">
-  <h2>1. What stays on your device</h2>
-  <ul>
-    <li><strong>Game progress:</strong> cleared sheets, best stars and how far you are in each chapter.</li>
-    <li><strong>Settings:</strong> theme, language, colour-blind palette, reduced motion, sound and vibration.</li>
-    <li><strong>Session counters:</strong> how many sheets you have cleared since the last ad, and whether this is your first session. The game uses them to space ads out.</li>
-  </ul>
-  <p>This data lives in the app's private storage and is never sent to us. Android cloud backup is turned off for Tinta, so uninstalling the game or clearing its storage deletes it.</p>
-</div>
-<div class="card">
-  <h2>2. Ads (Google AdMob)</h2>
-  <p>In the free version, an ad may appear between sheets. Ads never appear during your first session, in the middle of a sheet, or between sheets of the same series. Each time an ad is requested, the Google Mobile Ads SDK collects and shares the following with Google for advertising, analytics and fraud prevention:</p>
-  <ul>
-    <li><strong>IP address</strong>, which may be used to estimate your general location.</li>
-    <li><strong>App interactions</strong>, such as app launches and taps on ads.</li>
-    <li><strong>Diagnostics</strong>, such as crash logs, app launch time and energy use.</li>
-    <li><strong>Device identifiers</strong>, such as the Android advertising ID and the app set ID.</li>
-  </ul>
-  <p>Google encrypts this data in transit. Google acts as an independent controller of it. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a>.</p>
-  <p>You can reset or delete your advertising ID in Android settings (<em>Settings → Privacy → Ads</em>; the path varies by device).</p>
-</div>
-<div class="card">
-  <h2>3. Your consent choices</h2>
-  <p>In the European Economic Area, the United Kingdom and Switzerland, Tinta asks for your consent before showing ads, using Google's consent message. If you decline, you may still see ads, but they will not be personalised.</p>
-  <p>You can change your choice at any time from <strong>Settings → Privacy options</strong> in the game. The option appears where these consent rules apply.</p>
-</div>
-<div class="card">
-  <h2>4. Removing ads (Google Play Billing)</h2>
-  <p>The optional one-time purchase <em>Remove ads</em> is handled by <strong>Google Play</strong>. We never see your card or billing details. The game only asks Google Play whether you own the purchase, so it can restore it after a reinstall.</p>
-  <p>Once ads are removed, the game requests no more ads.</p>
-</div>
-<div class="card">
-  <h2>5. Permissions</h2>
-  <ul>
-    <li><strong>Internet and network state:</strong> used only to load ads, handle consent and check the purchase. The puzzles work fully offline.</li>
-    <li><strong>Advertising ID:</strong> read by the Google Mobile Ads SDK as described in section 2.</li>
-    <li><strong>Vibration:</strong> used for optional tap feedback. You can turn it off in Settings.</li>
-  </ul>
-</div>
-<div class="card">
-  <h2>6. Children</h2>
-  <p>Tinta is intended for people aged 13 and older and is not directed at children. We do not knowingly collect personal information from anyone, including children.</p>
-</div>
-<div class="card">
-  <h2>7. Your rights</h2>
-  <p>We hold no personal data about you on any server, so there is nothing for us to access, correct or delete. To remove the data on your device, uninstall Tinta or clear its storage. For the data Google collects through ads, use your consent choices (section 3), your advertising ID settings and <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">Google's privacy controls</a>.</p>
-  <p>You may also contact us, or lodge a complaint with your data protection authority. In Spain this is the <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
-</div>
-<div class="card">
-  <h2>8. Contact and changes</h2>
-  <p>If this policy changes, we will update this page before releasing the change.</p>
-  <p><strong>Contact:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
-</div>
+    <section id="content-en" lang="en" aria-label="English">
+      <p class="meta">Updated 29 December 2026 · Android, iPhone and iPad</p>
+      <div class="card ink">
+        <h2>Where your progress goes</h2>
+        <p>Tinta saves puzzles on your device. If you enable cloud saves, the platform also stores a copy of your progress. Ads and purchases use separate services.</p>
+        <p><strong>Android</strong> features vary by version. <strong>iPhone and iPad</strong> support is in development. The Apple features below describe the planned release.</p>
+        <nav aria-label="Privacy topics"><a href="#saves">Manage saves</a> · <a href="#ads">Ad choices</a> · <a href="#rights">Contact and rights</a></nav>
+      </div>
+      <div class="card" id="saves">
+        <h2>1. Local and cloud saves</h2>
+        <p>Your device stores progress, stars, the last puzzle you played, preferences such as language and sound, and counters that control when ads appear. Clearing app storage or deleting the app can erase local progress. Save any progress you want to keep first.</p>
+        <p><strong>Android.</strong> In versions with Google Play Games, Google may sign you in automatically. Tinta uses your player ID to distinguish profiles and may show your player name when you review a save. Signing in alone does not turn on campaign sync. When you link progress, Google Play Games Saved Games stores which campaign puzzles you played and your best stars for each, together with a code identifying the puzzle set. Settings and tutorial progress stay local. Guest progress stays local unless you link it.</p>
+        <p><strong>iPhone and iPad.</strong> The planned version uses Apple GameKit and iCloud to match saved progress to your player account. With sync enabled, you can continue on another Apple device using the same account. Saves do not transfer between Apple and Android.</p>
+        <p><strong>To delete a cloud copy,</strong> stop syncing on your devices first so a local copy is not uploaded again. Removing the app alone may leave cloud data intact. Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s Play Games deletion steps</a> or check <a href="https://support.apple.com/en-us/108922">iCloud storage settings</a> for Tinta. If you cannot find a save, contact us before deleting other data.</p>
+      </div>
+      <div class="card" id="ads">
+        <h2>2. Advertising and consent</h2>
+        <p>Versions with ads use Google AdMob and Google’s consent tools. Google and its advertising partners may process your IP address and approximate location, device or advertising identifiers, app launches, taps, ads viewed, video interactions, crashes, performance and other diagnostics. They use this information to manage consent, deliver and measure ads, analyse performance and prevent fraud.</p>
+        <p>Identifiers can link activity to a device. Where permitted, advertising partners may use them to track activity across other companies’ apps and sites for personalised advertising or measurement. For details, see <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from partner apps</a>.</p>
+        <p>Where consent is required, use the consent message and revisit <strong>Settings → Privacy options</strong> in Tinta when available. You can withdraw consent. You may still see non-personalised ads. On Android, look for Ads in your device’s privacy settings to reset or delete the advertising ID. On Apple devices, manage <a href="https://support.apple.com/en-us/102420">tracking permission</a> in Settings → Privacy &amp; Security → Tracking.</p>
+      </div>
+      <div class="card">
+        <h2>3. Purchases and device features</h2>
+        <p>Google Play Billing on Android and Apple’s App Store through StoreKit on iOS handle payments. Tinta uses product identifiers and transaction status to deliver purchases, check ownership and restore eligible items such as ad removal. We do not receive your card number. Deleting a save does not delete your store purchase history.</p>
+        <p>Network access supports ads, consent, purchases, sign-in and cloud saves. You can turn off vibration in the game settings.</p>
+      </div>
+      <div class="card">
+        <h2>4. Who handles your information</h2>
+        <p>AImagination Studio, Spain, is responsible for Tinta’s processing. We use data as needed to provide the features you request, obtain consent for optional processing where required, and rely on our legitimate interests in resolving support requests and protecting the game against misuse. We comply with applicable record-keeping obligations.</p>
+        <p>If you email us, we receive your address, message and any attachments. We keep correspondence as needed to resolve your request and meet legal obligations. Please omit passwords, payment details and identity documents.</p>
+        <p>Google and Apple manage their services under their own privacy policies. They may process information outside your country, including outside the European Economic Area. See <a href="https://policies.google.com/privacy?hl=en">Google’s policy</a> and <a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s policy</a> for retention, international transfers, safeguards and account controls.</p>
+      </div>
+      <div class="card" id="rights">
+        <h2>5. Your rights and contact</h2>
+        <p>Contact <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a> to request access, correction, deletion, restriction or portability of your data, or to object to processing. These rights depend on your circumstances. Withdrawing consent does not affect earlier lawful processing. You can complain to your local data protection authority or Spain’s <a href="https://www.aepd.es/">AEPD</a>.</p>
+        <p>Tinta on Android is intended for ages 13 and up. Tinta is a general puzzle game and is not directed at children. If you believe a child has shared personal information with us, please contact us. We update this page as features change. This website stores your language preference in your browser when storage is available.</p>
+      </div>
     </section>
 
-    <section id="content-es" class="hidden">
-<p class="meta">Fecha de entrada en vigor: 2026-12-19 · Paquete: com.aimagination.tinta · Plataforma: Android</p>
-<div class="card ink">
-  <h2>En resumen</h2>
-  <p><strong>Tinta</strong> es un juego de puzles sin conexión. Tu progreso, tus estrellas y tus ajustes se quedan en tu dispositivo. No tenemos cuentas, ni servidores, ni analítica propia.</p>
-  <p>La versión gratuita muestra de vez en cuando un anuncio a pantalla completa entre hojas. Esos anuncios los sirve <strong>Google AdMob</strong>, que recopila algunos datos del dispositivo para mostrar y medir anuncios. Puedes quitar los anuncios con una compra única.</p>
-</div>
-<div class="card">
-  <h2>1. Lo que se queda en tu dispositivo</h2>
-  <ul>
-    <li><strong>Progreso:</strong> hojas superadas, mejores estrellas y en qué punto vas de cada capítulo.</li>
-    <li><strong>Ajustes:</strong> tema, idioma, paleta para daltonismo, movimiento reducido, sonido y vibración.</li>
-    <li><strong>Contadores de sesión:</strong> cuántas hojas has superado desde el último anuncio y si es tu primera sesión. El juego los usa para espaciar los anuncios.</li>
-  </ul>
-  <p>Estos datos se guardan en el almacenamiento privado de la app y nunca se nos envían. La copia de seguridad en la nube de Android está desactivada para Tinta, así que se borran al desinstalar el juego o borrar sus datos.</p>
-</div>
-<div class="card">
-  <h2>2. Anuncios (Google AdMob)</h2>
-  <p>En la versión gratuita puede aparecer un anuncio entre hojas. Nunca aparecen en tu primera sesión, en mitad de una hoja ni entre hojas de la misma serie. Cada vez que se pide un anuncio, el SDK de Google Mobile Ads recopila y comparte con Google lo siguiente, con fines de publicidad, analítica y prevención del fraude:</p>
-  <ul>
-    <li><strong>Dirección IP</strong>, que puede usarse para estimar tu ubicación aproximada.</li>
-    <li><strong>Interacciones con la app</strong>, como aperturas de la app y toques en anuncios.</li>
-    <li><strong>Diagnóstico</strong>, como registros de fallos, tiempo de arranque y consumo de energía.</li>
-    <li><strong>Identificadores del dispositivo</strong>, como el ID de publicidad de Android y el ID del conjunto de apps.</li>
-  </ul>
-  <p>Google cifra estos datos en tránsito y actúa como responsable independiente de ellos. Consulta la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener">cómo usa Google la información de las apps que utilizan sus servicios</a>.</p>
-  <p>Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android (<em>Ajustes → Privacidad → Anuncios</em>; la ruta varía según el dispositivo).</p>
-</div>
-<div class="card">
-  <h2>3. Tus opciones de consentimiento</h2>
-  <p>En el Espacio Económico Europeo, el Reino Unido y Suiza, Tinta te pide consentimiento antes de mostrar anuncios mediante el mensaje de consentimiento de Google. Si lo rechazas, puedes seguir viendo anuncios, pero no serán personalizados.</p>
-  <p>Puedes cambiar tu elección cuando quieras desde <strong>Ajustes → Opciones de privacidad</strong> dentro del juego. La opción aparece donde se aplican estas normas de consentimiento.</p>
-</div>
-<div class="card">
-  <h2>4. Quitar anuncios (Google Play Billing)</h2>
-  <p>La compra única opcional <em>Quitar anuncios</em> la gestiona <strong>Google Play</strong>. Nunca vemos tu tarjeta ni tus datos de facturación. El juego solo consulta a Google Play si tienes la compra, para poder restaurarla tras una reinstalación.</p>
-  <p>Con los anuncios quitados, el juego deja de pedir anuncios.</p>
-</div>
-<div class="card">
-  <h2>5. Permisos</h2>
-  <ul>
-    <li><strong>Internet y estado de la red:</strong> solo para cargar anuncios, gestionar el consentimiento y comprobar la compra. Los puzles funcionan por completo sin conexión.</li>
-    <li><strong>ID de publicidad:</strong> lo lee el SDK de Google Mobile Ads según la sección 2.</li>
-    <li><strong>Vibración:</strong> para la respuesta táctil opcional. Puedes desactivarla en Ajustes.</li>
-  </ul>
-</div>
-<div class="card">
-  <h2>6. Menores</h2>
-  <p>Tinta está pensado para personas de 13 años o más y no está dirigido a menores. No recopilamos deliberadamente información personal de nadie, incluidos menores.</p>
-</div>
-<div class="card">
-  <h2>7. Tus derechos</h2>
-  <p>No guardamos datos personales tuyos en ningún servidor, así que no hay nada que podamos consultar, corregir o borrar. Para eliminar los datos de tu dispositivo, desinstala Tinta o borra sus datos. Para los datos que recopila Google a través de los anuncios, usa tus opciones de consentimiento (sección 3), los ajustes de tu ID de publicidad y los <a href="https://myaccount.google.com/data-and-privacy?hl=es" target="_blank" rel="noopener">controles de privacidad de Google</a>.</p>
-  <p>También puedes escribirnos o presentar una reclamación ante la autoridad de protección de datos. En España es la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
-</div>
-<div class="card">
-  <h2>8. Contacto y cambios</h2>
-  <p>Si esta política cambia, actualizaremos esta página antes de publicar el cambio.</p>
-  <p><strong>Contacto:</strong> <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a></p>
-</div>
+    <section id="content-es" lang="es" aria-label="Español">
+      <p class="meta">Actualizada el 29 de diciembre de 2026 · Android, iPhone y iPad</p>
+      <div class="card ink">
+        <h2>Dónde se guarda tu progreso</h2>
+        <p>Tinta guarda las partidas en tu dispositivo. Si activas el guardado en la nube, la plataforma también almacena una copia de tu progreso. Los anuncios y las compras utilizan servicios independientes.</p>
+        <p>Las funciones de <strong>Android</strong> dependen de la versión. La versión para <strong>iPhone y iPad</strong> está en desarrollo. Las funciones de Apple que se describen aquí están previstas para su lanzamiento.</p>
+        <nav aria-label="Temas de privacidad"><a href="#partidas">Gestionar partidas</a> · <a href="#anuncios">Opciones de anuncios</a> · <a href="#derechos">Contacto y derechos</a></nav>
+      </div>
+      <div class="card" id="partidas">
+        <h2>1. Partidas locales y en la nube</h2>
+        <p>El dispositivo guarda el progreso, las estrellas, el último puzle, las preferencias de idioma y sonido y los contadores que regulan cuándo aparecen anuncios. Borrar los datos de la aplicación o eliminarla puede borrar el progreso local. Guarda antes las partidas que quieras conservar.</p>
+        <p><strong>Android.</strong> En las versiones con Google Play Juegos, Google puede iniciar sesión automáticamente. Tinta utiliza tu identificador de jugador para distinguir perfiles y puede mostrar tu nombre de jugador al revisar una partida. Iniciar sesión no activa por sí solo la sincronización de la campaña. Si vinculas tu progreso, Google Play Juegos guarda en la nube qué puzles de la campaña has jugado, tu mejor puntuación en estrellas en cada uno y un código que identifica el conjunto de puzles. Los ajustes y el avance del tutorial se quedan en el dispositivo. El progreso de invitado se queda en el dispositivo salvo que lo vincules.</p>
+        <p><strong>iPhone y iPad.</strong> La versión prevista utiliza GameKit y iCloud de Apple para asociar el progreso a tu cuenta de jugador. Si activas la sincronización, podrás continuar en otro dispositivo Apple con la misma cuenta. Las partidas no se transfieren entre Apple y Android.</p>
+        <p><strong>Para borrar una copia de la nube,</strong> detén primero la sincronización en tus dispositivos para evitar que se vuelva a subir una copia local. Eliminar la aplicación puede dejar intactos los datos de la nube. Sigue las <a href="https://support.google.com/googleplay/answer/9130646?hl=es">instrucciones de Google Play Juegos</a> o busca Tinta en los <a href="https://support.apple.com/es-es/108922">ajustes de almacenamiento de iCloud</a>. Si no encuentras tu partida, escríbenos antes de borrar otros datos.</p>
+      </div>
+      <div class="card" id="anuncios">
+        <h2>2. Publicidad y consentimiento</h2>
+        <p>Las versiones con anuncios utilizan Google AdMob y las herramientas de consentimiento de Google. Google y sus socios publicitarios pueden tratar tu dirección IP y ubicación aproximada, identificadores del dispositivo o de publicidad, aperturas de la aplicación, toques, anuncios vistos, interacciones con vídeos, fallos, rendimiento y otros datos de diagnóstico. Los utilizan para gestionar el consentimiento, mostrar y medir anuncios, analizar el rendimiento y prevenir el fraude.</p>
+        <p>Los identificadores pueden vincular la actividad a un dispositivo. Cuando esté permitido, los socios publicitarios podrán utilizarlos para rastrear la actividad en aplicaciones y sitios web de otras empresas con fines de medición o publicidad personalizada. Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=es">cómo utiliza Google los datos de las aplicaciones asociadas</a>.</p>
+        <p>Cuando se requiera consentimiento, elige tus preferencias en el mensaje de consentimiento. Puedes retirarlo desde <strong>Ajustes → Opciones de privacidad</strong> en Tinta cuando aparezca esa opción. Puedes seguir viendo anuncios no personalizados. En Android, busca Anuncios en los ajustes de privacidad para restablecer o eliminar el identificador de publicidad. En dispositivos Apple, gestiona el <a href="https://support.apple.com/es-es/102420">permiso de rastreo</a> en Ajustes → Privacidad y seguridad → Rastreo.</p>
+      </div>
+      <div class="card">
+        <h2>3. Compras y funciones del dispositivo</h2>
+        <p>Google Play en Android y el App Store de Apple mediante StoreKit en iOS gestionan los pagos. Tinta utiliza identificadores de producto y el estado de las transacciones para entregar compras, comprobar su titularidad y restaurar las compras que lo permitan, como la eliminación de anuncios. No recibimos tu número de tarjeta. Borrar una partida no elimina el historial de compras de la tienda.</p>
+        <p>La conexión a internet permite gestionar los anuncios, el consentimiento, las compras, el inicio de sesión y las partidas en la nube. Puedes desactivar la vibración en los ajustes del juego.</p>
+      </div>
+      <div class="card">
+        <h2>4. Quién trata tus datos</h2>
+        <p>AImagination Studio, España, es responsable del tratamiento de datos de Tinta. Tratamos los datos necesarios para prestarte los servicios que solicitas. Pedimos tu consentimiento para los tratamientos opcionales cuando sea necesario. Nos basamos en nuestro interés legítimo en atender consultas y prevenir el uso indebido del juego. Cumplimos las obligaciones legales de conservación de registros.</p>
+        <p>Si nos escribes, recibimos tu dirección de correo, el mensaje y los archivos adjuntos. Conservamos la correspondencia el tiempo necesario para resolver la consulta y cumplir nuestras obligaciones legales. Evita enviar contraseñas, datos de pago o documentos de identidad.</p>
+        <p>Google y Apple gestionan sus servicios según sus propias políticas de privacidad. Pueden tratar información fuera de tu país, incluso fuera del Espacio Económico Europeo. Consulta las políticas de <a href="https://policies.google.com/privacy?hl=es">Google</a> y <a href="https://www.apple.com/legal/privacy/es/">Apple</a> para conocer los plazos de conservación, las transferencias internacionales, las garantías y los controles de cuenta.</p>
+      </div>
+      <div class="card" id="derechos">
+        <h2>5. Tus derechos y contacto</h2>
+        <p>Escribe a <a href="mailto:aimagination.media@gmail.com">aimagination.media@gmail.com</a> para solicitar el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, o para oponerte al tratamiento. Estos derechos dependen de tus circunstancias. Retirar el consentimiento no afecta a la licitud del tratamiento anterior. Puedes reclamar ante tu autoridad local de protección de datos o la <a href="https://www.aepd.es/">AEPD</a> en España.</p>
+        <p>Tinta para Android está pensado para personas de 13 años en adelante. Tinta es un juego de puzles para el público general y no se dirige al público infantil. Si crees que un menor nos ha enviado datos personales, escríbenos. Actualizamos esta página cuando cambian las funciones. Este sitio guarda tu preferencia de idioma en el navegador cuando el almacenamiento está disponible.</p>
+      </div>
     </section>
 
     <footer>
       <a href="index.html" id="lbl-back">Back to Tinta</a>
-      <a href="terms.html" id="lbl-other">Terms of Service</a>
+      <a href="terms.html" id="lbl-other">Android terms</a>
     </footer>
   </main>
   <script>
     const PAGE_TITLES = {"en": "Tinta — Privacy Policy", "es": "Tinta — Política de privacidad"};
     const BACK_LABELS = {"en": "Back to Tinta", "es": "Volver a Tinta"};
-    const OTHER_LABELS = {"en": "Terms of Service", "es": "Términos de servicio"};
+    const OTHER_LABELS = {"en": "Android terms", "es": "Condiciones de Android"};
     const SUPPORTED_LANGS = ["en", "es"];
     function detectLang() {
-      const saved = localStorage.getItem('tinta_lang');
+      let saved;
+      try { saved = localStorage.getItem('tinta_lang'); } catch {}
       if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
       const prefix = (navigator.language || 'en').toLowerCase().split('-')[0];
       return SUPPORTED_LANGS.includes(prefix) ? prefix : 'en';
@@ -207,7 +164,7 @@
       document.getElementById('lbl-other').textContent = OTHER_LABELS[lang];
       document.documentElement.lang = lang;
       document.getElementById('lang-select').value = lang;
-      localStorage.setItem('tinta_lang', lang);
+      try { localStorage.setItem('tinta_lang', lang); } catch {}
     }
     setLang(detectLang());
   </script>
