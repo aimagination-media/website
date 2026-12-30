@@ -20,11 +20,11 @@
         "video_id": "iMnf6asvQkI",
         "thumbnail": "https://img.youtube.com/vi/iMnf6asvQkI/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "États-Unis, 39 240 dollars entre moyenne et médiane",
@@ -594,6 +594,17 @@
             "video_id": "LHl5DaFf0cQ",
             "thumbnail": "https://img.youtube.com/vi/LHl5DaFf0cQ/hqdefault.jpg",
             "published_at": "2026-12-29 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Allemagne, deux loyers pour 70 m²",
+            "video_id": "iMnf6asvQkI",
+            "thumbnail": "https://img.youtube.com/vi/iMnf6asvQkI/hqdefault.jpg",
+            "published_at": "2026-12-30 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5944,11 +5955,11 @@
         "video_id": "QdqWAQTp6dk",
         "thumbnail": "https://img.youtube.com/vi/QdqWAQTp6dk/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #29",
@@ -12151,6 +12162,17 @@
             "video_id": "JO9b10edDGM",
             "thumbnail": "https://img.youtube.com/vi/JO9b10edDGM/hqdefault.jpg",
             "published_at": "2026-12-29 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #30",
+            "video_id": "QdqWAQTp6dk",
+            "thumbnail": "https://img.youtube.com/vi/QdqWAQTp6dk/hqdefault.jpg",
+            "published_at": "2026-12-30 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

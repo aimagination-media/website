@@ -20,11 +20,11 @@
         "video_id": "vRHt5fYuIXI",
         "thumbnail": "https://img.youtube.com/vi/vRHt5fYuIXI/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "US-Haushalte verdienen im Schnitt 39.240 Dollar mehr als der Median",
@@ -594,6 +594,17 @@
             "video_id": "ccOtO4jDj4U",
             "thumbnail": "https://img.youtube.com/vi/ccOtO4jDj4U/hqdefault.jpg",
             "published_at": "2026-12-29 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Zwei Mieten für 70 m² in Deutschland",
+            "video_id": "vRHt5fYuIXI",
+            "thumbnail": "https://img.youtube.com/vi/vRHt5fYuIXI/hqdefault.jpg",
+            "published_at": "2026-12-30 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
@@ -5261,11 +5272,11 @@
         "video_id": "tmZUMuopPfk",
         "thumbnail": "https://img.youtube.com/vi/tmZUMuopPfk/hqdefault.jpg",
         "published_at": "2026-12-30 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #29",
@@ -11550,6 +11561,17 @@
             "video_id": "YlHal-NWxHs",
             "thumbnail": "https://img.youtube.com/vi/YlHal-NWxHs/hqdefault.jpg",
             "published_at": "2026-12-29 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #30",
+            "video_id": "tmZUMuopPfk",
+            "thumbnail": "https://img.youtube.com/vi/tmZUMuopPfk/hqdefault.jpg",
+            "published_at": "2026-12-30 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
