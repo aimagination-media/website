@@ -20,11 +20,11 @@
         "video_id": "MB6NvRdYzO0",
         "thumbnail": "https://img.youtube.com/vi/MB6NvRdYzO0/hqdefault.jpg",
         "published_at": "2026-12-30 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "USA, 39.240 dollari tra reddito medio e mediano",
@@ -605,6 +605,17 @@
             "video_id": "Qe5_gLERyzQ",
             "thumbnail": "https://img.youtube.com/vi/Qe5_gLERyzQ/hqdefault.jpg",
             "published_at": "2026-12-29 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Germania, due affitti per settanta metri quadrati",
+            "video_id": "MB6NvRdYzO0",
+            "thumbnail": "https://img.youtube.com/vi/MB6NvRdYzO0/hqdefault.jpg",
+            "published_at": "2026-12-30 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
@@ -6351,11 +6362,11 @@
         "video_id": "IconHXUSiQQ",
         "thumbnail": "https://img.youtube.com/vi/IconHXUSiQQ/hqdefault.jpg",
         "published_at": "2026-12-30 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #29",
@@ -11706,6 +11717,17 @@
             "video_id": "_pErSG-fnkA",
             "thumbnail": "https://img.youtube.com/vi/_pErSG-fnkA/hqdefault.jpg",
             "published_at": "2026-12-29 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #30",
+            "video_id": "IconHXUSiQQ",
+            "thumbnail": "https://img.youtube.com/vi/IconHXUSiQQ/hqdefault.jpg",
+            "published_at": "2026-12-30 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
