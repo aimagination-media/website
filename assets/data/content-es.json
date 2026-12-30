@@ -38,11 +38,11 @@
         "video_id": "G3Q6i5FNSNg",
         "thumbnail": "https://img.youtube.com/vi/G3Q6i5FNSNg/hqdefault.jpg",
         "published_at": "2026-12-30 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "EE. UU. y los 39.240 dólares entre media y mediana",
@@ -612,6 +612,17 @@
             "video_id": "KhdBof-vG3k",
             "thumbnail": "https://img.youtube.com/vi/KhdBof-vG3k/hqdefault.jpg",
             "published_at": "2026-12-29 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Alemania, la diferencia de alquiler en 70 m²",
+            "video_id": "G3Q6i5FNSNg",
+            "thumbnail": "https://img.youtube.com/vi/G3Q6i5FNSNg/hqdefault.jpg",
+            "published_at": "2026-12-30 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5648,11 +5659,11 @@
         "video_id": "Z5wW76xLlc0",
         "thumbnail": "https://img.youtube.com/vi/Z5wW76xLlc0/hqdefault.jpg",
         "published_at": "2026-12-30 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #29",
@@ -12118,6 +12129,17 @@
             "video_id": "GmeYYTa2rjk",
             "thumbnail": "https://img.youtube.com/vi/GmeYYTa2rjk/hqdefault.jpg",
             "published_at": "2026-12-29 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General: 100 preguntas de cole. ¿Le GANAS a un niño de 10? 🎒 | Short #30",
+            "video_id": "Z5wW76xLlc0",
+            "thumbnail": "https://img.youtube.com/vi/Z5wW76xLlc0/hqdefault.jpg",
+            "published_at": "2026-12-30 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
