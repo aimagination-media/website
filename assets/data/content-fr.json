@@ -5920,13 +5920,14 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #01",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "o8eFMxwBo-w",
+        "thumbnail": "https://img.youtube.com/vi/o8eFMxwBo-w/hqdefault.jpg",
         "published_at": "2026-12-31 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #32",

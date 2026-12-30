@@ -5237,13 +5237,14 @@
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #01",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "QnJxIBbhEH0",
+        "thumbnail": "https://img.youtube.com/vi/QnJxIBbhEH0/hqdefault.jpg",
         "published_at": "2026-12-31 18:00:00",
-        "state": "FAILED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_de"
+        "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+        "video_type": "quiz_short_de",
+        "embed": "gone"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #32",
