@@ -40,11 +40,11 @@
         "video_id": "Oj0NMfyW9BI",
         "thumbnail": "https://img.youtube.com/vi/Oj0NMfyW9BI/hqdefault.jpg",
         "published_at": "2026-12-31 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Germany’s rent gap for a 70 m² flat",
@@ -663,6 +663,17 @@
             "video_id": "vE3PxATALzw",
             "thumbnail": "https://img.youtube.com/vi/vE3PxATALzw/hqdefault.jpg",
             "published_at": "2026-12-30 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Electricity costs 20% more in Spain after adjustment",
+            "video_id": "Oj0NMfyW9BI",
+            "thumbnail": "https://img.youtube.com/vi/Oj0NMfyW9BI/hqdefault.jpg",
+            "published_at": "2026-12-31 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -6058,11 +6069,11 @@
         "video_id": "fTfNkWTjlXk",
         "thumbnail": "https://img.youtube.com/vi/fTfNkWTjlXk/hqdefault.jpg",
         "published_at": "2026-12-31 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #31",
@@ -12393,6 +12404,17 @@
             "video_id": "97eBu6fX4mU",
             "thumbnail": "https://img.youtube.com/vi/97eBu6fX4mU/hqdefault.jpg",
             "published_at": "2026-12-30 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "School Knowledge Quiz — 100 Questions a 10-Year-Old Would Still ACE 🎒 | Short #32",
+            "video_id": "fTfNkWTjlXk",
+            "thumbnail": "https://img.youtube.com/vi/fTfNkWTjlXk/hqdefault.jpg",
+            "published_at": "2026-12-31 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

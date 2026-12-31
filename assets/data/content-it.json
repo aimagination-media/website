@@ -20,11 +20,11 @@
         "video_id": "KCzoEuGSGkM",
         "thumbnail": "https://img.youtube.com/vi/KCzoEuGSGkM/hqdefault.jpg",
         "published_at": "2026-12-31 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Germania, due affitti per settanta metri quadrati",
@@ -627,6 +627,17 @@
             "video_id": "MB6NvRdYzO0",
             "thumbnail": "https://img.youtube.com/vi/MB6NvRdYzO0/hqdefault.jpg",
             "published_at": "2026-12-30 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Luce in Spagna, 20% in più a parità di potere d’acquisto",
+            "video_id": "KCzoEuGSGkM",
+            "thumbnail": "https://img.youtube.com/vi/KCzoEuGSGkM/hqdefault.jpg",
+            "published_at": "2026-12-31 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
@@ -6352,11 +6363,11 @@
         "video_id": "hXM55qvgwnA",
         "thumbnail": "https://img.youtube.com/vi/hXM55qvgwnA/hqdefault.jpg",
         "published_at": "2026-12-31 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #31",
@@ -11751,6 +11762,17 @@
             "video_id": "0exFCChVVPM",
             "thumbnail": "https://img.youtube.com/vi/0exFCChVVPM/hqdefault.jpg",
             "published_at": "2026-12-30 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #32",
+            "video_id": "hXM55qvgwnA",
+            "thumbnail": "https://img.youtube.com/vi/hXM55qvgwnA/hqdefault.jpg",
+            "published_at": "2026-12-31 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
