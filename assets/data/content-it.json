@@ -3004,16 +3004,6 @@
         "video_type": "quiz_short_it"
       },
       {
-        "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #14",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
         "title": "Quiz Vita Quotidiana — 40 Domande: RIESCI a Spiegare il Pane Imburrato? 🍞 | Short #08",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -3425,16 +3415,6 @@
       },
       {
         "title": "Cultura Generale Quiz — Vero o Falso: 100 frasi che suonano TROPPO sicure ⚖️ | Short #19",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
-        "published_at": "TBA",
-        "state": "content_ready",
-        "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
-      },
-      {
-        "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #15",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "TBA",
@@ -6224,6 +6204,26 @@
         "video_type": "quiz_short_it"
       },
       {
+        "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #14",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-07",
+        "state": "RENDERING",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
+        "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #15",
+        "video_id": null,
+        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "published_at": "2027-01-07",
+        "state": "RENDERING",
+        "serie": "na",
+        "playlist_id": null,
+        "video_type": "quiz_short_it"
+      },
+      {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #13",
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
@@ -6268,7 +6268,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-04 17:00:00",
-        "state": "FAILED",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6342,7 +6342,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "FAILED",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
