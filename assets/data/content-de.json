@@ -20,11 +20,11 @@
         "video_id": "v3SCerW5zwY",
         "thumbnail": "https://img.youtube.com/vi/v3SCerW5zwY/hqdefault.jpg",
         "published_at": "2026-12-31 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLJFaUmwLPzpc",
         "video_type": "numbers_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Zwei Mieten für 70 m² in Deutschland",
@@ -616,6 +616,17 @@
             "video_id": "vRHt5fYuIXI",
             "thumbnail": "https://img.youtube.com/vi/vRHt5fYuIXI/hqdefault.jpg",
             "published_at": "2026-12-30 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLJFaUmwLPzpc",
+            "video_type": "numbers_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Strom in Spanien kostet real rund 20 % mehr als in Frankreich",
+            "video_id": "v3SCerW5zwY",
+            "thumbnail": "https://img.youtube.com/vi/v3SCerW5zwY/hqdefault.jpg",
+            "published_at": "2026-12-31 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLJFaUmwLPzpc",
@@ -5262,11 +5273,11 @@
         "video_id": "1Skx2CqU90U",
         "thumbnail": "https://img.youtube.com/vi/1Skx2CqU90U/hqdefault.jpg",
         "published_at": "2026-12-31 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #31",
@@ -11595,6 +11606,17 @@
             "video_id": "Hoc10B762Cc",
             "thumbnail": "https://img.youtube.com/vi/Hoc10B762Cc/hqdefault.jpg",
             "published_at": "2026-12-30 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #32",
+            "video_id": "1Skx2CqU90U",
+            "thumbnail": "https://img.youtube.com/vi/1Skx2CqU90U/hqdefault.jpg",
+            "published_at": "2026-12-31 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",

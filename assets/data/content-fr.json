@@ -20,11 +20,11 @@
         "video_id": "_ytR25njTkg",
         "thumbnail": "https://img.youtube.com/vi/_ytR25njTkg/hqdefault.jpg",
         "published_at": "2026-12-31 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allemagne, deux loyers pour 70 m²",
@@ -616,6 +616,17 @@
             "video_id": "iMnf6asvQkI",
             "thumbnail": "https://img.youtube.com/vi/iMnf6asvQkI/hqdefault.jpg",
             "published_at": "2026-12-30 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Électricité en Espagne, 20 % de plus à pouvoir d’achat égal",
+            "video_id": "_ytR25njTkg",
+            "thumbnail": "https://img.youtube.com/vi/_ytR25njTkg/hqdefault.jpg",
+            "published_at": "2026-12-31 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5945,11 +5956,11 @@
         "video_id": "h4YCemXcSv4",
         "thumbnail": "https://img.youtube.com/vi/h4YCemXcSv4/hqdefault.jpg",
         "published_at": "2026-12-31 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #31",
@@ -12196,6 +12207,17 @@
             "video_id": "C4W6r1zDmQo",
             "thumbnail": "https://img.youtube.com/vi/C4W6r1zDmQo/hqdefault.jpg",
             "published_at": "2026-12-30 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #32",
+            "video_id": "h4YCemXcSv4",
+            "thumbnail": "https://img.youtube.com/vi/h4YCemXcSv4/hqdefault.jpg",
+            "published_at": "2026-12-31 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
