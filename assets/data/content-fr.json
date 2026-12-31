@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Espagne : 5 043 € entre salaire moyen et médian",
+        "video_id": "r9qTa7iF8DY",
+        "thumbnail": "https://img.youtube.com/vi/r9qTa7iF8DY/hqdefault.jpg",
+        "published_at": "2027-01-01 15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLHLgBwjh29tQ",
+        "video_type": "numbers_short_fr",
+        "embed": "gone"
+      },
+      {
         "title": "Électricité en Espagne, 20 % de plus à pouvoir d’achat égal",
         "video_id": "_ytR25njTkg",
         "thumbnail": "https://img.youtube.com/vi/_ytR25njTkg/hqdefault.jpg",
@@ -5799,7 +5810,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 18:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5809,7 +5820,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 15:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"

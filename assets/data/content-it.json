@@ -5,6 +5,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Spagna: 5.043 € tra stipendio medio e mediano",
+        "video_id": "K0ZPo-ahpYo",
+        "thumbnail": "https://img.youtube.com/vi/K0ZPo-ahpYo/hqdefault.jpg",
+        "published_at": "2027-01-01 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLLxAOfetu7vM",
+        "video_type": "numbers_short_it",
+        "embed": "gone"
+      },
+      {
         "title": "Luce in Spagna, 20% in più a parità di potere d’acquisto",
         "video_id": "KCzoEuGSGkM",
         "thumbnail": "https://img.youtube.com/vi/KCzoEuGSGkM/hqdefault.jpg",
@@ -6206,7 +6217,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6216,7 +6227,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 14:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"

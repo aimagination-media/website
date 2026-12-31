@@ -25,6 +25,17 @@
         "video_type": "numbers_4k_en"
       },
       {
+        "title": "Spain’s average annual pay beats the median by €5,043",
+        "video_id": "32-UrOgF6to",
+        "thumbnail": "https://img.youtube.com/vi/32-UrOgF6to/hqdefault.jpg",
+        "published_at": "2027-01-01 14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLO76rw3rLeL4",
+        "video_type": "numbers_short_en",
+        "embed": "gone"
+      },
+      {
         "title": "Electricity costs 20% more in Spain after adjustment",
         "video_id": "Oj0NMfyW9BI",
         "thumbnail": "https://img.youtube.com/vi/Oj0NMfyW9BI/hqdefault.jpg",
@@ -5912,7 +5923,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 17:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5922,7 +5933,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 14:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"

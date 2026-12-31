@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "España: el sueldo medio supera al mediano en 5.043 €",
+        "video_id": "e2xpRgwNC-k",
+        "thumbnail": "https://img.youtube.com/vi/e2xpRgwNC-k/hqdefault.jpg",
+        "published_at": "2027-01-01 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "La luz cuesta un 20 % más en España al ajustar los precios",
         "video_id": "aAI2Zb-bGss",
         "thumbnail": "https://img.youtube.com/vi/aAI2Zb-bGss/hqdefault.jpg",
@@ -5504,7 +5515,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 22:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
@@ -5514,7 +5525,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-06 19:00:00",
-        "state": "content_ready",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_es"
