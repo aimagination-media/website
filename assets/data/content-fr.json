@@ -5811,7 +5811,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-07",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_fr"
@@ -5878,13 +5878,14 @@
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #07",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "M6uKqtfbh8U",
+        "thumbnail": "https://img.youtube.com/vi/M6uKqtfbh8U/hqdefault.jpg",
         "published_at": "2027-01-03 18:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_fr"
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_short_fr",
+        "embed": "gone"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #06",
@@ -5895,6 +5896,17 @@
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
+        "embed": "gone"
+      },
+      {
+        "title": "Culture générale — 100 questions, même l'adulte MOYEN décroche net 🧠",
+        "video_id": "r186AA-dHOw",
+        "thumbnail": "https://img.youtube.com/vi/r186AA-dHOw/hqdefault.jpg",
+        "published_at": "2027-01-02T15:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLVE4mdl-HN5E",
+        "video_type": "quiz_4k_fr",
         "embed": "gone"
       },
       {

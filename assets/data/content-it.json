@@ -6208,7 +6208,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-07",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6218,7 +6218,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-07",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_it"
@@ -6285,13 +6285,14 @@
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #07",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "Gp0TxuAt0cE",
+        "thumbnail": "https://img.youtube.com/vi/Gp0TxuAt0cE/hqdefault.jpg",
         "published_at": "2027-01-03 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_it"
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_short_it",
+        "embed": "gone"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #06",
@@ -6302,6 +6303,17 @@
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
+        "embed": "gone"
+      },
+      {
+        "title": "Cultura Generale Quiz: 100 domande, quanti adulti VERI restano? 🧐",
+        "video_id": "WN5tvKtJJUE",
+        "thumbnail": "https://img.youtube.com/vi/WN5tvKtJJUE/hqdefault.jpg",
+        "published_at": "2027-01-02T14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+        "video_type": "quiz_4k_it",
         "embed": "gone"
       },
       {

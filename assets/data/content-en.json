@@ -5924,7 +5924,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-07",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_en"
@@ -5991,13 +5991,14 @@
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #07",
-        "video_id": null,
-        "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
+        "video_id": "n6Cc0_46vF8",
+        "thumbnail": "https://img.youtube.com/vi/n6Cc0_46vF8/hqdefault.jpg",
         "published_at": "2027-01-03 17:00:00",
-        "state": "PRODUCED",
+        "state": "SCHEDULED",
         "serie": "na",
-        "playlist_id": null,
-        "video_type": "quiz_short_en"
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_short_en",
+        "embed": "gone"
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #06",
@@ -6008,6 +6009,17 @@
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
+        "embed": "gone"
+      },
+      {
+        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚",
+        "video_id": "68Hd23MGsxs",
+        "thumbnail": "https://img.youtube.com/vi/68Hd23MGsxs/hqdefault.jpg",
+        "published_at": "2027-01-02T14:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+        "video_type": "quiz_4k_en",
         "embed": "gone"
       },
       {
