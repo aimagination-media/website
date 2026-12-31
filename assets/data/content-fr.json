@@ -5945,11 +5945,11 @@
         "video_id": "o8eFMxwBo-w",
         "thumbnail": "https://img.youtube.com/vi/o8eFMxwBo-w/hqdefault.jpg",
         "published_at": "2026-12-31 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : plus FORT qu'un élève de CM2 ? 🎒 | Short #32",
@@ -12218,6 +12218,17 @@
             "video_id": "h4YCemXcSv4",
             "thumbnail": "https://img.youtube.com/vi/h4YCemXcSv4/hqdefault.jpg",
             "published_at": "2026-12-31 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #01",
+            "video_id": "o8eFMxwBo-w",
+            "thumbnail": "https://img.youtube.com/vi/o8eFMxwBo-w/hqdefault.jpg",
+            "published_at": "2026-12-31 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",

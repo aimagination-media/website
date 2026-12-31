@@ -6352,11 +6352,11 @@
         "video_id": "lfIfdFnOhKE",
         "thumbnail": "https://img.youtube.com/vi/lfIfdFnOhKE/hqdefault.jpg",
         "published_at": "2026-12-31 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 Domande da scuola: TI BOCCIA un bambino? 🎒 | Short #32",
@@ -11773,6 +11773,17 @@
             "video_id": "hXM55qvgwnA",
             "thumbnail": "https://img.youtube.com/vi/hXM55qvgwnA/hqdefault.jpg",
             "published_at": "2026-12-31 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #01",
+            "video_id": "lfIfdFnOhKE",
+            "thumbnail": "https://img.youtube.com/vi/lfIfdFnOhKE/hqdefault.jpg",
+            "published_at": "2026-12-31 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

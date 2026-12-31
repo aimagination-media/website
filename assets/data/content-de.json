@@ -5262,11 +5262,11 @@
         "video_id": "QnJxIBbhEH0",
         "thumbnail": "https://img.youtube.com/vi/QnJxIBbhEH0/hqdefault.jpg",
         "published_at": "2026-12-31 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen-Quiz: 100 Schulfragen — schlägst DU einen Zehnjährigen? 🍎 | Short #32",
@@ -11617,6 +11617,17 @@
             "video_id": "1Skx2CqU90U",
             "thumbnail": "https://img.youtube.com/vi/1Skx2CqU90U/hqdefault.jpg",
             "published_at": "2026-12-31 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #01",
+            "video_id": "QnJxIBbhEH0",
+            "thumbnail": "https://img.youtube.com/vi/QnJxIBbhEH0/hqdefault.jpg",
+            "published_at": "2026-12-31 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
