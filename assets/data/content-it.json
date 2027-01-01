@@ -20,22 +20,22 @@
         "video_id": "K0ZPo-ahpYo",
         "thumbnail": "https://img.youtube.com/vi/K0ZPo-ahpYo/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLLxAOfetu7vM",
         "video_type": "numbers_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Come guadagna Singapore quando il carico riparte",
         "video_id": "H6O-x84f3Ec",
         "thumbnail": "https://img.youtube.com/vi/H6O-x84f3Ec/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLNaIe78G7ab4",
         "video_type": "numbers_4k_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Luce in Spagna, 20% in più a parità di potere d’acquisto",
@@ -499,6 +499,17 @@
             "playlist_id": "PLNaIe78G7ab4",
             "video_type": "numbers_4k_it",
             "embed": "ok"
+          },
+          {
+            "title": "Come guadagna Singapore quando il carico riparte",
+            "video_id": "H6O-x84f3Ec",
+            "thumbnail": "https://img.youtube.com/vi/H6O-x84f3Ec/hqdefault.jpg",
+            "published_at": "2027-01-01 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLNaIe78G7ab4",
+            "video_type": "numbers_4k_it",
+            "embed": "ok"
           }
         ]
       },
@@ -660,6 +671,17 @@
             "video_id": "KCzoEuGSGkM",
             "thumbnail": "https://img.youtube.com/vi/KCzoEuGSGkM/hqdefault.jpg",
             "published_at": "2026-12-31 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLLxAOfetu7vM",
+            "video_type": "numbers_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Spagna: 5.043 € tra stipendio medio e mediano",
+            "video_id": "K0ZPo-ahpYo",
+            "thumbnail": "https://img.youtube.com/vi/K0ZPo-ahpYo/hqdefault.jpg",
+            "published_at": "2027-01-01 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLLxAOfetu7vM",
@@ -6377,11 +6399,11 @@
         "video_id": "b4gEC2Ca0Zk",
         "thumbnail": "https://img.youtube.com/vi/b4gEC2Ca0Zk/hqdefault.jpg",
         "published_at": "2027-01-01 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #01",
@@ -11820,6 +11842,17 @@
             "video_id": "lfIfdFnOhKE",
             "thumbnail": "https://img.youtube.com/vi/lfIfdFnOhKE/hqdefault.jpg",
             "published_at": "2026-12-31 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #02",
+            "video_id": "b4gEC2Ca0Zk",
+            "thumbnail": "https://img.youtube.com/vi/b4gEC2Ca0Zk/hqdefault.jpg",
+            "published_at": "2027-01-01 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
