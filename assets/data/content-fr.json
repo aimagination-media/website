@@ -20,22 +20,22 @@
         "video_id": "r9qTa7iF8DY",
         "thumbnail": "https://img.youtube.com/vi/r9qTa7iF8DY/hqdefault.jpg",
         "published_at": "2027-01-01 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Comment Singapour gagne de l’argent quand le fret repart",
         "video_id": "3drnG2-d_Eg",
         "thumbnail": "https://img.youtube.com/vi/3drnG2-d_Eg/hqdefault.jpg",
         "published_at": "2027-01-01 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLBICBlOhF-bQ",
         "video_type": "numbers_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Électricité en Espagne, 20 % de plus à pouvoir d’achat égal",
@@ -488,6 +488,17 @@
             "playlist_id": "PLBICBlOhF-bQ",
             "video_type": "numbers_4k_fr",
             "embed": "ok"
+          },
+          {
+            "title": "Comment Singapour gagne de l’argent quand le fret repart",
+            "video_id": "3drnG2-d_Eg",
+            "thumbnail": "https://img.youtube.com/vi/3drnG2-d_Eg/hqdefault.jpg",
+            "published_at": "2027-01-01 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLBICBlOhF-bQ",
+            "video_type": "numbers_4k_fr",
+            "embed": "ok"
           }
         ]
       },
@@ -649,6 +660,17 @@
             "video_id": "_ytR25njTkg",
             "thumbnail": "https://img.youtube.com/vi/_ytR25njTkg/hqdefault.jpg",
             "published_at": "2026-12-31 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Espagne : 5 043 € entre salaire moyen et médian",
+            "video_id": "r9qTa7iF8DY",
+            "thumbnail": "https://img.youtube.com/vi/r9qTa7iF8DY/hqdefault.jpg",
+            "published_at": "2027-01-01 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5970,11 +5992,11 @@
         "video_id": "BMmltCdLWSI",
         "thumbnail": "https://img.youtube.com/vi/BMmltCdLWSI/hqdefault.jpg",
         "published_at": "2027-01-01 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #01",
@@ -7524,7 +7546,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLa8TtmnkqmJw",
-        "video_type": "quiz_4k_fr"
+        "video_type": "quiz_4k_fr",
+        "embed": "off"
       },
       {
         "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #03",
@@ -10746,7 +10769,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLa8TtmnkqmJw",
-            "video_type": "quiz_4k_fr"
+            "video_type": "quiz_4k_fr",
+            "embed": "off"
           },
           {
             "title": "Biologie lycée : seuls 1 % cartonnent vraiment les 50 questions 🧬 | Short #07",
@@ -12263,6 +12287,17 @@
             "video_id": "o8eFMxwBo-w",
             "thumbnail": "https://img.youtube.com/vi/o8eFMxwBo-w/hqdefault.jpg",
             "published_at": "2026-12-31 18:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #02",
+            "video_id": "BMmltCdLWSI",
+            "thumbnail": "https://img.youtube.com/vi/BMmltCdLWSI/hqdefault.jpg",
+            "published_at": "2027-01-01 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
