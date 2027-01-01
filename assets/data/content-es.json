@@ -38,22 +38,22 @@
         "video_id": "e2xpRgwNC-k",
         "thumbnail": "https://img.youtube.com/vi/e2xpRgwNC-k/hqdefault.jpg",
         "published_at": "2027-01-01 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cómo gana dinero Singapur si la carga sigue de largo",
         "video_id": "jG7mp-Zpqzk",
         "thumbnail": "https://img.youtube.com/vi/jG7mp-Zpqzk/hqdefault.jpg",
         "published_at": "2027-01-01 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLInuApFq9FRw",
         "video_type": "numbers_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "La luz cuesta un 20 % más en España al ajustar los precios",
@@ -506,6 +506,17 @@
             "playlist_id": "PLInuApFq9FRw",
             "video_type": "numbers_4k_es",
             "embed": "ok"
+          },
+          {
+            "title": "Cómo gana dinero Singapur si la carga sigue de largo",
+            "video_id": "jG7mp-Zpqzk",
+            "thumbnail": "https://img.youtube.com/vi/jG7mp-Zpqzk/hqdefault.jpg",
+            "published_at": "2027-01-01 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLInuApFq9FRw",
+            "video_type": "numbers_4k_es",
+            "embed": "ok"
           }
         ]
       },
@@ -667,6 +678,17 @@
             "video_id": "aAI2Zb-bGss",
             "thumbnail": "https://img.youtube.com/vi/aAI2Zb-bGss/hqdefault.jpg",
             "published_at": "2026-12-31 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "España: el sueldo medio supera al mediano en 5.043 €",
+            "video_id": "e2xpRgwNC-k",
+            "thumbnail": "https://img.youtube.com/vi/e2xpRgwNC-k/hqdefault.jpg",
+            "published_at": "2027-01-01 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5675,11 +5697,11 @@
         "video_id": "ITbnJjNeSsA",
         "thumbnail": "https://img.youtube.com/vi/ITbnJjNeSsA/hqdefault.jpg",
         "published_at": "2027-01-01 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #01",
@@ -12233,6 +12255,17 @@
             "video_id": "pO-0my0JA1s",
             "thumbnail": "https://img.youtube.com/vi/pO-0my0JA1s/hqdefault.jpg",
             "published_at": "2026-12-31 22:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #02",
+            "video_id": "ITbnJjNeSsA",
+            "thumbnail": "https://img.youtube.com/vi/ITbnJjNeSsA/hqdefault.jpg",
+            "published_at": "2027-01-01 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
