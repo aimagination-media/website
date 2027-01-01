@@ -23,6 +23,17 @@
     "color": "#2EC4B6",
     "videos": [
       {
+        "title": "Francia y los 374.900 € que cambian con la edad",
+        "video_id": "aFWWbkNku7Y",
+        "thumbnail": "https://img.youtube.com/vi/aFWWbkNku7Y/hqdefault.jpg",
+        "published_at": "2027-01-02 19:00:00",
+        "state": "SCHEDULED",
+        "serie": "na",
+        "playlist_id": "PLITgNE4mzMMc",
+        "video_type": "numbers_short_es",
+        "embed": "gone"
+      },
+      {
         "title": "España: el sueldo medio supera al mediano en 5.043 €",
         "video_id": "e2xpRgwNC-k",
         "thumbnail": "https://img.youtube.com/vi/e2xpRgwNC-k/hqdefault.jpg",
