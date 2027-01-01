@@ -6094,11 +6094,11 @@
         "video_id": "IGomwOuV8Lw",
         "thumbnail": "https://img.youtube.com/vi/IGomwOuV8Lw/hqdefault.jpg",
         "published_at": "2027-01-01 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #02",
@@ -12495,6 +12495,17 @@
             "video_id": "whBSaHBnT3Q",
             "thumbnail": "https://img.youtube.com/vi/whBSaHBnT3Q/hqdefault.jpg",
             "published_at": "2027-01-01 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #03",
+            "video_id": "IGomwOuV8Lw",
+            "thumbnail": "https://img.youtube.com/vi/IGomwOuV8Lw/hqdefault.jpg",
+            "published_at": "2027-01-01 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",

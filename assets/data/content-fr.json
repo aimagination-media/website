@@ -5981,11 +5981,11 @@
         "video_id": "3bkeSjgdPR8",
         "thumbnail": "https://img.youtube.com/vi/3bkeSjgdPR8/hqdefault.jpg",
         "published_at": "2027-01-01 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #02",
@@ -12298,6 +12298,17 @@
             "video_id": "BMmltCdLWSI",
             "thumbnail": "https://img.youtube.com/vi/BMmltCdLWSI/hqdefault.jpg",
             "published_at": "2027-01-01 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #03",
+            "video_id": "3bkeSjgdPR8",
+            "thumbnail": "https://img.youtube.com/vi/3bkeSjgdPR8/hqdefault.jpg",
+            "published_at": "2027-01-01 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
