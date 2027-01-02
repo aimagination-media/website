@@ -27,11 +27,11 @@
         "video_id": "aFWWbkNku7Y",
         "thumbnail": "https://img.youtube.com/vi/aFWWbkNku7Y/hqdefault.jpg",
         "published_at": "2027-01-02 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLITgNE4mzMMc",
         "video_type": "numbers_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "España: el sueldo medio supera al mediano en 5.043 €",
@@ -689,6 +689,17 @@
             "video_id": "e2xpRgwNC-k",
             "thumbnail": "https://img.youtube.com/vi/e2xpRgwNC-k/hqdefault.jpg",
             "published_at": "2027-01-01 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLITgNE4mzMMc",
+            "video_type": "numbers_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Francia y los 374.900 € que cambian con la edad",
+            "video_id": "aFWWbkNku7Y",
+            "thumbnail": "https://img.youtube.com/vi/aFWWbkNku7Y/hqdefault.jpg",
+            "published_at": "2027-01-02 19:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLITgNE4mzMMc",
@@ -5653,11 +5664,11 @@
         "video_id": "N7iRNLHkb2k",
         "thumbnail": "https://img.youtube.com/vi/N7iRNLHkb2k/hqdefault.jpg",
         "published_at": "2027-01-02T19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_4k_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #05",
@@ -5675,11 +5686,11 @@
         "video_id": "RsOdt2gwE2g",
         "thumbnail": "https://img.youtube.com/vi/RsOdt2gwE2g/hqdefault.jpg",
         "published_at": "2027-01-02 19:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #03",
@@ -12281,6 +12292,28 @@
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
             "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #04",
+            "video_id": "RsOdt2gwE2g",
+            "thumbnail": "https://img.youtube.com/vi/RsOdt2gwE2g/hqdefault.jpg",
+            "published_at": "2027-01-02 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General Quiz — 100 que todo adulto FINGE saber de sobra 🧠",
+            "video_id": "N7iRNLHkb2k",
+            "thumbnail": "https://img.youtube.com/vi/N7iRNLHkb2k/hqdefault.jpg",
+            "published_at": "2027-01-02T19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_4k_es",
             "embed": "ok"
           }
         ]
