@@ -5675,11 +5675,11 @@
         "video_id": "AT2cN-ZxWIE",
         "thumbnail": "https://img.youtube.com/vi/AT2cN-ZxWIE/hqdefault.jpg",
         "published_at": "2027-01-02 22:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
         "video_type": "quiz_short_es",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #04",
@@ -12299,6 +12299,17 @@
             "video_id": "RsOdt2gwE2g",
             "thumbnail": "https://img.youtube.com/vi/RsOdt2gwE2g/hqdefault.jpg",
             "published_at": "2027-01-02 19:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
+            "video_type": "quiz_short_es",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura General Quiz — 100 en familia: ¿te hace CASO el dado o ni te mira? 🎲 | Short #05",
+            "video_id": "AT2cN-ZxWIE",
+            "thumbnail": "https://img.youtube.com/vi/AT2cN-ZxWIE/hqdefault.jpg",
+            "published_at": "2027-01-02 22:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLwD1_9r4zsz_7mrrei-BZt434J4xtZjOF",
