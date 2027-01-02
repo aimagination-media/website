@@ -5142,7 +5142,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-08 18:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"
@@ -5152,7 +5152,7 @@
         "video_id": null,
         "thumbnail": "https://img.youtube.com/vi/None/hqdefault.jpg",
         "published_at": "2027-01-08 15:00:00",
-        "state": "RENDERING",
+        "state": "PRODUCED",
         "serie": "na",
         "playlist_id": null,
         "video_type": "quiz_short_de"
@@ -6509,7 +6509,8 @@
         "state": "published",
         "serie": "na",
         "playlist_id": "PLe3Yt_uPw8dc",
-        "video_type": "versus_short_de"
+        "video_type": "versus_short_de",
+        "embed": "off"
       },
       {
         "title": "⚽ Test WM 2026 Flaggen – Kennst du alle 48 Teams? | Short #08",
@@ -9810,7 +9811,8 @@
             "state": "published",
             "serie": "na",
             "playlist_id": "PLe3Yt_uPw8dc",
-            "video_type": "versus_short_de"
+            "video_type": "versus_short_de",
+            "embed": "off"
           },
           {
             "title": "Raketenhöhe: Was ist höher, Space Shuttle oder Electron? 42 Runden 🚀 | Short #02",

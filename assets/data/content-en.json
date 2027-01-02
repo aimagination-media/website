@@ -29,11 +29,11 @@
         "video_id": "pGazu46BzVg",
         "thumbnail": "https://img.youtube.com/vi/pGazu46BzVg/hqdefault.jpg",
         "published_at": "2027-01-02 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLO76rw3rLeL4",
         "video_type": "numbers_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Spain’s average annual pay beats the median by €5,043",
@@ -718,6 +718,17 @@
             "video_id": "32-UrOgF6to",
             "thumbnail": "https://img.youtube.com/vi/32-UrOgF6to/hqdefault.jpg",
             "published_at": "2027-01-01 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLO76rw3rLeL4",
+            "video_type": "numbers_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "France’s €374,900 average wealth and the age gap",
+            "video_id": "pGazu46BzVg",
+            "thumbnail": "https://img.youtube.com/vi/pGazu46BzVg/hqdefault.jpg",
+            "published_at": "2027-01-02 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLO76rw3rLeL4",
@@ -6057,17 +6068,6 @@
         "embed": "gone"
       },
       {
-        "title": "General Knowledge Quiz — 100 Questions. Are You ACTUALLY an Adult? 📚",
-        "video_id": "68Hd23MGsxs",
-        "thumbnail": "https://img.youtube.com/vi/68Hd23MGsxs/hqdefault.jpg",
-        "published_at": "2027-01-02T14:00:00",
-        "state": "SCHEDULED",
-        "serie": "na",
-        "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
-        "video_type": "quiz_4k_en",
-        "embed": "gone"
-      },
-      {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #05",
         "video_id": "bFFfCSiFThc",
         "thumbnail": "https://img.youtube.com/vi/bFFfCSiFThc/hqdefault.jpg",
@@ -6083,11 +6083,11 @@
         "video_id": "vv2lL_poCZo",
         "thumbnail": "https://img.youtube.com/vi/vv2lL_poCZo/hqdefault.jpg",
         "published_at": "2027-01-02 14:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
         "video_type": "quiz_short_en",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #03",
@@ -12506,6 +12506,17 @@
             "video_id": "IGomwOuV8Lw",
             "thumbnail": "https://img.youtube.com/vi/IGomwOuV8Lw/hqdefault.jpg",
             "published_at": "2027-01-01 17:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
+            "video_type": "quiz_short_en",
+            "embed": "ok"
+          },
+          {
+            "title": "Family Game Night Quiz — 100 Questions. Who REALLY Runs the Couch? 🎲 | Short #04",
+            "video_id": "vv2lL_poCZo",
+            "thumbnail": "https://img.youtube.com/vi/vv2lL_poCZo/hqdefault.jpg",
+            "published_at": "2027-01-02 14:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL7Z0x08I2zpQd0gBQE_-BUVgbAKP1jFEX",
