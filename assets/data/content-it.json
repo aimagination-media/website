@@ -6377,11 +6377,11 @@
         "video_id": "klsKEHrnKS4",
         "thumbnail": "https://img.youtube.com/vi/klsKEHrnKS4/hqdefault.jpg",
         "published_at": "2027-01-02 17:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
         "video_type": "quiz_short_it",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #04",
@@ -11886,6 +11886,17 @@
             "video_id": "xt0XVXnT0po",
             "thumbnail": "https://img.youtube.com/vi/xt0XVXnT0po/hqdefault.jpg",
             "published_at": "2027-01-02 14:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",
+            "video_type": "quiz_short_it",
+            "embed": "ok"
+          },
+          {
+            "title": "Cultura Generale Quiz — 100 domande: chi TIENE il banco in casa? 🎲 | Short #05",
+            "video_id": "klsKEHrnKS4",
+            "thumbnail": "https://img.youtube.com/vi/klsKEHrnKS4/hqdefault.jpg",
+            "published_at": "2027-01-02 17:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PL-8ccV13rzSvrNOUHBN72LkWYqfXGQENo",

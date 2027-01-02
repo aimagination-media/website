@@ -5287,11 +5287,11 @@
         "video_id": "sc6jF4nKtkQ",
         "thumbnail": "https://img.youtube.com/vi/sc6jF4nKtkQ/hqdefault.jpg",
         "published_at": "2027-01-02 18:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
         "video_type": "quiz_short_de",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #04",
@@ -11730,6 +11730,17 @@
             "video_id": "mwvwIH-jmiY",
             "thumbnail": "https://img.youtube.com/vi/mwvwIH-jmiY/hqdefault.jpg",
             "published_at": "2027-01-02 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
+            "video_type": "quiz_short_de",
+            "embed": "ok"
+          },
+          {
+            "title": "Allgemeinwissen Quiz — 100 Fragen: Wer räumt HEUTE den Spieleabend ab? 🎲 | Short #05",
+            "video_id": "sc6jF4nKtkQ",
+            "thumbnail": "https://img.youtube.com/vi/sc6jF4nKtkQ/hqdefault.jpg",
+            "published_at": "2027-01-02 18:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLz-GCke5VOi2s-McnYJ-gIyItPrhsGLFK",
