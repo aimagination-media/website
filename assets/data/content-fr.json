@@ -9,11 +9,11 @@
         "video_id": "6cmA7Z-HRrQ",
         "thumbnail": "https://img.youtube.com/vi/6cmA7Z-HRrQ/hqdefault.jpg",
         "published_at": "2027-01-02 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLHLgBwjh29tQ",
         "video_type": "numbers_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Espagne : 5 043 € entre salaire moyen et médian",
@@ -671,6 +671,17 @@
             "video_id": "r9qTa7iF8DY",
             "thumbnail": "https://img.youtube.com/vi/r9qTa7iF8DY/hqdefault.jpg",
             "published_at": "2027-01-01 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLHLgBwjh29tQ",
+            "video_type": "numbers_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "France, les 374 900 € de patrimoine face à l’âge",
+            "video_id": "6cmA7Z-HRrQ",
+            "thumbnail": "https://img.youtube.com/vi/6cmA7Z-HRrQ/hqdefault.jpg",
+            "published_at": "2027-01-02 15:00:00",
             "state": "published",
             "serie": "na",
             "playlist_id": "PLHLgBwjh29tQ",
@@ -5948,11 +5959,11 @@
         "video_id": "r186AA-dHOw",
         "thumbnail": "https://img.youtube.com/vi/r186AA-dHOw/hqdefault.jpg",
         "published_at": "2027-01-02T15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_4k_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #05",
@@ -5970,11 +5981,11 @@
         "video_id": "VNRfEJNxHGU",
         "thumbnail": "https://img.youtube.com/vi/VNRfEJNxHGU/hqdefault.jpg",
         "published_at": "2027-01-02 15:00:00",
-        "state": "SCHEDULED",
+        "state": "published",
         "serie": "na",
         "playlist_id": "PLVE4mdl-HN5E",
         "video_type": "quiz_short_fr",
-        "embed": "gone"
+        "embed": "ok"
       },
       {
         "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #03",
@@ -12313,6 +12324,28 @@
             "serie": "na",
             "playlist_id": "PLVE4mdl-HN5E",
             "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Quiz culture générale — 100 questions : qui tient VRAIMENT le salon ? 🎲 | Short #04",
+            "video_id": "VNRfEJNxHGU",
+            "thumbnail": "https://img.youtube.com/vi/VNRfEJNxHGU/hqdefault.jpg",
+            "published_at": "2027-01-02 15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_short_fr",
+            "embed": "ok"
+          },
+          {
+            "title": "Culture générale — 100 questions, même l'adulte MOYEN décroche net 🧠",
+            "video_id": "r186AA-dHOw",
+            "thumbnail": "https://img.youtube.com/vi/r186AA-dHOw/hqdefault.jpg",
+            "published_at": "2027-01-02T15:00:00",
+            "state": "published",
+            "serie": "na",
+            "playlist_id": "PLVE4mdl-HN5E",
+            "video_type": "quiz_4k_fr",
             "embed": "ok"
           }
         ]
